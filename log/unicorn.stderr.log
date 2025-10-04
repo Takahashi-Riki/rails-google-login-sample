@@ -1,0 +1,294 @@
+I, [2025-09-20T06:17:19.275332 #1]  INFO -- : Refreshing Gem list
+I, [2025-09-20T06:17:25.707505 #1]  INFO -- : listening on addr=0.0.0.0:3000 fd=8
+I, [2025-09-20T06:17:25.716404 #12]  INFO -- : worker=0 spawned pid=12
+I, [2025-09-20T06:17:25.718089 #12]  INFO -- : worker=0 ready
+I, [2025-09-20T06:17:25.718323 #1]  INFO -- : master process ready
+I, [2025-09-20T06:17:25.720564 #13]  INFO -- : worker=1 spawned pid=13
+I, [2025-09-20T06:17:25.722187 #13]  INFO -- : worker=1 ready
+172.18.0.1 - - [20/Sep/2025:06:17:55 +0000] "GET / HTTP/1.1" 200 - 5.6027
+172.18.0.1 - - [20/Sep/2025:06:17:55 +0000] "HEAD / HTTP/1.1" 200 - 0.2154
+172.18.0.1 - - [20/Sep/2025:06:18:23 +0000] "GET / HTTP/1.1" 200 - 0.2977
+172.18.0.1 - - [20/Sep/2025:06:18:23 +0000] "GET /icon.png HTTP/1.1" 200 4166 0.0085
+I, [2025-09-20T06:28:40.175695 #1]  INFO -- : reaped #<Process::Status: pid 13 exit 0> worker=1
+I, [2025-09-20T06:28:40.494471 #1]  INFO -- : reaped #<Process::Status: pid 12 exit 0> worker=0
+I, [2025-09-20T06:28:40.497563 #1]  INFO -- : master complete
+I, [2025-09-20T06:28:42.807486 #1]  INFO -- : Refreshing Gem list
+I, [2025-09-20T06:28:48.198592 #1]  INFO -- : listening on addr=0.0.0.0:3000 fd=8
+I, [2025-09-20T06:28:48.202343 #11]  INFO -- : worker=0 spawned pid=11
+I, [2025-09-20T06:28:48.202977 #1]  INFO -- : master process ready
+I, [2025-09-20T06:28:48.203902 #11]  INFO -- : worker=0 ready
+I, [2025-09-20T06:28:48.203901 #12]  INFO -- : worker=1 spawned pid=12
+I, [2025-09-20T06:28:48.205859 #12]  INFO -- : worker=1 ready
+172.18.0.1 - - [20/Sep/2025:06:28:53 +0000] "GET / HTTP/1.1" 200 - 1.7585
+172.18.0.1 - - [20/Sep/2025:06:28:53 +0000] "GET /icon.png HTTP/1.1" 200 4166 0.0129
+172.18.0.1 - - [20/Sep/2025:06:29:30 +0000] "GET /auth/google_oauth2 HTTP/1.1" 404 57065 0.3047
+172.18.0.1 - - [20/Sep/2025:06:29:30 +0000] "GET /favicon.ico HTTP/1.1" 404 56987 0.2128
+172.18.0.1 - - [20/Sep/2025:06:34:00 +0000] "GET /auth/google_oauth2 HTTP/1.1" 404 59927 0.3228
+172.18.0.1 - - [20/Sep/2025:06:34:03 +0000] "GET / HTTP/1.1" 200 - 0.3694
+172.18.0.1 - - [20/Sep/2025:06:34:03 +0000] "GET /assets/application-8b441ae0.css HTTP/1.1" 200 491 0.1686
+172.18.0.1 - - [20/Sep/2025:06:34:03 +0000] "GET /icon.svg HTTP/1.1" 200 122 0.0089
+172.18.0.1 - - [20/Sep/2025:06:34:05 +0000] "GET /auth/google_oauth2 HTTP/1.1" 404 60010 0.2535
+172.18.0.1 - - [20/Sep/2025:06:34:32 +0000] "GET / HTTP/1.1" 500 400393 2.2993
+172.18.0.1 - - [20/Sep/2025:06:34:32 +0000] "GET /favicon.ico HTTP/1.1" 404 60007 0.6454
+172.18.0.1 - - [20/Sep/2025:06:34:38 +0000] "GET / HTTP/1.1" 500 400318 2.1867
+172.18.0.1 - - [20/Sep/2025:06:34:45 +0000] "GET / HTTP/1.1" 200 - 0.3881
+172.18.0.1 - - [20/Sep/2025:06:34:45 +0000] "GET /icon.svg HTTP/1.1" 200 122 0.0049
+172.18.0.1 - - [20/Sep/2025:06:34:45 +0000] "GET /icon.png HTTP/1.1" 304 - 0.0008
+172.18.0.1 - - [20/Sep/2025:06:34:46 +0000] "POST /auth/google_oauth2 HTTP/1.1" 302 262 0.1507
+E, [2025-09-20T06:35:19.188597 #1] ERROR -- : worker=0 PID:11 timeout (31s > 30s), killing
+E, [2025-09-20T06:35:19.253146 #1] ERROR -- : reaped #<Process::Status: pid 11 SIGKILL (signal 9)> worker=0
+I, [2025-09-20T06:35:19.263928 #28]  INFO -- : worker=0 spawned pid=28
+I, [2025-09-20T06:35:19.268737 #28]  INFO -- : worker=0 ready
+172.18.0.1 - - [20/Sep/2025:06:36:11 +0000] "GET / HTTP/1.1" 200 - 0.1034
+172.18.0.1 - - [20/Sep/2025:06:36:12 +0000] "POST /auth/google_oauth2 HTTP/1.1" 302 262 0.0414
+I, [2025-09-20T06:36:24.026433 #1]  INFO -- : reaped #<Process::Status: pid 28 exit 0> worker=0
+I, [2025-09-20T06:36:36.179872 #1]  INFO -- : Refreshing Gem list
+I, [2025-09-20T06:36:41.116805 #1]  INFO -- : listening on addr=0.0.0.0:3000 fd=8
+I, [2025-09-20T06:36:41.121227 #12]  INFO -- : worker=0 spawned pid=12
+I, [2025-09-20T06:36:41.122684 #12]  INFO -- : worker=0 ready
+I, [2025-09-20T06:36:41.122649 #1]  INFO -- : master process ready
+I, [2025-09-20T06:36:41.124002 #13]  INFO -- : worker=1 spawned pid=13
+I, [2025-09-20T06:36:41.125132 #13]  INFO -- : worker=1 ready
+172.18.0.1 - - [20/Sep/2025:06:36:42 +0000] "GET / HTTP/1.1" 200 - 1.2734
+172.18.0.1 - - [20/Sep/2025:06:36:44 +0000] "POST /auth/google_oauth2 HTTP/1.1" 302 335 0.4778
+172.18.0.1 - - [20/Sep/2025:06:36:55 +0000] "GET /auth/google_oauth2/callback?state=f8ba2397c14927e66863db14afeafa36f1792b4095a7022d&code=4%2F0AVGzR1D7ECsPwwzW9Vfqp5nMXPL77JeE2IBpdu-UAfhVBZXZ-xgHDB5m4fdQZl1g0rmyIg&scope=email+profile+https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fuserinfo.profile+https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fuserinfo.email+openid&authuser=0&prompt=consent HTTP/1.1" 500 432468 2.8294
+172.18.0.1 - - [20/Sep/2025:06:36:55 +0000] "GET /favicon.ico HTTP/1.1" 404 60081 0.1780
+172.18.0.1 - - [20/Sep/2025:06:37:23 +0000] "GET /auth/google_oauth2/callback?state=f8ba2397c14927e66863db14afeafa36f1792b4095a7022d&code=4%2F0AVGzR1D7ECsPwwzW9Vfqp5nMXPL77JeE2IBpdu-UAfhVBZXZ-xgHDB5m4fdQZl1g0rmyIg&scope=email+profile+https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fuserinfo.profile+https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fuserinfo.email+openid&authuser=0&prompt=consent HTTP/1.1" 500 111430 0.6069
+172.18.0.1 - - [20/Sep/2025:06:37:23 +0000] "GET /favicon.ico HTTP/1.1" 404 60156 0.1670
+172.18.0.1 - - [20/Sep/2025:06:37:31 +0000] "GET /auth/google_oauth2/callback?state=f8ba2397c14927e66863db14afeafa36f1792b4095a7022d&code=4%2F0AVGzR1D7ECsPwwzW9Vfqp5nMXPL77JeE2IBpdu-UAfhVBZXZ-xgHDB5m4fdQZl1g0rmyIg&scope=email+profile+https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fuserinfo.profile+https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fuserinfo.email+openid&authuser=0&prompt=consent HTTP/1.1" 500 111397 0.5255
+172.18.0.1 - - [20/Sep/2025:06:37:35 +0000] "GET / HTTP/1.1" 200 - 0.1626
+172.18.0.1 - - [20/Sep/2025:06:37:35 +0000] "GET /icon.svg HTTP/1.1" 304 - 0.0049
+172.18.0.1 - - [20/Sep/2025:06:37:35 +0000] "GET /icon.png HTTP/1.1" 304 - 0.0017
+172.18.0.1 - - [20/Sep/2025:06:37:36 +0000] "GET / HTTP/1.1" 200 - 0.1439
+172.18.0.1 - - [20/Sep/2025:06:37:37 +0000] "POST /auth/google_oauth2 HTTP/1.1" 302 335 0.0423
+172.18.0.1 - - [20/Sep/2025:06:37:51 +0000] "GET /auth/google_oauth2/callback?state=ab413655c7739a4588075157964a521e21389cbff101f8c7&code=4%2F0AVGzR1Dvgv3PH5e9Xr01QJMV5tsbcwZWrhge7m1wGutWLSy277E2RZW2QiXLaGJrHxpfGw&scope=email+profile+https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fuserinfo.email+https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fuserinfo.profile+openid&authuser=0&prompt=none HTTP/1.1" 302 - 10.0258
+172.18.0.1 - - [20/Sep/2025:06:37:52 +0000] "GET / HTTP/1.1" 500 195527 1.1971
+172.18.0.1 - - [20/Sep/2025:06:38:06 +0000] "GET / HTTP/1.1" 200 - 0.2580
+172.18.0.1 - - [20/Sep/2025:06:38:08 +0000] "GET /log_out HTTP/1.1" 302 - 0.2379
+172.18.0.1 - - [20/Sep/2025:06:38:08 +0000] "GET / HTTP/1.1" 200 - 0.1101
+172.18.0.1 - - [20/Sep/2025:06:38:09 +0000] "POST /auth/google_oauth2 HTTP/1.1" 302 335 0.0432
+172.18.0.1 - - [20/Sep/2025:06:38:12 +0000] "GET /auth/google_oauth2/callback?state=bfce6ebb1dd701bf11b97f472bc65931fcb63b85d3b18e81&code=4%2F0AVGzR1CZDoJzVLHXZBqmux7SXtN11P6f_1ufHLli9mmQWxEXH_FnP-vddSvTyJcQMsKZ0Q&scope=email+profile+https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fuserinfo.email+https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fuserinfo.profile+openid&authuser=0&prompt=none HTTP/1.1" 302 - 0.7474
+172.18.0.1 - - [20/Sep/2025:06:38:12 +0000] "GET / HTTP/1.1" 200 - 0.1694
+D, [2025-09-20T07:43:57.839555 #1] DEBUG -- : waiting 16.0s after suspend/hibernation
+172.18.0.1 - - [20/Sep/2025:09:00:22 +0000] "GET / HTTP/1.1" 200 - 1.4008
+172.18.0.1 - - [20/Sep/2025:09:00:26 +0000] "GET /log_out HTTP/1.1" 302 - 1.7763
+172.18.0.1 - - [20/Sep/2025:09:00:26 +0000] "GET / HTTP/1.1" 200 - 0.2639
+172.18.0.1 - - [20/Sep/2025:09:00:30 +0000] "GET /assets/application-8b441ae0.css HTTP/1.1" 200 491 0.4628
+172.18.0.1 - - [20/Sep/2025:09:00:31 +0000] "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 59954 1.0116
+172.18.0.1 - - [20/Sep/2025:09:01:21 +0000] "GET / HTTP/1.1" 200 - 0.3093
+172.18.0.1 - - [20/Sep/2025:09:01:21 +0000] "GET /assets/application-8b441ae0.css HTTP/1.1" 200 491 0.2755
+172.18.0.1 - - [20/Sep/2025:09:01:21 +0000] "GET /icon.svg HTTP/1.1" 200 122 0.0325
+172.18.0.1 - - [20/Sep/2025:09:01:21 +0000] "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 59954 0.3901
+172.18.0.1 - - [20/Sep/2025:09:01:21 +0000] "GET /icon.png HTTP/1.1" 200 4166 0.0319
+172.18.0.1 - - [20/Sep/2025:09:19:00 +0000] "GET / HTTP/1.1" 500 132137 1.0969
+172.18.0.1 - - [20/Sep/2025:09:19:01 +0000] "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 59954 0.8651
+172.18.0.1 - - [20/Sep/2025:09:19:23 +0000] "GET / HTTP/1.1" 500 132137 0.4302
+172.18.0.1 - - [20/Sep/2025:09:19:23 +0000] "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 59954 0.2404
+172.18.0.1 - - [20/Sep/2025:09:19:24 +0000] "GET /favicon.ico HTTP/1.1" 404 60007 0.7126
+172.18.0.1 - - [20/Sep/2025:09:19:25 +0000] "GET / HTTP/1.1" 500 132137 0.5685
+172.18.0.1 - - [20/Sep/2025:09:19:25 +0000] "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 59954 0.3049
+172.18.0.1 - - [20/Sep/2025:09:19:25 +0000] "GET /favicon.ico HTTP/1.1" 404 60007 0.2254
+172.18.0.1 - - [20/Sep/2025:09:19:43 +0000] "GET / HTTP/1.1" 200 - 0.4853
+172.18.0.1 - - [20/Sep/2025:09:19:44 +0000] "GET /assets/application-8b441ae0.css HTTP/1.1" 200 491 0.3030
+172.18.0.1 - - [20/Sep/2025:09:19:44 +0000] "GET /icon.svg HTTP/1.1" 200 122 0.0131
+172.18.0.1 - - [20/Sep/2025:09:19:44 +0000] "GET /icon.png HTTP/1.1" 200 4166 0.0054
+172.18.0.1 - - [20/Sep/2025:09:19:44 +0000] "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 59954 0.6271
+172.18.0.1 - - [20/Sep/2025:09:19:54 +0000] "POST /auth/google_oauth2 HTTP/1.1" 302 335 0.1511
+172.18.0.1 - - [20/Sep/2025:09:19:58 +0000] "GET /auth/google_oauth2/callback?state=4972842afd89a24735b55f78402bc5838bc113ee71f95042&code=4%2F0AVGzR1BrIDWPRtjYRA5KpOH1O3pSsBfKaz2uu-LBpgPwkLOhAMHzvUklrOOXYcWq-BNY1g&scope=email+profile+https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fuserinfo.profile+https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fuserinfo.email+openid&authuser=0&prompt=none HTTP/1.1" 500 138557 1.3078
+172.18.0.1 - - [20/Sep/2025:09:19:59 +0000] "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 60103 0.3610
+172.18.0.1 - - [20/Sep/2025:09:19:59 +0000] "GET /favicon.ico HTTP/1.1" 404 60156 0.2769
+172.18.0.1 - - [20/Sep/2025:09:20:10 +0000] "GET /auth/google_oauth2/callback?state=4972842afd89a24735b55f78402bc5838bc113ee71f95042&code=4%2F0AVGzR1BrIDWPRtjYRA5KpOH1O3pSsBfKaz2uu-LBpgPwkLOhAMHzvUklrOOXYcWq-BNY1g&scope=email+profile+https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fuserinfo.profile+https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fuserinfo.email+openid&authuser=0&prompt=none HTTP/1.1" 500 111427 0.5408
+172.18.0.1 - - [20/Sep/2025:09:20:10 +0000] "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 60103 0.2557
+172.18.0.1 - - [20/Sep/2025:09:20:12 +0000] "GET /auth/google_oauth2/callback?state=4972842afd89a24735b55f78402bc5838bc113ee71f95042&code=4%2F0AVGzR1BrIDWPRtjYRA5KpOH1O3pSsBfKaz2uu-LBpgPwkLOhAMHzvUklrOOXYcWq-BNY1g&scope=email+profile+https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fuserinfo.profile+https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fuserinfo.email+openid&authuser=0&prompt=none HTTP/1.1" 500 111427 0.6073
+172.18.0.1 - - [20/Sep/2025:09:20:13 +0000] "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 60103 0.2373
+172.18.0.1 - - [20/Sep/2025:09:20:13 +0000] "GET /assets/application-8b441ae0.css HTTP/1.1" 200 491 0.1969
+172.18.0.1 - - [20/Sep/2025:09:20:13 +0000] "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 60103 0.2398
+172.18.0.1 - - [20/Sep/2025:09:20:14 +0000] "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 60103 0.1705
+172.18.0.1 - - [20/Sep/2025:09:20:14 +0000] "GET / HTTP/1.1" 500 132286 0.4626
+172.18.0.1 - - [20/Sep/2025:09:20:15 +0000] "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 60103 0.5157
+172.18.0.1 - - [20/Sep/2025:09:20:16 +0000] "GET / HTTP/1.1" 500 132286 1.0197
+172.18.0.1 - - [20/Sep/2025:09:20:16 +0000] "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 60103 0.2727
+172.18.0.1 - - [20/Sep/2025:09:20:17 +0000] "GET / HTTP/1.1" 500 132286 0.5174
+172.18.0.1 - - [20/Sep/2025:09:20:17 +0000] "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 60103 0.2051
+172.18.0.1 - - [20/Sep/2025:09:20:18 +0000] "GET / HTTP/1.1" 500 132286 0.3708
+172.18.0.1 - - [20/Sep/2025:09:20:18 +0000] "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 60103 0.2480
+172.18.0.1 - - [20/Sep/2025:09:20:46 +0000] "GET / HTTP/1.1" 500 132286 1.2886
+172.18.0.1 - - [20/Sep/2025:09:20:47 +0000] "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 60103 0.2926
+172.18.0.1 - - [20/Sep/2025:09:21:34 +0000] "GET / HTTP/1.1" 200 - 0.5929
+172.18.0.1 - - [20/Sep/2025:09:21:34 +0000] "GET /assets/application-8b441ae0.css HTTP/1.1" 200 491 0.4268
+172.18.0.1 - - [20/Sep/2025:09:21:34 +0000] "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 60103 0.4860
+172.18.0.1 - - [20/Sep/2025:09:21:35 +0000] "POST /auth/google_oauth2 HTTP/1.1" 302 335 0.1662
+172.18.0.1 - - [20/Sep/2025:09:21:39 +0000] "GET /auth/google_oauth2/callback?state=bb59b9cee998b2a3d234b68aafa2835d66c08651090380dd&code=4%2F0AVGzR1BeDgSGFyYxUSlhmhcMulKlZRzTPQpl8-KoPdfZFo4q2UYcHIkuAeq_SM1CzrIHDg&scope=email+profile+https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fuserinfo.email+https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fuserinfo.profile+openid&authuser=0&prompt=none HTTP/1.1" 500 155509 1.3573
+172.18.0.1 - - [20/Sep/2025:09:21:40 +0000] "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 60103 0.3645
+172.18.0.1 - - [20/Sep/2025:09:21:58 +0000] "GET /auth/google_oauth2/callback?state=bb59b9cee998b2a3d234b68aafa2835d66c08651090380dd&code=4%2F0AVGzR1BeDgSGFyYxUSlhmhcMulKlZRzTPQpl8-KoPdfZFo4q2UYcHIkuAeq_SM1CzrIHDg&scope=email+profile+https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fuserinfo.email+https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fuserinfo.profile+openid&authuser=0&prompt=none HTTP/1.1" 500 111427 0.5792
+172.18.0.1 - - [20/Sep/2025:09:21:58 +0000] "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 60103 0.3184
+172.18.0.1 - - [20/Sep/2025:09:22:00 +0000] "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 60103 0.2509
+172.18.0.1 - - [20/Sep/2025:09:22:00 +0000] "GET /assets/application-8b441ae0.css HTTP/1.1" 200 491 0.2730
+172.18.0.1 - - [20/Sep/2025:09:22:00 +0000] "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 60103 0.2068
+172.18.0.1 - - [20/Sep/2025:09:22:01 +0000] "POST /auth/google_oauth2 HTTP/1.1" 302 335 0.0359
+172.18.0.1 - - [20/Sep/2025:09:22:05 +0000] "GET /auth/google_oauth2/callback?state=c4561c0aa5aebfb9aeff979dd78d85ec3ed3f2a47c906fa5&code=4%2F0AVGzR1AYtPUbI7C6rMLncm7ddRZgiiDjNs37ZJxVBAp0vy9eXBe4WSQ74G-UmRLTXzj_HA&scope=email+profile+https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fuserinfo.email+https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fuserinfo.profile+openid&authuser=0&prompt=none HTTP/1.1" 500 156600 1.6243
+172.18.0.1 - - [20/Sep/2025:09:22:06 +0000] "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 60103 0.2575
+172.18.0.1 - - [20/Sep/2025:09:24:03 +0000] "GET /auth/google_oauth2/callback?state=c4561c0aa5aebfb9aeff979dd78d85ec3ed3f2a47c906fa5&code=4%2F0AVGzR1AYtPUbI7C6rMLncm7ddRZgiiDjNs37ZJxVBAp0vy9eXBe4WSQ74G-UmRLTXzj_HA&scope=email+profile+https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fuserinfo.email+https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fuserinfo.profile+openid&authuser=0&prompt=none HTTP/1.1" 500 111427 0.5508
+172.18.0.1 - - [20/Sep/2025:09:24:04 +0000] "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 60199 0.2970
+172.18.0.1 - - [20/Sep/2025:09:24:09 +0000] "GET /auth/google_oauth2/callback?state=c4561c0aa5aebfb9aeff979dd78d85ec3ed3f2a47c906fa5&code=4%2F0AVGzR1D7qgOpCvZLGFx7gphXhKfE5L5XELmfVR37sfISx-PwoIRZ4nZqfMxLXxQ6pQgUfQ&scope=email+profile+https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fuserinfo.profile+https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fuserinfo.email+openid&authuser=0&prompt=none HTTP/1.1" 500 138727 1.1182
+172.18.0.1 - - [20/Sep/2025:09:24:10 +0000] "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 60199 0.2834
+172.18.0.1 - - [20/Sep/2025:09:24:36 +0000] "GET /auth/google_oauth2/callback?state=c4561c0aa5aebfb9aeff979dd78d85ec3ed3f2a47c906fa5&code=4%2F0AVGzR1D7qgOpCvZLGFx7gphXhKfE5L5XELmfVR37sfISx-PwoIRZ4nZqfMxLXxQ6pQgUfQ&scope=email+profile+https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fuserinfo.profile+https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fuserinfo.email+openid&authuser=0&prompt=none HTTP/1.1" 500 111575 0.7933
+172.18.0.1 - - [20/Sep/2025:09:24:36 +0000] "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 60103 0.2559
+172.18.0.1 - - [20/Sep/2025:09:24:40 +0000] "GET /auth/google_oauth2/callback?state=c4561c0aa5aebfb9aeff979dd78d85ec3ed3f2a47c906fa5&code=4%2F0AVGzR1Dii_LrBOWVfTSFewCK1IKA9HeLir031qLhgRUoMdzqOglhd58XdNAZvf7jPQiaSw&scope=email+profile+https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fuserinfo.email+openid+https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fuserinfo.profile&authuser=0&prompt=none HTTP/1.1" 500 155678 1.2038
+172.18.0.1 - - [20/Sep/2025:09:24:41 +0000] "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 60199 0.2198
+172.18.0.1 - - [20/Sep/2025:09:24:53 +0000] "GET /auth/google_oauth2/callback?state=c4561c0aa5aebfb9aeff979dd78d85ec3ed3f2a47c906fa5&code=4%2F0AVGzR1Dii_LrBOWVfTSFewCK1IKA9HeLir031qLhgRUoMdzqOglhd58XdNAZvf7jPQiaSw&scope=email+profile+https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fuserinfo.email+openid+https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fuserinfo.profile&authuser=0&prompt=none HTTP/1.1" 500 111575 0.6357
+172.18.0.1 - - [20/Sep/2025:09:24:53 +0000] "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 60199 0.2142
+172.18.0.1 - - [20/Sep/2025:09:24:58 +0000] "GET /auth/google_oauth2/callback?state=c4561c0aa5aebfb9aeff979dd78d85ec3ed3f2a47c906fa5&code=4%2F0AVGzR1AEMUejCH16k1swBzuCcR17fA75Iqx2QCax_uI5yW0Eda0hYbE2UA6pcH91gJ4qPQ&scope=email+profile+https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fuserinfo.profile+https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fuserinfo.email+openid&authuser=0&prompt=none HTTP/1.1" 302 - 0.8854
+172.18.0.1 - - [20/Sep/2025:09:24:58 +0000] "GET / HTTP/1.1" 200 - 0.2504
+172.18.0.1 - - [20/Sep/2025:09:24:59 +0000] "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 60061 0.2836
+172.18.0.1 - - [20/Sep/2025:09:24:59 +0000] "GET /assets/application-8b441ae0.css HTTP/1.1" 200 491 0.2993
+172.18.0.1 - - [20/Sep/2025:09:25:01 +0000] "POST /auth/google_oauth2 HTTP/1.1" 302 335 0.0303
+172.18.0.1 - - [20/Sep/2025:09:25:04 +0000] "GET /auth/google_oauth2/callback?state=ca1daac2c636e64db4f608cf0118bcaa74afd3346e44718a&code=4%2F0AVGzR1Cw-JaFFpjA_mli62mgJzkC_lyWhJivhOrXcTxn4Ut9pBtzLRzh1wfOzKUdU8mdaQ&scope=email+profile+https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fuserinfo.profile+openid+https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fuserinfo.email&authuser=0&prompt=none HTTP/1.1" 302 - 0.7336
+172.18.0.1 - - [20/Sep/2025:09:25:04 +0000] "GET / HTTP/1.1" 200 - 0.1930
+172.18.0.1 - - [20/Sep/2025:09:25:05 +0000] "GET /assets/application-8b441ae0.css HTTP/1.1" 200 491 0.2124
+172.18.0.1 - - [20/Sep/2025:09:25:05 +0000] "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 59965 0.2956
+172.18.0.1 - - [20/Sep/2025:09:25:56 +0000] "GET / HTTP/1.1" 200 - 0.9024
+172.18.0.1 - - [20/Sep/2025:09:25:56 +0000] "GET /assets/application-8b441ae0.css HTTP/1.1" 200 491 0.2849
+172.18.0.1 - - [20/Sep/2025:09:25:56 +0000] "GET /icon.svg HTTP/1.1" 200 122 0.0125
+172.18.0.1 - - [20/Sep/2025:09:25:56 +0000] "GET /icon.png HTTP/1.1" 200 4166 0.0104
+172.18.0.1 - - [20/Sep/2025:09:25:57 +0000] "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 59965 0.4757
+172.18.0.1 - - [20/Sep/2025:09:25:58 +0000] "POST /auth/google_oauth2 HTTP/1.1" 302 335 0.0355
+172.18.0.1 - - [20/Sep/2025:09:26:01 +0000] "GET /auth/google_oauth2/callback?state=599c285420f20d19d5b5c569ce71aad6cd197650ee6cbd6e&code=4%2F0AVGzR1C3vFTfJ7tFeM_mVKTpAedhecqtgZhL-Avl3XhAe7rBY7cbR_YCb3Ms5G3lTiJeNQ&scope=email+profile+openid+https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fuserinfo.profile+https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fuserinfo.email&authuser=0&prompt=none HTTP/1.1" 302 - 0.9006
+172.18.0.1 - - [20/Sep/2025:09:26:01 +0000] "GET / HTTP/1.1" 200 - 0.1611
+172.18.0.1 - - [20/Sep/2025:09:26:02 +0000] "GET /assets/application-8b441ae0.css HTTP/1.1" 200 491 0.2321
+172.18.0.1 - - [20/Sep/2025:09:26:02 +0000] "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 60061 0.3613
+172.18.0.1 - - [20/Sep/2025:09:26:32 +0000] "GET / HTTP/1.1" 200 - 0.4338
+172.18.0.1 - - [20/Sep/2025:09:26:32 +0000] "GET /assets/application-8b441ae0.css HTTP/1.1" 200 491 0.2710
+172.18.0.1 - - [20/Sep/2025:09:26:32 +0000] "GET /icon.svg HTTP/1.1" 200 122 0.0111
+172.18.0.1 - - [20/Sep/2025:09:26:32 +0000] "GET /icon.png HTTP/1.1" 200 4166 0.0062
+172.18.0.1 - - [20/Sep/2025:09:26:32 +0000] "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 59965 0.3937
+172.18.0.1 - - [20/Sep/2025:09:26:32 +0000] "POST /auth/google_oauth2 HTTP/1.1" 302 335 0.0318
+172.18.0.1 - - [20/Sep/2025:09:26:36 +0000] "GET /auth/google_oauth2/callback?state=b47bc6a54133c629a911225f583c7abbe13a3cb85ed65500&code=4%2F0AVGzR1DjpcvivYE_nubuTdePf4rLjxNAbC3ABb4ZX-iBO2EcihZTkUepgQid5iXVBsq1Dw&scope=email+profile+openid+https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fuserinfo.email+https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fuserinfo.profile&authuser=0&prompt=none HTTP/1.1" 302 - 0.8206
+172.18.0.1 - - [20/Sep/2025:09:26:36 +0000] "GET / HTTP/1.1" 200 - 0.1576
+172.18.0.1 - - [20/Sep/2025:09:26:36 +0000] "GET /assets/application-8b441ae0.css HTTP/1.1" 200 491 0.2445
+172.18.0.1 - - [20/Sep/2025:09:26:36 +0000] "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 59965 0.3646
+172.18.0.1 - - [20/Sep/2025:09:27:01 +0000] "GET / HTTP/1.1" 200 - 0.6004
+172.18.0.1 - - [20/Sep/2025:09:27:02 +0000] "GET /assets/application-8b441ae0.css HTTP/1.1" 200 491 0.2954
+172.18.0.1 - - [20/Sep/2025:09:27:02 +0000] "GET /icon.svg HTTP/1.1" 200 122 0.0196
+172.18.0.1 - - [20/Sep/2025:09:27:02 +0000] "GET /icon.png HTTP/1.1" 200 4166 0.0055
+172.18.0.1 - - [20/Sep/2025:09:27:02 +0000] "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 60061 0.3996
+172.18.0.1 - - [20/Sep/2025:09:27:02 +0000] "POST /auth/google_oauth2 HTTP/1.1" 302 335 0.0290
+172.18.0.1 - - [20/Sep/2025:09:27:06 +0000] "GET /auth/google_oauth2/callback?state=23acef358ef98202b2821d80d44b3759359d5816a9386c53&code=4%2F0AVGzR1DrBvPP2tij_xdSuwzZVVclZnxhA80ZUnryT7KRACKvxwPFyzIOjLxljtyFoF7aZw&scope=email+profile+openid+https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fuserinfo.profile+https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fuserinfo.email&authuser=0&prompt=none HTTP/1.1" 500 156979 1.5290
+172.18.0.1 - - [20/Sep/2025:09:27:07 +0000] "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 60210 0.2739
+172.18.0.1 - - [20/Sep/2025:09:27:07 +0000] "GET /favicon.ico HTTP/1.1" 404 60167 0.2698
+172.18.0.1 - - [20/Sep/2025:09:28:04 +0000] "GET /auth/google_oauth2/callback?state=23acef358ef98202b2821d80d44b3759359d5816a9386c53&code=4%2F0AVGzR1DrBvPP2tij_xdSuwzZVVclZnxhA80ZUnryT7KRACKvxwPFyzIOjLxljtyFoF7aZw&scope=email+profile+openid+https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fuserinfo.profile+https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fuserinfo.email&authuser=0&prompt=none HTTP/1.1" 500 111586 0.6166
+172.18.0.1 - - [20/Sep/2025:09:28:04 +0000] "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 60210 0.2407
+172.18.0.1 - - [20/Sep/2025:09:28:07 +0000] "GET /assets/application-8b441ae0.css HTTP/1.1" 200 491 0.2314
+172.18.0.1 - - [20/Sep/2025:09:28:07 +0000] "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 60210 0.2591
+172.18.0.1 - - [20/Sep/2025:09:28:07 +0000] "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 60210 0.1461
+172.18.0.1 - - [20/Sep/2025:09:28:08 +0000] "GET / HTTP/1.1" 200 - 0.2029
+172.18.0.1 - - [20/Sep/2025:09:28:08 +0000] "GET /assets/application-8b441ae0.css HTTP/1.1" 200 491 0.2122
+172.18.0.1 - - [20/Sep/2025:09:28:08 +0000] "GET /icon.svg HTTP/1.1" 200 122 0.0075
+172.18.0.1 - - [20/Sep/2025:09:28:08 +0000] "GET /icon.png HTTP/1.1" 200 4166 0.0068
+172.18.0.1 - - [20/Sep/2025:09:28:08 +0000] "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 60210 0.2741
+172.18.0.1 - - [20/Sep/2025:09:28:09 +0000] "POST /auth/google_oauth2 HTTP/1.1" 302 335 0.0345
+172.18.0.1 - - [20/Sep/2025:09:28:13 +0000] "GET /auth/google_oauth2/callback?state=f34b244eaf64ee4feb033ee24aae99211e0da3ac69083ff7&code=4%2F0AVGzR1DmS8oqC18EceYi6HbfMhvXh8kc_ms9igZMH9hkEEx3JYjbZ4eHd83-G_hAusN2MA&scope=email+profile+https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fuserinfo.profile+https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fuserinfo.email+openid&authuser=0&prompt=none HTTP/1.1" 302 - 0.9473
+172.18.0.1 - - [20/Sep/2025:09:28:13 +0000] "GET / HTTP/1.1" 200 - 0.3303
+172.18.0.1 - - [20/Sep/2025:09:28:13 +0000] "GET /assets/application-8b441ae0.css HTTP/1.1" 200 491 0.2974
+172.18.0.1 - - [20/Sep/2025:09:28:14 +0000] "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 60061 0.4013
+172.18.0.1 - - [20/Sep/2025:09:28:36 +0000] "GET / HTTP/1.1" 200 - 0.5172
+172.18.0.1 - - [20/Sep/2025:09:28:37 +0000] "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 60061 0.3324
+172.18.0.1 - - [20/Sep/2025:09:28:37 +0000] "GET /assets/application-8b441ae0.css HTTP/1.1" 200 491 0.3167
+172.18.0.1 - - [20/Sep/2025:09:28:37 +0000] "GET /icon.svg HTTP/1.1" 200 122 0.0091
+172.18.0.1 - - [20/Sep/2025:09:28:37 +0000] "GET /icon.png HTTP/1.1" 200 4166 0.0053
+172.18.0.1 - - [20/Sep/2025:09:28:39 +0000] "GET /log_out HTTP/1.1" 302 - 0.2006
+172.18.0.1 - - [20/Sep/2025:09:28:40 +0000] "GET / HTTP/1.1" 200 - 0.1926
+172.18.0.1 - - [20/Sep/2025:09:28:40 +0000] "GET /assets/application-8b441ae0.css HTTP/1.1" 200 491 0.2234
+172.18.0.1 - - [20/Sep/2025:09:28:40 +0000] "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 60050 0.3292
+172.18.0.1 - - [20/Sep/2025:09:28:41 +0000] "POST /auth/google_oauth2 HTTP/1.1" 302 335 0.0532
+172.18.0.1 - - [20/Sep/2025:09:28:44 +0000] "GET /auth/google_oauth2/callback?state=07e35cf833009157e13d5bbfef146b92430139a5ceda55c4&code=4%2F0AVGzR1Cq74IZjhuCQK5b0asf-3fXnWwFyXY7eJdlBaCBnMjA9ywyu8QnpZI4h8SxjJae_Q&scope=email+profile+https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fuserinfo.email+https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fuserinfo.profile+openid&authuser=0&prompt=none HTTP/1.1" 302 - 0.7374
+172.18.0.1 - - [20/Sep/2025:09:28:45 +0000] "GET / HTTP/1.1" 200 - 0.1850
+172.18.0.1 - - [20/Sep/2025:09:28:45 +0000] "GET /assets/application-8b441ae0.css HTTP/1.1" 200 491 0.2285
+172.18.0.1 - - [20/Sep/2025:09:28:45 +0000] "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 60061 0.3544
+172.18.0.1 - - [20/Sep/2025:09:29:01 +0000] "GET / HTTP/1.1" 500 154044 1.9441
+172.18.0.1 - - [20/Sep/2025:09:29:02 +0000] "GET /favicon.ico HTTP/1.1" 404 60114 0.3548
+172.18.0.1 - - [20/Sep/2025:09:29:02 +0000] "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 60061 0.7208
+172.18.0.1 - - [20/Sep/2025:09:29:36 +0000] "GET / HTTP/1.1" 500 153903 0.9656
+172.18.0.1 - - [20/Sep/2025:09:29:36 +0000] "GET /favicon.ico HTTP/1.1" 404 60114 0.2262
+172.18.0.1 - - [20/Sep/2025:09:29:36 +0000] "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 60061 0.2625
+172.18.0.1 - - [20/Sep/2025:09:29:44 +0000] "GET / HTTP/1.1" 200 - 0.5042
+172.18.0.1 - - [20/Sep/2025:09:29:45 +0000] "GET /assets/application-8b441ae0.css HTTP/1.1" 200 491 0.3051
+172.18.0.1 - - [20/Sep/2025:09:29:45 +0000] "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 60061 0.3210
+172.18.0.1 - - [20/Sep/2025:09:29:45 +0000] "GET /icon.svg HTTP/1.1" 200 122 0.0127
+172.18.0.1 - - [20/Sep/2025:09:29:45 +0000] "GET /icon.png HTTP/1.1" 200 4166 0.0041
+172.18.0.1 - - [20/Sep/2025:09:30:11 +0000] "GET / HTTP/1.1" 200 - 0.4589
+172.18.0.1 - - [20/Sep/2025:09:30:11 +0000] "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 60061 0.3234
+172.18.0.1 - - [20/Sep/2025:09:30:11 +0000] "GET /assets/application-8b441ae0.css HTTP/1.1" 200 491 0.3676
+172.18.0.1 - - [20/Sep/2025:09:30:11 +0000] "GET /icon.svg HTTP/1.1" 200 122 0.0116
+172.18.0.1 - - [20/Sep/2025:09:30:11 +0000] "GET /icon.png HTTP/1.1" 200 4166 0.0094
+172.18.0.1 - - [20/Sep/2025:09:30:12 +0000] "POST /auth/google_oauth2 HTTP/1.1" 302 335 0.0303
+172.18.0.1 - - [20/Sep/2025:09:30:15 +0000] "GET /auth/google_oauth2/callback?state=11208aae1b3645ebc427ba08ef6447f31c2df37f75c7b554&code=4%2F0AVGzR1DBDiYfI2buPPSuNi-bt8YCUafxvQ8gSlQ_ERG8Hcs6hqwwECzTtsqwbRIXpGhAYw&scope=email+profile+https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fuserinfo.profile+openid+https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fuserinfo.email&authuser=0&prompt=none HTTP/1.1" 302 - 0.8136
+172.18.0.1 - - [20/Sep/2025:09:30:16 +0000] "GET / HTTP/1.1" 200 - 0.1613
+172.18.0.1 - - [20/Sep/2025:09:30:16 +0000] "GET /assets/application-8b441ae0.css HTTP/1.1" 200 491 0.1910
+172.18.0.1 - - [20/Sep/2025:09:30:16 +0000] "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 60050 0.3293
+172.18.0.1 - - [20/Sep/2025:09:30:34 +0000] "GET / HTTP/1.1" 500 155196 0.9770
+172.18.0.1 - - [20/Sep/2025:09:30:34 +0000] "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 60050 0.3094
+172.18.0.1 - - [20/Sep/2025:09:30:35 +0000] "GET /favicon.ico HTTP/1.1" 404 60103 0.3312
+172.18.0.1 - - [20/Sep/2025:09:30:47 +0000] "GET / HTTP/1.1" 500 153892 0.8485
+172.18.0.1 - - [20/Sep/2025:09:30:47 +0000] "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 60050 0.2469
+172.18.0.1 - - [20/Sep/2025:09:30:47 +0000] "GET /favicon.ico HTTP/1.1" 404 60103 0.2496
+172.18.0.1 - - [20/Sep/2025:09:31:08 +0000] "GET /auth/google_oauth2/callback?state=11208aae1b3645ebc427ba08ef6447f31c2df37f75c7b554&code=4%2F0AVGzR1A-wj74_zhAzH9acGkl-gzfoLnZS4CpWhp5-6rWt0KV8-aBucp6WyvnIP7lAA9cVA&scope=email+profile+https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fuserinfo.profile+https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fuserinfo.email+openid&authuser=0&prompt=none HTTP/1.1" 500 108397 0.3514
+172.18.0.1 - - [20/Sep/2025:09:31:08 +0000] "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 60050 0.2566
+172.18.0.1 - - [20/Sep/2025:09:31:12 +0000] "GET /icon.svg HTTP/1.1" 200 122 0.0296
+172.18.0.1 - - [20/Sep/2025:09:31:12 +0000] "GET /assets/application-8b441ae0.css HTTP/1.1" 200 491 0.2356
+172.18.0.1 - - [20/Sep/2025:09:31:13 +0000] "GET /icon.png HTTP/1.1" 200 4166 0.0465
+172.18.0.1 - - [20/Sep/2025:09:31:13 +0000] "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 60050 0.3903
+172.18.0.1 - - [20/Sep/2025:09:31:13 +0000] "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 60050 0.2014
+172.18.0.1 - - [20/Sep/2025:09:31:14 +0000] "GET / HTTP/1.1" 500 153892 0.6646
+172.18.0.1 - - [20/Sep/2025:09:31:14 +0000] "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 60050 0.2490
+172.18.0.1 - - [20/Sep/2025:09:31:20 +0000] "GET / HTTP/1.1" 200 - 0.4372
+172.18.0.1 - - [20/Sep/2025:09:31:21 +0000] "GET /assets/application-8b441ae0.css HTTP/1.1" 200 491 0.2560
+172.18.0.1 - - [20/Sep/2025:09:31:21 +0000] "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 60050 0.2986
+172.18.0.1 - - [20/Sep/2025:09:31:21 +0000] "GET /icon.svg HTTP/1.1" 200 122 0.0166
+172.18.0.1 - - [20/Sep/2025:09:31:21 +0000] "GET /icon.png HTTP/1.1" 200 4166 0.0112
+172.18.0.1 - - [20/Sep/2025:09:31:21 +0000] "POST /auth/google_oauth2 HTTP/1.1" 302 335 0.0292
+172.18.0.1 - - [20/Sep/2025:09:31:25 +0000] "GET /auth/google_oauth2/callback?state=3447c58ab528ad149179c568317e47eeb9856b39ed59332a&code=4%2F0AVGzR1AmZhG0g8Xfw5Qv3h8nKCvIqC1njcpboBl0KXseS-9ObyS3TFLGGqU87VPO-LulGw&scope=email+profile+https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fuserinfo.email+https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fuserinfo.profile+openid&authuser=0&prompt=none HTTP/1.1" 302 - 0.8017
+172.18.0.1 - - [20/Sep/2025:09:31:25 +0000] "GET / HTTP/1.1" 200 - 0.1633
+172.18.0.1 - - [20/Sep/2025:09:31:25 +0000] "GET /assets/application-8b441ae0.css HTTP/1.1" 200 491 0.2165
+172.18.0.1 - - [20/Sep/2025:09:31:25 +0000] "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 60050 0.2981
+172.18.0.1 - - [20/Sep/2025:09:31:38 +0000] "POST /auth/google_oauth2 HTTP/1.1" 302 335 0.1350
+172.18.0.1 - - [20/Sep/2025:09:31:42 +0000] "GET /auth/google_oauth2/callback?state=b96f1877fcc46d558cc47ce71b58c49ad9db3d0d1947e63e&code=4%2F0AVGzR1DtXGi5fLXGK8fvETFY3n6QyYAISvJydtbbBQXaA7-znU--8SbKwlt8XKBsyHMYeA&scope=email+profile+https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fuserinfo.email+https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fuserinfo.profile+openid&authuser=0&prompt=none HTTP/1.1" 500 155638 1.3614
+172.18.0.1 - - [20/Sep/2025:09:31:42 +0000] "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 60199 0.2932
+172.18.0.1 - - [20/Sep/2025:09:31:42 +0000] "GET /favicon.ico HTTP/1.1" 404 60252 0.2593
+172.18.0.1 - - [20/Sep/2025:09:31:54 +0000] "GET /auth/google_oauth2/callback?state=b96f1877fcc46d558cc47ce71b58c49ad9db3d0d1947e63e&code=4%2F0AVGzR1DtXGi5fLXGK8fvETFY3n6QyYAISvJydtbbBQXaA7-znU--8SbKwlt8XKBsyHMYeA&scope=email+profile+https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fuserinfo.email+https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fuserinfo.profile+openid&authuser=0&prompt=none HTTP/1.1" 500 111575 0.7232
+172.18.0.1 - - [20/Sep/2025:09:31:54 +0000] "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 60199 0.3664
+172.18.0.1 - - [20/Sep/2025:09:31:54 +0000] "GET /favicon.ico HTTP/1.1" 404 60252 0.2030
+172.18.0.1 - - [20/Sep/2025:09:31:56 +0000] "GET /assets/application-8b441ae0.css HTTP/1.1" 200 491 0.2240
+172.18.0.1 - - [20/Sep/2025:09:31:56 +0000] "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 60199 0.2824
+172.18.0.1 - - [20/Sep/2025:09:31:57 +0000] "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 60199 0.1731
+172.18.0.1 - - [20/Sep/2025:09:31:57 +0000] "POST /auth/google_oauth2 HTTP/1.1" 302 335 0.0294
+172.18.0.1 - - [20/Sep/2025:09:32:01 +0000] "GET /auth/google_oauth2/callback?state=dda2d3efc2bcc390370ed6fa75d048bd177b0f52ff120690&code=4%2F0AVGzR1C_nvhVqoRezceFC8PjPCYz8uZ5T_wfynWDs7kh10AIbIpTomXp9sM9CGbk_DoS2g&scope=email+profile+openid+https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fuserinfo.profile+https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fuserinfo.email&authuser=0&prompt=none HTTP/1.1" 500 155687 1.6336
+172.18.0.1 - - [20/Sep/2025:09:32:02 +0000] "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 60199 0.2438
+172.18.0.1 - - [20/Sep/2025:09:32:22 +0000] "GET /auth/google_oauth2/callback?state=dda2d3efc2bcc390370ed6fa75d048bd177b0f52ff120690&code=4%2F0AVGzR1C_nvhVqoRezceFC8PjPCYz8uZ5T_wfynWDs7kh10AIbIpTomXp9sM9CGbk_DoS2g&scope=email+profile+openid+https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fuserinfo.profile+https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fuserinfo.email&authuser=0&prompt=none HTTP/1.1" 500 111575 0.7780
+172.18.0.1 - - [20/Sep/2025:09:32:22 +0000] "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 60199 0.2522
+172.18.0.1 - - [20/Sep/2025:09:32:23 +0000] "GET /favicon.ico HTTP/1.1" 404 60252 0.2750
+172.18.0.1 - - [20/Sep/2025:09:32:26 +0000] "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 60199 0.2405
+172.18.0.1 - - [20/Sep/2025:09:32:26 +0000] "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 60199 0.2868
+172.18.0.1 - - [20/Sep/2025:09:32:26 +0000] "GET / HTTP/1.1" 200 - 0.2024
+172.18.0.1 - - [20/Sep/2025:09:32:27 +0000] "GET /assets/application-8b441ae0.css HTTP/1.1" 200 491 0.2038
+172.18.0.1 - - [20/Sep/2025:09:32:27 +0000] "GET /icon.svg HTTP/1.1" 200 122 0.0092
+172.18.0.1 - - [20/Sep/2025:09:32:27 +0000] "GET /icon.png HTTP/1.1" 200 4166 0.0125
+172.18.0.1 - - [20/Sep/2025:09:32:27 +0000] "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 60199 0.3011
+172.18.0.1 - - [20/Sep/2025:09:32:27 +0000] "POST /auth/google_oauth2 HTTP/1.1" 302 335 0.0370
+172.18.0.1 - - [20/Sep/2025:09:32:30 +0000] "GET /auth/google_oauth2/callback?state=904fd94f9635168c37ad43a360b82485ffa240280ff59866&code=4%2F0AVGzR1AndsVKaK5Ba_3Ee9RaegfZicsNf1BCo5S37791006nF619r_KkyQN_Ci5_-uzg2g&scope=email+profile+openid+https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fuserinfo.email+https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fuserinfo.profile&authuser=0&prompt=none HTTP/1.1" 302 - 0.8681
+172.18.0.1 - - [20/Sep/2025:09:32:30 +0000] "GET / HTTP/1.1" 200 - 0.1695
+172.18.0.1 - - [20/Sep/2025:09:32:31 +0000] "GET /assets/application-8b441ae0.css HTTP/1.1" 200 491 0.2930
+172.18.0.1 - - [20/Sep/2025:09:32:31 +0000] "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 60061 0.3689
+172.18.0.1 - - [20/Sep/2025:09:32:34 +0000] "GET / HTTP/1.1" 200 - 0.2568
+172.18.0.1 - - [20/Sep/2025:09:32:34 +0000] "GET /assets/application-8b441ae0.css HTTP/1.1" 200 491 0.2244
+172.18.0.1 - - [20/Sep/2025:09:32:35 +0000] "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 60061 0.3440
+172.18.0.1 - - [20/Sep/2025:09:32:35 +0000] "GET /icon.svg HTTP/1.1" 200 122 0.0096
+172.18.0.1 - - [20/Sep/2025:09:32:35 +0000] "GET /icon.png HTTP/1.1" 200 4166 0.0102
+172.18.0.1 - - [20/Sep/2025:09:32:35 +0000] "GET / HTTP/1.1" 200 - 0.4376
+172.18.0.1 - - [20/Sep/2025:09:32:35 +0000] "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 60061 0.2400
+172.18.0.1 - - [20/Sep/2025:09:32:35 +0000] "GET /assets/application-8b441ae0.css HTTP/1.1" 200 491 0.2798
+172.18.0.1 - - [20/Sep/2025:09:32:36 +0000] "GET / HTTP/1.1" 200 - 0.1895
+172.18.0.1 - - [20/Sep/2025:09:32:36 +0000] "GET /assets/application-8b441ae0.css HTTP/1.1" 200 491 0.2484
+172.18.0.1 - - [20/Sep/2025:09:32:36 +0000] "GET /icon.svg HTTP/1.1" 200 122 0.0108
+172.18.0.1 - - [20/Sep/2025:09:32:36 +0000] "GET /icon.png HTTP/1.1" 200 4166 0.0086
+172.18.0.1 - - [20/Sep/2025:09:32:36 +0000] "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 60061 0.3422

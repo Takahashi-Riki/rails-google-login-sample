@@ -1,0 +1,2726 @@
+  [1m[35m (59.9ms)[0m  [1m[35mCREATE DATABASE `app_development` DEFAULT CHARACTER SET `utf8mb4` /*application='App'*/[0m
+  [1m[35m (61.6ms)[0m  [1m[35mCREATE DATABASE `app_test` DEFAULT CHARACTER SET `utf8mb4` /*application='App'*/[0m
+Started GET "/" for 172.18.0.1 at 2025-09-20 06:17:52 +0000
+Cannot render console from 172.18.0.1! Allowed networks: 127.0.0.0/127.255.255.255, ::1
+  [1m[35m (58.3ms)[0m  [1m[35mCREATE TABLE `schema_migrations` (`version` varchar(255) NOT NULL PRIMARY KEY) /*application='App'*/[0m
+  [1m[35m (197.3ms)[0m  [1m[35mCREATE TABLE `ar_internal_metadata` (`key` varchar(255) NOT NULL PRIMARY KEY, `value` varchar(255), `created_at` datetime(6) NOT NULL, `updated_at` datetime(6) NOT NULL) /*application='App'*/[0m
+  [1m[36mActiveRecord::SchemaMigration Load (9.8ms)[0m  [1m[34mSELECT `schema_migrations`.`version` FROM `schema_migrations` ORDER BY `schema_migrations`.`version` ASC /*application='App'*/[0m
+Processing by Rails::WelcomeController#index as */*
+  Rendering /usr/local/bundle/gems/railties-8.0.2.1/lib/rails/templates/rails/welcome/index.html.erb
+  Rendered /usr/local/bundle/gems/railties-8.0.2.1/lib/rails/templates/rails/welcome/index.html.erb (Duration: 4.9ms | GC: 0.0ms)
+Completed 200 OK in 1288ms (Views: 110.8ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 3.7ms)
+
+
+Started HEAD "/" for 172.18.0.1 at 2025-09-20 06:17:55 +0000
+Cannot render console from 172.18.0.1! Allowed networks: 127.0.0.0/127.255.255.255, ::1
+Processing by Rails::WelcomeController#index as */*
+  Rendering /usr/local/bundle/gems/railties-8.0.2.1/lib/rails/templates/rails/welcome/index.html.erb
+  Rendered /usr/local/bundle/gems/railties-8.0.2.1/lib/rails/templates/rails/welcome/index.html.erb (Duration: 4.4ms | GC: 0.0ms)
+Completed 200 OK in 176ms (Views: 12.1ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+Started GET "/" for 172.18.0.1 at 2025-09-20 06:18:23 +0000
+Cannot render console from 172.18.0.1! Allowed networks: 127.0.0.0/127.255.255.255, ::1
+Processing by Rails::WelcomeController#index as HTML
+  Rendering /usr/local/bundle/gems/railties-8.0.2.1/lib/rails/templates/rails/welcome/index.html.erb
+  Rendered /usr/local/bundle/gems/railties-8.0.2.1/lib/rails/templates/rails/welcome/index.html.erb (Duration: 3.6ms | GC: 0.0ms)
+Completed 200 OK in 254ms (Views: 6.9ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+Started GET "/" for 172.18.0.1 at 2025-09-20 06:28:52 +0000
+Cannot render console from 172.18.0.1! Allowed networks: 127.0.0.0/127.255.255.255, ::1
+  [1m[36mActiveRecord::SchemaMigration Load (1.0ms)[0m  [1m[34mSELECT `schema_migrations`.`version` FROM `schema_migrations` ORDER BY `schema_migrations`.`version` ASC /*application='App'*/[0m
+Processing by Rails::WelcomeController#index as HTML
+  Rendering /usr/local/bundle/gems/railties-8.0.2.1/lib/rails/templates/rails/welcome/index.html.erb
+  Rendered /usr/local/bundle/gems/railties-8.0.2.1/lib/rails/templates/rails/welcome/index.html.erb (Duration: 2.0ms | GC: 0.0ms)
+Completed 200 OK in 289ms (Views: 15.8ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+Started GET "/auth/google_oauth2" for 172.18.0.1 at 2025-09-20 06:29:29 +0000
+Cannot render console from 172.18.0.1! Allowed networks: 127.0.0.0/127.255.255.255, ::1
+  
+ActionController::RoutingError (No route matches [GET] "/auth/google_oauth2"):
+  
+Started GET "/favicon.ico" for 172.18.0.1 at 2025-09-20 06:29:30 +0000
+Cannot render console from 172.18.0.1! Allowed networks: 127.0.0.0/127.255.255.255, ::1
+  
+ActionController::RoutingError (No route matches [GET] "/favicon.ico"):
+  
+  [1m[35mSQL (3.8ms)[0m  [1m[34mSELECT GET_LOCK('5277929974492897470', 0) /*application='App'*/[0m
+  [1m[36mActiveRecord::SchemaMigration Load (0.6ms)[0m  [1m[34mSELECT `schema_migrations`.`version` FROM `schema_migrations` ORDER BY `schema_migrations`.`version` ASC /*application='App'*/[0m
+  [1m[36mActiveRecord::InternalMetadata Load (96.8ms)[0m  [1m[34mSELECT * FROM `ar_internal_metadata` WHERE `ar_internal_metadata`.`key` = 'environment' ORDER BY `ar_internal_metadata`.`key` ASC LIMIT 1 /*application='App'*/[0m
+  [1m[36mActiveRecord::InternalMetadata Create (38.1ms)[0m  [1m[32mINSERT INTO `ar_internal_metadata` (`key`, `value`, `created_at`, `updated_at`) VALUES ('environment', 'development', '2025-09-20 06:30:18.509118', '2025-09-20 06:30:18.509122') /*application='App'*/[0m
+Migrating to CreateUsers (20250920063004)
+  [1m[35m (81.2ms)[0m  [1m[35mCREATE TABLE `users` (`id` bigint NOT NULL AUTO_INCREMENT PRIMARY KEY, `name` varchar(255), `email` varchar(255), `created_at` datetime(6) NOT NULL, `updated_at` datetime(6) NOT NULL) /*application='App'*/[0m
+  [1m[36mActiveRecord::SchemaMigration Create (3.4ms)[0m  [1m[32mINSERT INTO `schema_migrations` (`version`) VALUES ('20250920063004') /*application='App'*/[0m
+  [1m[35mSQL (2.0ms)[0m  [1m[34mSELECT RELEASE_LOCK('5277929974492897470') /*application='App'*/[0m
+  [1m[36mActiveRecord::SchemaMigration Load (0.5ms)[0m  [1m[34mSELECT `schema_migrations`.`version` FROM `schema_migrations` ORDER BY `schema_migrations`.`version` ASC /*application='App'*/[0m
+Started GET "/auth/google_oauth2" for 172.18.0.1 at 2025-09-20 06:34:00 +0000
+Cannot render console from 172.18.0.1! Allowed networks: 127.0.0.0/127.255.255.255, ::1
+  [1m[36mActiveRecord::SchemaMigration Load (0.5ms)[0m  [1m[34mSELECT `schema_migrations`.`version` FROM `schema_migrations` ORDER BY `schema_migrations`.`version` ASC /*application='App'*/[0m
+  
+ActionController::RoutingError (No route matches [GET] "/auth/google_oauth2"):
+  
+Started GET "/" for 172.18.0.1 at 2025-09-20 06:34:02 +0000
+Cannot render console from 172.18.0.1! Allowed networks: 127.0.0.0/127.255.255.255, ::1
+Processing by HomeController#index as HTML
+  Rendering layout layouts/application.html.erb
+  Rendering home/index.html.erb within layouts/application
+  Rendered home/index.html.erb within layouts/application (Duration: 6.2ms | GC: 0.0ms)
+  Rendered layout layouts/application.html.erb (Duration: 37.4ms | GC: 0.4ms)
+Completed 200 OK in 214ms (Views: 45.4ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.7ms)
+
+
+Started GET "/assets/application-8b441ae0.css" for 172.18.0.1 at 2025-09-20 06:34:03 +0000
+Cannot render console from 172.18.0.1! Allowed networks: 127.0.0.0/127.255.255.255, ::1
+Started GET "/auth/google_oauth2" for 172.18.0.1 at 2025-09-20 06:34:04 +0000
+Cannot render console from 172.18.0.1! Allowed networks: 127.0.0.0/127.255.255.255, ::1
+  
+ActionController::RoutingError (No route matches [GET] "/auth/google_oauth2"):
+  
+Started GET "/" for 172.18.0.1 at 2025-09-20 06:34:29 +0000
+Cannot render console from 172.18.0.1! Allowed networks: 127.0.0.0/127.255.255.255, ::1
+Processing by HomeController#index as HTML
+  Rendering layout layouts/application.html.erb
+  Rendering home/index.html.erb within layouts/application
+  Rendered home/index.html.erb within layouts/application (Duration: 3.6ms | GC: 0.0ms)
+  Rendered layout layouts/application.html.erb (Duration: 15.0ms | GC: 0.0ms)
+Completed 500 Internal Server Error in 159ms (ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+  
+ActionView::SyntaxErrorInTemplate (Encountered a syntax error while rendering template: check <!DOCTYPE html>
+<html>
+  <head>
+    <title><%= content_for(:title) || "App" %></title>
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="mobile-web-app-capable" content="yes">
+    <%= csrf_meta_tags %>
+    <%= csp_meta_tag %>
+
+    <%= yield :head %>
+
+    <%# Enable PWA manifest for installable apps (make sure to enable in config/routes.rb too!) %>
+    <%#= tag.link rel: "manifest", href: pwa_manifest_path(format: :json) %>
+
+    <link rel="icon" href="/icon.png" type="image/png">
+    <link rel="icon" href="/icon.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="/icon.png">
+
+    <%# Includes all stylesheet files in app/assets/stylesheets %>
+    <%= stylesheet_link_tag :app, "data-turbo-track": "reload" %>
+  </head>
+
+  <body>
+  <header>
+    <% if current_user %>
+      <%= image_tag current_user.image %>
+      <%= current_user.name %>さん
+      <%= link_to "ログアウト", log_out_path %>
+    <% else  %>
+      ゲストさん
+      <%= button_to "Googleでログイン", "/auth/google_oauth2", method: :post } %>
+    <% end %>
+  </header>
+    <%= yield %>
+  </body>
+</html>
+
+)
+Caused by: ActiveSupport::SyntaxErrorProxy (/usr/src/app/app/views/layouts/application.html.erb:32: syntax error, unexpected '}', expecting ')'
+...google_oauth2", method: :post } ); @output_buffer.safe_appen...
+...                              ^
+)
+
+Information for: ActionView::SyntaxErrorInTemplate (Encountered a syntax error while rendering template: check <!DOCTYPE html>
+<html>
+  <head>
+    <title><%= content_for(:title) || "App" %></title>
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="mobile-web-app-capable" content="yes">
+    <%= csrf_meta_tags %>
+    <%= csp_meta_tag %>
+
+    <%= yield :head %>
+
+    <%# Enable PWA manifest for installable apps (make sure to enable in config/routes.rb too!) %>
+    <%#= tag.link rel: "manifest", href: pwa_manifest_path(format: :json) %>
+
+    <link rel="icon" href="/icon.png" type="image/png">
+    <link rel="icon" href="/icon.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="/icon.png">
+
+    <%# Includes all stylesheet files in app/assets/stylesheets %>
+    <%= stylesheet_link_tag :app, "data-turbo-track": "reload" %>
+  </head>
+
+  <body>
+  <header>
+    <% if current_user %>
+      <%= image_tag current_user.image %>
+      <%= current_user.name %>さん
+      <%= link_to "ログアウト", log_out_path %>
+    <% else  %>
+      ゲストさん
+      <%= button_to "Googleでログイン", "/auth/google_oauth2", method: :post } %>
+    <% end %>
+  </header>
+    <%= yield %>
+  </body>
+</html>
+
+):
+1:    <!DOCTYPE html>
+2:    <html>
+3:      <head>
+4:        <title><%= content_for(:title) || "App" %></title>
+5:        <meta name="viewport" content="width=device-width,initial-scale=1">
+6:        <meta name="apple-mobile-web-app-capable" content="yes">
+7:        <meta name="mobile-web-app-capable" content="yes">
+8:        <%= csrf_meta_tags %>
+9:        <%= csp_meta_tag %>
+10:    
+11:        <%= yield :head %>
+12:    
+13:        <%# Enable PWA manifest for installable apps (make sure to enable in config/routes.rb too!) %>
+14:        <%#= tag.link rel: "manifest", href: pwa_manifest_path(format: :json) %>
+15:    
+16:        <link rel="icon" href="/icon.png" type="image/png">
+17:        <link rel="icon" href="/icon.svg" type="image/svg+xml">
+18:        <link rel="apple-touch-icon" href="/icon.png">
+19:    
+20:        <%# Includes all stylesheet files in app/assets/stylesheets %>
+21:        <%= stylesheet_link_tag :app, "data-turbo-track": "reload" %>
+22:      </head>
+23:    
+24:      <body>
+25:      <header>
+26:        <% if current_user %>
+27:          <%= image_tag current_user.image %>
+28:          <%= current_user.name %>さん
+29:          <%= link_to "ログアウト", log_out_path %>
+30:        <% else  %>
+31:          ゲストさん
+32:          <%= button_to "Googleでログイン", "/auth/google_oauth2", method: :post } %>
+33:        <% end %>
+34:      </header>
+35:        <%= yield %>
+36:      </body>
+37:    </html>
+  
+app/views/layouts/application.html.erb:32: syntax error, unexpected '}', expecting ')'
+
+Information for cause: ActiveSupport::SyntaxErrorProxy (/usr/src/app/app/views/layouts/application.html.erb:32: syntax error, unexpected '}', expecting ')'
+...google_oauth2", method: :post } ); @output_buffer.safe_appen...
+...                              ^
+):
+  
+app/views/layouts/application.html.erb:32: syntax error, unexpected '}', expecting ')'
+Started GET "/favicon.ico" for 172.18.0.1 at 2025-09-20 06:34:32 +0000
+Cannot render console from 172.18.0.1! Allowed networks: 127.0.0.0/127.255.255.255, ::1
+  [1m[36mActiveRecord::SchemaMigration Load (1.1ms)[0m  [1m[34mSELECT `schema_migrations`.`version` FROM `schema_migrations` ORDER BY `schema_migrations`.`version` ASC /*application='App'*/[0m
+  
+ActionController::RoutingError (No route matches [GET] "/favicon.ico"):
+  
+Started GET "/" for 172.18.0.1 at 2025-09-20 06:34:36 +0000
+Cannot render console from 172.18.0.1! Allowed networks: 127.0.0.0/127.255.255.255, ::1
+Processing by HomeController#index as HTML
+  Rendering layout layouts/application.html.erb
+  Rendering home/index.html.erb within layouts/application
+  Rendered home/index.html.erb within layouts/application (Duration: 1.4ms | GC: 0.0ms)
+  Rendered layout layouts/application.html.erb (Duration: 8.6ms | GC: 0.0ms)
+Completed 500 Internal Server Error in 107ms (ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+  
+ActionView::SyntaxErrorInTemplate (Encountered a syntax error while rendering template: check <!DOCTYPE html>
+<html>
+  <head>
+    <title><%= content_for(:title) || "App" %></title>
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="mobile-web-app-capable" content="yes">
+    <%= csrf_meta_tags %>
+    <%= csp_meta_tag %>
+
+    <%= yield :head %>
+
+    <%# Enable PWA manifest for installable apps (make sure to enable in config/routes.rb too!) %>
+    <%#= tag.link rel: "manifest", href: pwa_manifest_path(format: :json) %>
+
+    <link rel="icon" href="/icon.png" type="image/png">
+    <link rel="icon" href="/icon.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="/icon.png">
+
+    <%# Includes all stylesheet files in app/assets/stylesheets %>
+    <%= stylesheet_link_tag :app, "data-turbo-track": "reload" %>
+  </head>
+
+  <body>
+  <header>
+    <% if current_user %>
+      <%= image_tag current_user.image %>
+      <%= current_user.name %>さん
+      <%= link_to "ログアウト", log_out_path %>
+    <% else  %>
+      ゲストさん
+      <%= button_to "Googleでログイン", "/auth/google_oauth2", method: :post } %>
+    <% end %>
+  </header>
+    <%= yield %>
+  </body>
+</html>
+
+)
+Caused by: ActiveSupport::SyntaxErrorProxy (/usr/src/app/app/views/layouts/application.html.erb:32: syntax error, unexpected '}', expecting ')'
+...google_oauth2", method: :post } ); @output_buffer.safe_appen...
+...                              ^
+)
+
+Information for: ActionView::SyntaxErrorInTemplate (Encountered a syntax error while rendering template: check <!DOCTYPE html>
+<html>
+  <head>
+    <title><%= content_for(:title) || "App" %></title>
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="mobile-web-app-capable" content="yes">
+    <%= csrf_meta_tags %>
+    <%= csp_meta_tag %>
+
+    <%= yield :head %>
+
+    <%# Enable PWA manifest for installable apps (make sure to enable in config/routes.rb too!) %>
+    <%#= tag.link rel: "manifest", href: pwa_manifest_path(format: :json) %>
+
+    <link rel="icon" href="/icon.png" type="image/png">
+    <link rel="icon" href="/icon.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="/icon.png">
+
+    <%# Includes all stylesheet files in app/assets/stylesheets %>
+    <%= stylesheet_link_tag :app, "data-turbo-track": "reload" %>
+  </head>
+
+  <body>
+  <header>
+    <% if current_user %>
+      <%= image_tag current_user.image %>
+      <%= current_user.name %>さん
+      <%= link_to "ログアウト", log_out_path %>
+    <% else  %>
+      ゲストさん
+      <%= button_to "Googleでログイン", "/auth/google_oauth2", method: :post } %>
+    <% end %>
+  </header>
+    <%= yield %>
+  </body>
+</html>
+
+):
+1:    <!DOCTYPE html>
+2:    <html>
+3:      <head>
+4:        <title><%= content_for(:title) || "App" %></title>
+5:        <meta name="viewport" content="width=device-width,initial-scale=1">
+6:        <meta name="apple-mobile-web-app-capable" content="yes">
+7:        <meta name="mobile-web-app-capable" content="yes">
+8:        <%= csrf_meta_tags %>
+9:        <%= csp_meta_tag %>
+10:    
+11:        <%= yield :head %>
+12:    
+13:        <%# Enable PWA manifest for installable apps (make sure to enable in config/routes.rb too!) %>
+14:        <%#= tag.link rel: "manifest", href: pwa_manifest_path(format: :json) %>
+15:    
+16:        <link rel="icon" href="/icon.png" type="image/png">
+17:        <link rel="icon" href="/icon.svg" type="image/svg+xml">
+18:        <link rel="apple-touch-icon" href="/icon.png">
+19:    
+20:        <%# Includes all stylesheet files in app/assets/stylesheets %>
+21:        <%= stylesheet_link_tag :app, "data-turbo-track": "reload" %>
+22:      </head>
+23:    
+24:      <body>
+25:      <header>
+26:        <% if current_user %>
+27:          <%= image_tag current_user.image %>
+28:          <%= current_user.name %>さん
+29:          <%= link_to "ログアウト", log_out_path %>
+30:        <% else  %>
+31:          ゲストさん
+32:          <%= button_to "Googleでログイン", "/auth/google_oauth2", method: :post } %>
+33:        <% end %>
+34:      </header>
+35:        <%= yield %>
+36:      </body>
+37:    </html>
+  
+app/views/layouts/application.html.erb:32: syntax error, unexpected '}', expecting ')'
+
+Information for cause: ActiveSupport::SyntaxErrorProxy (/usr/src/app/app/views/layouts/application.html.erb:32: syntax error, unexpected '}', expecting ')'
+...google_oauth2", method: :post } ); @output_buffer.safe_appen...
+...                              ^
+):
+  
+app/views/layouts/application.html.erb:32: syntax error, unexpected '}', expecting ')'
+Started GET "/" for 172.18.0.1 at 2025-09-20 06:34:45 +0000
+Cannot render console from 172.18.0.1! Allowed networks: 127.0.0.0/127.255.255.255, ::1
+Processing by HomeController#index as HTML
+  Rendering layout layouts/application.html.erb
+  Rendering home/index.html.erb within layouts/application
+  Rendered home/index.html.erb within layouts/application (Duration: 2.2ms | GC: 0.0ms)
+  Rendered layout layouts/application.html.erb (Duration: 19.8ms | GC: 0.0ms)
+Completed 200 OK in 222ms (Views: 27.3ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+Started POST "/auth/google_oauth2" for 172.18.0.1 at 2025-09-20 06:34:46 +0000
+Cannot render console from 172.18.0.1! Allowed networks: 127.0.0.0/127.255.255.255, ::1
+Started GET "/" for 172.18.0.1 at 2025-09-20 06:36:11 +0000
+Cannot render console from 172.18.0.1! Allowed networks: 127.0.0.0/127.255.255.255, ::1
+Processing by HomeController#index as HTML
+  Rendering layout layouts/application.html.erb
+  Rendering home/index.html.erb within layouts/application
+  Rendered home/index.html.erb within layouts/application (Duration: 1.4ms | GC: 0.0ms)
+  Rendered layout layouts/application.html.erb (Duration: 6.6ms | GC: 0.0ms)
+Completed 200 OK in 79ms (Views: 8.9ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+Started POST "/auth/google_oauth2" for 172.18.0.1 at 2025-09-20 06:36:12 +0000
+Cannot render console from 172.18.0.1! Allowed networks: 127.0.0.0/127.255.255.255, ::1
+[dotenv] Set [36mGOOGLE_CLIENT_ID[0m and [36mGOOGLE_CLIENT_SECRET[0m
+[dotenv] Loaded [33m.env[0m
+Started GET "/" for 172.18.0.1 at 2025-09-20 06:36:42 +0000
+Cannot render console from 172.18.0.1! Allowed networks: 127.0.0.0/127.255.255.255, ::1
+  [1m[36mActiveRecord::SchemaMigration Load (0.6ms)[0m  [1m[34mSELECT `schema_migrations`.`version` FROM `schema_migrations` ORDER BY `schema_migrations`.`version` ASC /*application='App'*/[0m
+Processing by HomeController#index as HTML
+  Rendering layout layouts/application.html.erb
+  Rendering home/index.html.erb within layouts/application
+  Rendered home/index.html.erb within layouts/application (Duration: 4.1ms | GC: 0.0ms)
+  Rendered layout layouts/application.html.erb (Duration: 41.4ms | GC: 0.0ms)
+Completed 200 OK in 241ms (Views: 58.4ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+Started POST "/auth/google_oauth2" for 172.18.0.1 at 2025-09-20 06:36:43 +0000
+Cannot render console from 172.18.0.1! Allowed networks: 127.0.0.0/127.255.255.255, ::1
+  [1m[36mActiveRecord::SchemaMigration Load (0.8ms)[0m  [1m[34mSELECT `schema_migrations`.`version` FROM `schema_migrations` ORDER BY `schema_migrations`.`version` ASC /*application='App'*/[0m
+Started GET "/auth/google_oauth2/callback?state=f8ba2397c14927e66863db14afeafa36f1792b4095a7022d&code=4%2F0AVGzR1D7ECsPwwzW9Vfqp5nMXPL77JeE2IBpdu-UAfhVBZXZ-xgHDB5m4fdQZl1g0rmyIg&scope=email+profile+https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fuserinfo.profile+https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fuserinfo.email+openid&authuser=0&prompt=consent" for 172.18.0.1 at 2025-09-20 06:36:52 +0000
+Cannot render console from 172.18.0.1! Allowed networks: 127.0.0.0/127.255.255.255, ::1
+Processing by SessionsController#create as HTML
+  Parameters: {"state"=>"f8ba2397c14927e66863db14afeafa36f1792b4095a7022d", "code"=>"4/0AVGzR1D7ECsPwwzW9Vfqp5nMXPL77JeE2IBpdu-UAfhVBZXZ-xgHDB5m4fdQZl1g0rmyIg", "scope"=>"email profile https://www.googleapis.com/auth/userinfo.profile https://www.googleapis.com/auth/userinfo.email openid", "authuser"=>"0", "prompt"=>"consent", "provider"=>"google_oauth2"}
+  [1m[36mUser Load (0.8ms)[0m  [1m[34mSELECT `users`.* FROM `users` WHERE `users`.`email` = 'riki.riki0218@gmail.com' LIMIT 1 /*action='create',application='App',controller='sessions'*/[0m
+  ↳ app/models/user.rb:5:in `find_or_create_from_auth_hash'
+  [1m[36mTRANSACTION (1.4ms)[0m  [1m[35mBEGIN /*action='create',application='App',controller='sessions'*/[0m
+  ↳ app/models/user.rb:5:in `find_or_create_from_auth_hash'
+  [1m[36mTRANSACTION (1.0ms)[0m  [1m[31mROLLBACK /*action='create',application='App',controller='sessions'*/[0m
+  ↳ app/models/user.rb:5:in `find_or_create_from_auth_hash'
+Completed 500 Internal Server Error in 258ms (ActiveRecord: 21.2ms (1 query, 0 cached) | GC: 2.5ms)
+
+
+  
+ActiveModel::UnknownAttributeError (unknown attribute 'image' for User.)
+Caused by: NoMethodError (undefined method `image=' for #<User id: nil, name: "高橋凌希", email: [FILTERED], created_at: nil, updated_at: nil>)
+
+Information for: ActiveModel::UnknownAttributeError (unknown attribute 'image' for User.):
+  
+app/models/user.rb:6:in `block in find_or_create_from_auth_hash'
+app/models/user.rb:5:in `find_or_create_from_auth_hash'
+app/controllers/sessions_controller.rb:5:in `create'
+
+Information for cause: NoMethodError (undefined method `image=' for #<User id: nil, name: "高橋凌希", email: [FILTERED], created_at: nil, updated_at: nil>):
+  
+app/models/user.rb:6:in `block in find_or_create_from_auth_hash'
+app/models/user.rb:5:in `find_or_create_from_auth_hash'
+app/controllers/sessions_controller.rb:5:in `create'
+Started GET "/favicon.ico" for 172.18.0.1 at 2025-09-20 06:36:55 +0000
+Cannot render console from 172.18.0.1! Allowed networks: 127.0.0.0/127.255.255.255, ::1
+  
+ActionController::RoutingError (No route matches [GET] "/favicon.ico"):
+  
+Started GET "/auth/google_oauth2/callback?state=f8ba2397c14927e66863db14afeafa36f1792b4095a7022d&code=4%2F0AVGzR1D7ECsPwwzW9Vfqp5nMXPL77JeE2IBpdu-UAfhVBZXZ-xgHDB5m4fdQZl1g0rmyIg&scope=email+profile+https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fuserinfo.profile+https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fuserinfo.email+openid&authuser=0&prompt=consent" for 172.18.0.1 at 2025-09-20 06:37:22 +0000
+Cannot render console from 172.18.0.1! Allowed networks: 127.0.0.0/127.255.255.255, ::1
+  
+OAuth2::Error (invalid_grant: Bad Request
+{
+  "error": "invalid_grant",
+  "error_description": "Bad Request"
+}):
+  
+oauth2 (2.0.17) lib/oauth2/client.rb:174:in `request'
+oauth2 (2.0.17) lib/oauth2/client.rb:212:in `get_token'
+oauth2 (2.0.17) lib/oauth2/strategy/auth_code.rb:47:in `get_token'
+omniauth-google-oauth2 (1.2.1) lib/omniauth/strategies/google_oauth2.rb:143:in `client_get_token'
+omniauth-google-oauth2 (1.2.1) lib/omniauth/strategies/google_oauth2.rb:121:in `get_access_token'
+omniauth-google-oauth2 (1.2.1) lib/omniauth/strategies/google_oauth2.rb:96:in `custom_build_access_token'
+omniauth-oauth2 (1.8.0) lib/omniauth/strategies/oauth2.rb:91:in `callback_phase'
+omniauth (2.1.3) lib/omniauth/strategy.rb:272:in `callback_call'
+omniauth (2.1.3) lib/omniauth/strategy.rb:194:in `call!'
+omniauth (2.1.3) lib/omniauth/strategy.rb:169:in `call'
+omniauth (2.1.3) lib/omniauth/builder.rb:44:in `call'
+rack (3.2.1) lib/rack/tempfile_reaper.rb:20:in `call'
+rack (3.2.1) lib/rack/etag.rb:29:in `call'
+rack (3.2.1) lib/rack/conditional_get.rb:31:in `call'
+rack (3.2.1) lib/rack/head.rb:15:in `call'
+actionpack (8.0.2.1) lib/action_dispatch/http/permissions_policy.rb:38:in `call'
+actionpack (8.0.2.1) lib/action_dispatch/http/content_security_policy.rb:38:in `call'
+rack-session (2.1.1) lib/rack/session/abstract/id.rb:274:in `context'
+rack-session (2.1.1) lib/rack/session/abstract/id.rb:268:in `call'
+actionpack (8.0.2.1) lib/action_dispatch/middleware/cookies.rb:706:in `call'
+activerecord (8.0.2.1) lib/active_record/migration.rb:671:in `call'
+actionpack (8.0.2.1) lib/action_dispatch/middleware/callbacks.rb:31:in `block in call'
+activesupport (8.0.2.1) lib/active_support/callbacks.rb:100:in `run_callbacks'
+actionpack (8.0.2.1) lib/action_dispatch/middleware/callbacks.rb:30:in `call'
+actionpack (8.0.2.1) lib/action_dispatch/middleware/executor.rb:16:in `call'
+actionpack (8.0.2.1) lib/action_dispatch/middleware/actionable_exceptions.rb:18:in `call'
+actionpack (8.0.2.1) lib/action_dispatch/middleware/debug_exceptions.rb:31:in `call'
+web-console (4.2.1) lib/web_console/middleware.rb:132:in `call_app'
+web-console (4.2.1) lib/web_console/middleware.rb:19:in `block in call'
+web-console (4.2.1) lib/web_console/middleware.rb:17:in `catch'
+web-console (4.2.1) lib/web_console/middleware.rb:17:in `call'
+actionpack (8.0.2.1) lib/action_dispatch/middleware/show_exceptions.rb:32:in `call'
+railties (8.0.2.1) lib/rails/rack/logger.rb:41:in `call_app'
+railties (8.0.2.1) lib/rails/rack/logger.rb:29:in `call'
+actionpack (8.0.2.1) lib/action_dispatch/middleware/remote_ip.rb:96:in `call'
+actionpack (8.0.2.1) lib/action_dispatch/middleware/request_id.rb:34:in `call'
+rack (3.2.1) lib/rack/method_override.rb:28:in `call'
+rack (3.2.1) lib/rack/runtime.rb:24:in `call'
+actionpack (8.0.2.1) lib/action_dispatch/middleware/server_timing.rb:61:in `block in call'
+actionpack (8.0.2.1) lib/action_dispatch/middleware/server_timing.rb:26:in `collect_events'
+actionpack (8.0.2.1) lib/action_dispatch/middleware/server_timing.rb:60:in `call'
+actionpack (8.0.2.1) lib/action_dispatch/middleware/executor.rb:16:in `call'
+actionpack (8.0.2.1) lib/action_dispatch/middleware/static.rb:27:in `call'
+rack (3.2.1) lib/rack/sendfile.rb:114:in `call'
+actionpack (8.0.2.1) lib/action_dispatch/middleware/host_authorization.rb:143:in `call'
+railties (8.0.2.1) lib/rails/engine.rb:535:in `call'
+rack (3.2.1) lib/rack/tempfile_reaper.rb:20:in `call'
+rack (3.2.1) lib/rack/lint.rb:93:in `response'
+rack (3.2.1) lib/rack/lint.rb:16:in `call'
+rack (3.2.1) lib/rack/show_exceptions.rb:31:in `call'
+rack (3.2.1) lib/rack/common_logger.rb:43:in `call'
+rack (3.2.1) lib/rack/content_length.rb:20:in `call'
+unicorn (6.1.0) lib/unicorn/http_server.rb:634:in `process_client'
+unicorn (6.1.0) lib/unicorn/http_server.rb:739:in `worker_loop'
+unicorn (6.1.0) lib/unicorn/http_server.rb:547:in `spawn_missing_workers'
+unicorn (6.1.0) lib/unicorn/http_server.rb:143:in `start'
+unicorn (6.1.0) bin/unicorn:128:in `<top (required)>'
+/usr/local/bundle/bin/unicorn:25:in `load'
+/usr/local/bundle/bin/unicorn:25:in `<top (required)>'
+/usr/local/lib/ruby/3.2.0/bundler/cli/exec.rb:58:in `load'
+/usr/local/lib/ruby/3.2.0/bundler/cli/exec.rb:58:in `kernel_load'
+/usr/local/lib/ruby/3.2.0/bundler/cli/exec.rb:23:in `run'
+/usr/local/lib/ruby/3.2.0/bundler/cli.rb:492:in `exec'
+/usr/local/lib/ruby/3.2.0/bundler/vendor/thor/lib/thor/command.rb:27:in `run'
+/usr/local/lib/ruby/3.2.0/bundler/vendor/thor/lib/thor/invocation.rb:127:in `invoke_command'
+/usr/local/lib/ruby/3.2.0/bundler/vendor/thor/lib/thor.rb:392:in `dispatch'
+/usr/local/lib/ruby/3.2.0/bundler/cli.rb:34:in `dispatch'
+/usr/local/lib/ruby/3.2.0/bundler/vendor/thor/lib/thor/base.rb:485:in `start'
+/usr/local/lib/ruby/3.2.0/bundler/cli.rb:28:in `start'
+bundler (2.4.10) libexec/bundle:45:in `block in <top (required)>'
+/usr/local/lib/ruby/3.2.0/bundler/friendly_errors.rb:117:in `with_friendly_errors'
+bundler (2.4.10) libexec/bundle:33:in `<top (required)>'
+/usr/local/bin/bundle:25:in `load'
+/usr/local/bin/bundle:25:in `<main>'
+Started GET "/favicon.ico" for 172.18.0.1 at 2025-09-20 06:37:23 +0000
+Cannot render console from 172.18.0.1! Allowed networks: 127.0.0.0/127.255.255.255, ::1
+  
+ActionController::RoutingError (No route matches [GET] "/favicon.ico"):
+  
+Started GET "/auth/google_oauth2/callback?state=f8ba2397c14927e66863db14afeafa36f1792b4095a7022d&code=4%2F0AVGzR1D7ECsPwwzW9Vfqp5nMXPL77JeE2IBpdu-UAfhVBZXZ-xgHDB5m4fdQZl1g0rmyIg&scope=email+profile+https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fuserinfo.profile+https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fuserinfo.email+openid&authuser=0&prompt=consent" for 172.18.0.1 at 2025-09-20 06:37:31 +0000
+Cannot render console from 172.18.0.1! Allowed networks: 127.0.0.0/127.255.255.255, ::1
+  
+OAuth2::Error (invalid_grant: Bad Request
+{
+  "error": "invalid_grant",
+  "error_description": "Bad Request"
+}):
+  
+oauth2 (2.0.17) lib/oauth2/client.rb:174:in `request'
+oauth2 (2.0.17) lib/oauth2/client.rb:212:in `get_token'
+oauth2 (2.0.17) lib/oauth2/strategy/auth_code.rb:47:in `get_token'
+omniauth-google-oauth2 (1.2.1) lib/omniauth/strategies/google_oauth2.rb:143:in `client_get_token'
+omniauth-google-oauth2 (1.2.1) lib/omniauth/strategies/google_oauth2.rb:121:in `get_access_token'
+omniauth-google-oauth2 (1.2.1) lib/omniauth/strategies/google_oauth2.rb:96:in `custom_build_access_token'
+omniauth-oauth2 (1.8.0) lib/omniauth/strategies/oauth2.rb:91:in `callback_phase'
+omniauth (2.1.3) lib/omniauth/strategy.rb:272:in `callback_call'
+omniauth (2.1.3) lib/omniauth/strategy.rb:194:in `call!'
+omniauth (2.1.3) lib/omniauth/strategy.rb:169:in `call'
+omniauth (2.1.3) lib/omniauth/builder.rb:44:in `call'
+rack (3.2.1) lib/rack/tempfile_reaper.rb:20:in `call'
+rack (3.2.1) lib/rack/etag.rb:29:in `call'
+rack (3.2.1) lib/rack/conditional_get.rb:31:in `call'
+rack (3.2.1) lib/rack/head.rb:15:in `call'
+actionpack (8.0.2.1) lib/action_dispatch/http/permissions_policy.rb:38:in `call'
+actionpack (8.0.2.1) lib/action_dispatch/http/content_security_policy.rb:38:in `call'
+rack-session (2.1.1) lib/rack/session/abstract/id.rb:274:in `context'
+rack-session (2.1.1) lib/rack/session/abstract/id.rb:268:in `call'
+actionpack (8.0.2.1) lib/action_dispatch/middleware/cookies.rb:706:in `call'
+activerecord (8.0.2.1) lib/active_record/migration.rb:671:in `call'
+actionpack (8.0.2.1) lib/action_dispatch/middleware/callbacks.rb:31:in `block in call'
+activesupport (8.0.2.1) lib/active_support/callbacks.rb:100:in `run_callbacks'
+actionpack (8.0.2.1) lib/action_dispatch/middleware/callbacks.rb:30:in `call'
+actionpack (8.0.2.1) lib/action_dispatch/middleware/executor.rb:16:in `call'
+actionpack (8.0.2.1) lib/action_dispatch/middleware/actionable_exceptions.rb:18:in `call'
+actionpack (8.0.2.1) lib/action_dispatch/middleware/debug_exceptions.rb:31:in `call'
+web-console (4.2.1) lib/web_console/middleware.rb:132:in `call_app'
+web-console (4.2.1) lib/web_console/middleware.rb:19:in `block in call'
+web-console (4.2.1) lib/web_console/middleware.rb:17:in `catch'
+web-console (4.2.1) lib/web_console/middleware.rb:17:in `call'
+actionpack (8.0.2.1) lib/action_dispatch/middleware/show_exceptions.rb:32:in `call'
+railties (8.0.2.1) lib/rails/rack/logger.rb:41:in `call_app'
+railties (8.0.2.1) lib/rails/rack/logger.rb:29:in `call'
+actionpack (8.0.2.1) lib/action_dispatch/middleware/remote_ip.rb:96:in `call'
+actionpack (8.0.2.1) lib/action_dispatch/middleware/request_id.rb:34:in `call'
+rack (3.2.1) lib/rack/method_override.rb:28:in `call'
+rack (3.2.1) lib/rack/runtime.rb:24:in `call'
+actionpack (8.0.2.1) lib/action_dispatch/middleware/server_timing.rb:61:in `block in call'
+actionpack (8.0.2.1) lib/action_dispatch/middleware/server_timing.rb:26:in `collect_events'
+actionpack (8.0.2.1) lib/action_dispatch/middleware/server_timing.rb:60:in `call'
+actionpack (8.0.2.1) lib/action_dispatch/middleware/executor.rb:16:in `call'
+actionpack (8.0.2.1) lib/action_dispatch/middleware/static.rb:27:in `call'
+rack (3.2.1) lib/rack/sendfile.rb:114:in `call'
+actionpack (8.0.2.1) lib/action_dispatch/middleware/host_authorization.rb:143:in `call'
+railties (8.0.2.1) lib/rails/engine.rb:535:in `call'
+rack (3.2.1) lib/rack/tempfile_reaper.rb:20:in `call'
+rack (3.2.1) lib/rack/lint.rb:93:in `response'
+rack (3.2.1) lib/rack/lint.rb:16:in `call'
+rack (3.2.1) lib/rack/show_exceptions.rb:31:in `call'
+rack (3.2.1) lib/rack/common_logger.rb:43:in `call'
+rack (3.2.1) lib/rack/content_length.rb:20:in `call'
+unicorn (6.1.0) lib/unicorn/http_server.rb:634:in `process_client'
+unicorn (6.1.0) lib/unicorn/http_server.rb:739:in `worker_loop'
+unicorn (6.1.0) lib/unicorn/http_server.rb:547:in `spawn_missing_workers'
+unicorn (6.1.0) lib/unicorn/http_server.rb:143:in `start'
+unicorn (6.1.0) bin/unicorn:128:in `<top (required)>'
+/usr/local/bundle/bin/unicorn:25:in `load'
+/usr/local/bundle/bin/unicorn:25:in `<top (required)>'
+/usr/local/lib/ruby/3.2.0/bundler/cli/exec.rb:58:in `load'
+/usr/local/lib/ruby/3.2.0/bundler/cli/exec.rb:58:in `kernel_load'
+/usr/local/lib/ruby/3.2.0/bundler/cli/exec.rb:23:in `run'
+/usr/local/lib/ruby/3.2.0/bundler/cli.rb:492:in `exec'
+/usr/local/lib/ruby/3.2.0/bundler/vendor/thor/lib/thor/command.rb:27:in `run'
+/usr/local/lib/ruby/3.2.0/bundler/vendor/thor/lib/thor/invocation.rb:127:in `invoke_command'
+/usr/local/lib/ruby/3.2.0/bundler/vendor/thor/lib/thor.rb:392:in `dispatch'
+/usr/local/lib/ruby/3.2.0/bundler/cli.rb:34:in `dispatch'
+/usr/local/lib/ruby/3.2.0/bundler/vendor/thor/lib/thor/base.rb:485:in `start'
+/usr/local/lib/ruby/3.2.0/bundler/cli.rb:28:in `start'
+bundler (2.4.10) libexec/bundle:45:in `block in <top (required)>'
+/usr/local/lib/ruby/3.2.0/bundler/friendly_errors.rb:117:in `with_friendly_errors'
+bundler (2.4.10) libexec/bundle:33:in `<top (required)>'
+/usr/local/bin/bundle:25:in `load'
+/usr/local/bin/bundle:25:in `<main>'
+Started GET "/" for 172.18.0.1 at 2025-09-20 06:37:34 +0000
+Cannot render console from 172.18.0.1! Allowed networks: 127.0.0.0/127.255.255.255, ::1
+Processing by HomeController#index as HTML
+  Rendering layout layouts/application.html.erb
+  Rendering home/index.html.erb within layouts/application
+  Rendered home/index.html.erb within layouts/application (Duration: 2.2ms | GC: 0.0ms)
+  Rendered layout layouts/application.html.erb (Duration: 8.2ms | GC: 0.0ms)
+Completed 200 OK in 98ms (Views: 12.3ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+Started GET "/" for 172.18.0.1 at 2025-09-20 06:37:36 +0000
+Cannot render console from 172.18.0.1! Allowed networks: 127.0.0.0/127.255.255.255, ::1
+Processing by HomeController#index as HTML
+  Rendering layout layouts/application.html.erb
+  Rendering home/index.html.erb within layouts/application
+  Rendered home/index.html.erb within layouts/application (Duration: 1.5ms | GC: 0.0ms)
+  Rendered layout layouts/application.html.erb (Duration: 6.9ms | GC: 0.0ms)
+Completed 200 OK in 101ms (Views: 9.3ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+Started POST "/auth/google_oauth2" for 172.18.0.1 at 2025-09-20 06:37:37 +0000
+Cannot render console from 172.18.0.1! Allowed networks: 127.0.0.0/127.255.255.255, ::1
+Started GET "/auth/google_oauth2/callback?state=ab413655c7739a4588075157964a521e21389cbff101f8c7&code=4%2F0AVGzR1Dvgv3PH5e9Xr01QJMV5tsbcwZWrhge7m1wGutWLSy277E2RZW2QiXLaGJrHxpfGw&scope=email+profile+https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fuserinfo.email+https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fuserinfo.profile+openid&authuser=0&prompt=none" for 172.18.0.1 at 2025-09-20 06:37:41 +0000
+Cannot render console from 172.18.0.1! Allowed networks: 127.0.0.0/127.255.255.255, ::1
+Processing by SessionsController#create as HTML
+  Parameters: {"state"=>"ab413655c7739a4588075157964a521e21389cbff101f8c7", "code"=>"4/0AVGzR1Dvgv3PH5e9Xr01QJMV5tsbcwZWrhge7m1wGutWLSy277E2RZW2QiXLaGJrHxpfGw", "scope"=>"email profile https://www.googleapis.com/auth/userinfo.email https://www.googleapis.com/auth/userinfo.profile openid", "authuser"=>"0", "prompt"=>"none", "provider"=>"google_oauth2"}
+  [1m[36mUser Load (1.2ms)[0m  [1m[34mSELECT `users`.* FROM `users` WHERE `users`.`email` = 'riki.riki0218@gmail.com' LIMIT 1 /*action='create',application='App',controller='sessions'*/[0m
+  ↳ app/models/user.rb:5:in `find_or_create_from_auth_hash'
+  [1m[36mTRANSACTION (0.3ms)[0m  [1m[35mBEGIN /*action='create',application='App',controller='sessions'*/[0m
+  ↳ app/models/user.rb:5:in `find_or_create_from_auth_hash'
+  [1m[36mUser Create (2.5ms)[0m  [1m[32mINSERT INTO `users` (`name`, `email`, `created_at`, `updated_at`) VALUES ('高橋凌希', 'riki.riki0218@gmail.com', '2025-09-20 06:37:51.224994', '2025-09-20 06:37:51.224994') /*action='create',application='App',controller='sessions'*/[0m
+  ↳ app/models/user.rb:6:in `block in find_or_create_from_auth_hash'
+  [1m[36mTRANSACTION (5.6ms)[0m  [1m[35mCOMMIT /*action='create',application='App',controller='sessions'*/[0m
+  ↳ app/models/user.rb:5:in `find_or_create_from_auth_hash'
+Redirected to http://localhost:3000/
+Completed 302 Found in 157ms (ActiveRecord: 19.5ms (2 queries, 0 cached) | GC: 0.3ms)
+
+
+Started GET "/" for 172.18.0.1 at 2025-09-20 06:37:51 +0000
+Cannot render console from 172.18.0.1! Allowed networks: 127.0.0.0/127.255.255.255, ::1
+Processing by HomeController#index as HTML
+  Rendering layout layouts/application.html.erb
+  Rendering home/index.html.erb within layouts/application
+  Rendered home/index.html.erb within layouts/application (Duration: 2.1ms | GC: 0.0ms)
+  [1m[36mUser Load (0.9ms)[0m  [1m[34mSELECT `users`.* FROM `users` WHERE `users`.`id` = 1 LIMIT 1 /*action='index',application='App',controller='home'*/[0m
+  ↳ app/helpers/sessions_helper.rb:5:in `current_user'
+  Rendered layout layouts/application.html.erb (Duration: 15.6ms | GC: 0.2ms)
+Completed 500 Internal Server Error in 100ms (ActiveRecord: 0.8ms (1 query, 0 cached) | GC: 0.2ms)
+
+
+  
+ActionView::Template::Error (undefined method `image' for #<User id: 1, name: "高橋凌希", email: [FILTERED], created_at: "2025-09-20 06:37:51.224994000 +0000", updated_at: "2025-09-20 06:37:51.224994000 +0000">)
+Caused by: NoMethodError (undefined method `image' for #<User id: 1, name: "高橋凌希", email: [FILTERED], created_at: "2025-09-20 06:37:51.224994000 +0000", updated_at: "2025-09-20 06:37:51.224994000 +0000">)
+
+Information for: ActionView::Template::Error (undefined method `image' for #<User id: 1, name: "高橋凌希", email: [FILTERED], created_at: "2025-09-20 06:37:51.224994000 +0000", updated_at: "2025-09-20 06:37:51.224994000 +0000">):
+    24:   <body>
+    25:   <header>
+    26:     <% if current_user %>
+    27:       <%= image_tag current_user.image %>
+    28:       <%= current_user.name %>さん
+    29:       <%= link_to "ログアウト", log_out_path %>
+    30:     <% else  %>
+  
+app/views/layouts/application.html.erb:27
+
+Information for cause: NoMethodError (undefined method `image' for #<User id: 1, name: "高橋凌希", email: [FILTERED], created_at: "2025-09-20 06:37:51.224994000 +0000", updated_at: "2025-09-20 06:37:51.224994000 +0000">):
+  
+app/views/layouts/application.html.erb:27
+Started GET "/" for 172.18.0.1 at 2025-09-20 06:38:05 +0000
+Cannot render console from 172.18.0.1! Allowed networks: 127.0.0.0/127.255.255.255, ::1
+Processing by HomeController#index as HTML
+  Rendering layout layouts/application.html.erb
+  Rendering home/index.html.erb within layouts/application
+  Rendered home/index.html.erb within layouts/application (Duration: 2.1ms | GC: 0.0ms)
+  [1m[36mUser Load (0.4ms)[0m  [1m[34mSELECT `users`.* FROM `users` WHERE `users`.`id` = 1 LIMIT 1 /*action='index',application='App',controller='home'*/[0m
+  ↳ app/helpers/sessions_helper.rb:5:in `current_user'
+  Rendered layout layouts/application.html.erb (Duration: 28.2ms | GC: 0.4ms)
+Completed 200 OK in 109ms (Views: 27.2ms | ActiveRecord: 5.0ms (1 query, 0 cached) | GC: 0.4ms)
+
+
+Started GET "/log_out" for 172.18.0.1 at 2025-09-20 06:38:07 +0000
+Cannot render console from 172.18.0.1! Allowed networks: 127.0.0.0/127.255.255.255, ::1
+Processing by SessionsController#destroy as HTML
+  [1m[36mUser Load (1.5ms)[0m  [1m[34mSELECT `users`.* FROM `users` WHERE `users`.`id` = 1 LIMIT 1 /*action='destroy',application='App',controller='sessions'*/[0m
+  ↳ app/helpers/sessions_helper.rb:5:in `current_user'
+Redirected to http://localhost:3000/
+Completed 302 Found in 156ms (ActiveRecord: 1.5ms (1 query, 0 cached) | GC: 0.6ms)
+
+
+Started GET "/" for 172.18.0.1 at 2025-09-20 06:38:08 +0000
+Cannot render console from 172.18.0.1! Allowed networks: 127.0.0.0/127.255.255.255, ::1
+Processing by HomeController#index as HTML
+  Rendering layout layouts/application.html.erb
+  Rendering home/index.html.erb within layouts/application
+  Rendered home/index.html.erb within layouts/application (Duration: 1.3ms | GC: 0.0ms)
+  Rendered layout layouts/application.html.erb (Duration: 5.7ms | GC: 0.0ms)
+Completed 200 OK in 90ms (Views: 7.4ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+Started POST "/auth/google_oauth2" for 172.18.0.1 at 2025-09-20 06:38:08 +0000
+Cannot render console from 172.18.0.1! Allowed networks: 127.0.0.0/127.255.255.255, ::1
+Started GET "/auth/google_oauth2/callback?state=bfce6ebb1dd701bf11b97f472bc65931fcb63b85d3b18e81&code=4%2F0AVGzR1CZDoJzVLHXZBqmux7SXtN11P6f_1ufHLli9mmQWxEXH_FnP-vddSvTyJcQMsKZ0Q&scope=email+profile+https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fuserinfo.email+https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fuserinfo.profile+openid&authuser=0&prompt=none" for 172.18.0.1 at 2025-09-20 06:38:11 +0000
+Cannot render console from 172.18.0.1! Allowed networks: 127.0.0.0/127.255.255.255, ::1
+Processing by SessionsController#create as HTML
+  Parameters: {"state"=>"bfce6ebb1dd701bf11b97f472bc65931fcb63b85d3b18e81", "code"=>"4/0AVGzR1CZDoJzVLHXZBqmux7SXtN11P6f_1ufHLli9mmQWxEXH_FnP-vddSvTyJcQMsKZ0Q", "scope"=>"email profile https://www.googleapis.com/auth/userinfo.email https://www.googleapis.com/auth/userinfo.profile openid", "authuser"=>"0", "prompt"=>"none", "provider"=>"google_oauth2"}
+  [1m[36mUser Load (0.8ms)[0m  [1m[34mSELECT `users`.* FROM `users` WHERE `users`.`email` = 'riki.riki0218@gmail.com' LIMIT 1 /*action='create',application='App',controller='sessions'*/[0m
+  ↳ app/models/user.rb:5:in `find_or_create_from_auth_hash'
+Redirected to http://localhost:3000/
+Completed 302 Found in 73ms (ActiveRecord: 0.7ms (1 query, 0 cached) | GC: 0.0ms)
+
+
+Started GET "/" for 172.18.0.1 at 2025-09-20 06:38:12 +0000
+Cannot render console from 172.18.0.1! Allowed networks: 127.0.0.0/127.255.255.255, ::1
+Processing by HomeController#index as HTML
+  Rendering layout layouts/application.html.erb
+  Rendering home/index.html.erb within layouts/application
+  Rendered home/index.html.erb within layouts/application (Duration: 1.5ms | GC: 0.0ms)
+  [1m[36mUser Load (0.8ms)[0m  [1m[34mSELECT `users`.* FROM `users` WHERE `users`.`id` = 1 LIMIT 1 /*action='index',application='App',controller='home'*/[0m
+  ↳ app/helpers/sessions_helper.rb:5:in `current_user'
+  Rendered layout layouts/application.html.erb (Duration: 12.5ms | GC: 0.3ms)
+Completed 200 OK in 136ms (Views: 13.9ms | ActiveRecord: 0.8ms (1 query, 0 cached) | GC: 0.3ms)
+
+
+Started GET "/" for 172.18.0.1 at 2025-09-20 09:00:21 +0000
+Cannot render console from 172.18.0.1! Allowed networks: 127.0.0.0/127.255.255.255, ::1
+Processing by HomeController#index as HTML
+  Rendering layout layouts/application.html.erb
+  Rendering home/index.html.erb within layouts/application
+  Rendered home/index.html.erb within layouts/application (Duration: 6.0ms | GC: 0.0ms)
+  [1m[36mUser Load (89.7ms)[0m  [1m[34mSELECT `users`.* FROM `users` WHERE `users`.`id` = 1 LIMIT 1 /*action='index',application='App',controller='home'*/[0m
+  ↳ app/helpers/sessions_helper.rb:5:in `current_user'
+  Rendered layout layouts/application.html.erb (Duration: 248.7ms | GC: 31.9ms)
+Completed 200 OK in 568ms (Views: 170.0ms | ActiveRecord: 103.2ms (1 query, 0 cached) | GC: 31.9ms)
+
+
+Started GET "/log_out" for 172.18.0.1 at 2025-09-20 09:00:25 +0000
+Cannot render console from 172.18.0.1! Allowed networks: 127.0.0.0/127.255.255.255, ::1
+Processing by SessionsController#destroy as HTML
+  [1m[36mUser Load (11.0ms)[0m  [1m[34mSELECT `users`.* FROM `users` WHERE `users`.`id` = 1 LIMIT 1 /*action='destroy',application='App',controller='sessions'*/[0m
+  ↳ app/helpers/sessions_helper.rb:5:in `current_user'
+Redirected to http://localhost:3000/
+Completed 302 Found in 863ms (ActiveRecord: 88.4ms (1 query, 0 cached) | GC: 172.2ms)
+
+
+Started GET "/" for 172.18.0.1 at 2025-09-20 09:00:26 +0000
+Cannot render console from 172.18.0.1! Allowed networks: 127.0.0.0/127.255.255.255, ::1
+Processing by HomeController#index as HTML
+  Rendering layout layouts/application.html.erb
+  Rendering home/index.html.erb within layouts/application
+  Rendered home/index.html.erb within layouts/application (Duration: 2.8ms | GC: 0.0ms)
+  Rendered layout layouts/application.html.erb (Duration: 20.3ms | GC: 7.5ms)
+Completed 200 OK in 204ms (Views: 24.0ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 7.5ms)
+
+
+Started GET "/.well-known/appspecific/com.chrome.devtools.json" for 172.18.0.1 at 2025-09-20 09:00:30 +0000
+Cannot render console from 172.18.0.1! Allowed networks: 127.0.0.0/127.255.255.255, ::1
+Started GET "/assets/application-8b441ae0.css" for 172.18.0.1 at 2025-09-20 09:00:30 +0000
+Cannot render console from 172.18.0.1! Allowed networks: 127.0.0.0/127.255.255.255, ::1
+  
+ActionController::RoutingError (No route matches [GET] "/.well-known/appspecific/com.chrome.devtools.json"):
+  
+Started GET "/" for 172.18.0.1 at 2025-09-20 09:01:20 +0000
+Cannot render console from 172.18.0.1! Allowed networks: 127.0.0.0/127.255.255.255, ::1
+Processing by HomeController#index as HTML
+  Rendering layout layouts/application.html.erb
+  Rendering home/index.html.erb within layouts/application
+  Rendered home/index.html.erb within layouts/application (Duration: 7.7ms | GC: 0.0ms)
+  Rendered layout layouts/application.html.erb (Duration: 17.5ms | GC: 0.0ms)
+Completed 200 OK in 259ms (Views: 23.5ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+Started GET "/.well-known/appspecific/com.chrome.devtools.json" for 172.18.0.1 at 2025-09-20 09:01:21 +0000
+Started GET "/assets/application-8b441ae0.css" for 172.18.0.1 at 2025-09-20 09:01:21 +0000
+Cannot render console from 172.18.0.1! Allowed networks: 127.0.0.0/127.255.255.255, ::1
+Cannot render console from 172.18.0.1! Allowed networks: 127.0.0.0/127.255.255.255, ::1
+  
+ActionController::RoutingError (No route matches [GET] "/.well-known/appspecific/com.chrome.devtools.json"):
+  
+[dotenv] Loaded [33m.env[0m
+  [1m[36mUser Load (12.6ms)[0m  [1m[34mSELECT `users`.* FROM `users` /* loading for pp */ LIMIT 11 /*application='App'*/[0m
+Started GET "/" for 172.18.0.1 at 2025-09-20 09:18:59 +0000
+Cannot render console from 172.18.0.1! Allowed networks: 127.0.0.0/127.255.255.255, ::1
+  
+NameError (uninitialized constant ApplicationController::Auth):
+  
+app/controllers/application_controller.rb:2:in `<class:ApplicationController>'
+app/controllers/application_controller.rb:1:in `<main>'
+app/controllers/home_controller.rb:1:in `<main>'
+Started GET "/.well-known/appspecific/com.chrome.devtools.json" for 172.18.0.1 at 2025-09-20 09:19:00 +0000
+Cannot render console from 172.18.0.1! Allowed networks: 127.0.0.0/127.255.255.255, ::1
+  
+ActionController::RoutingError (No route matches [GET] "/.well-known/appspecific/com.chrome.devtools.json"):
+  
+Started GET "/" for 172.18.0.1 at 2025-09-20 09:19:23 +0000
+Cannot render console from 172.18.0.1! Allowed networks: 127.0.0.0/127.255.255.255, ::1
+  
+NameError (uninitialized constant ApplicationController::Auth):
+  
+app/controllers/application_controller.rb:2:in `<class:ApplicationController>'
+app/controllers/application_controller.rb:1:in `<main>'
+app/controllers/home_controller.rb:1:in `<main>'
+Started GET "/.well-known/appspecific/com.chrome.devtools.json" for 172.18.0.1 at 2025-09-20 09:19:23 +0000
+Cannot render console from 172.18.0.1! Allowed networks: 127.0.0.0/127.255.255.255, ::1
+  
+ActionController::RoutingError (No route matches [GET] "/.well-known/appspecific/com.chrome.devtools.json"):
+  
+Started GET "/favicon.ico" for 172.18.0.1 at 2025-09-20 09:19:23 +0000
+Cannot render console from 172.18.0.1! Allowed networks: 127.0.0.0/127.255.255.255, ::1
+  
+ActionController::RoutingError (No route matches [GET] "/favicon.ico"):
+  
+Started GET "/" for 172.18.0.1 at 2025-09-20 09:19:24 +0000
+Cannot render console from 172.18.0.1! Allowed networks: 127.0.0.0/127.255.255.255, ::1
+  
+NameError (uninitialized constant ApplicationController::Auth):
+  
+app/controllers/application_controller.rb:2:in `<class:ApplicationController>'
+app/controllers/application_controller.rb:1:in `<main>'
+app/controllers/home_controller.rb:1:in `<main>'
+Started GET "/.well-known/appspecific/com.chrome.devtools.json" for 172.18.0.1 at 2025-09-20 09:19:25 +0000
+Cannot render console from 172.18.0.1! Allowed networks: 127.0.0.0/127.255.255.255, ::1
+  
+ActionController::RoutingError (No route matches [GET] "/.well-known/appspecific/com.chrome.devtools.json"):
+  
+Started GET "/favicon.ico" for 172.18.0.1 at 2025-09-20 09:19:25 +0000
+Cannot render console from 172.18.0.1! Allowed networks: 127.0.0.0/127.255.255.255, ::1
+  
+ActionController::RoutingError (No route matches [GET] "/favicon.ico"):
+  
+Started GET "/" for 172.18.0.1 at 2025-09-20 09:19:43 +0000
+Cannot render console from 172.18.0.1! Allowed networks: 127.0.0.0/127.255.255.255, ::1
+Processing by HomeController#index as HTML
+  Rendering layout layouts/application.html.erb
+  Rendering home/index.html.erb within layouts/application
+  Rendered home/index.html.erb within layouts/application (Duration: 4.0ms | GC: 0.0ms)
+  Rendered layout layouts/application.html.erb (Duration: 14.5ms | GC: 0.0ms)
+Completed 200 OK in 156ms (Views: 23.6ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+Started GET "/.well-known/appspecific/com.chrome.devtools.json" for 172.18.0.1 at 2025-09-20 09:19:43 +0000
+Cannot render console from 172.18.0.1! Allowed networks: 127.0.0.0/127.255.255.255, ::1
+Started GET "/assets/application-8b441ae0.css" for 172.18.0.1 at 2025-09-20 09:19:43 +0000
+Cannot render console from 172.18.0.1! Allowed networks: 127.0.0.0/127.255.255.255, ::1
+  
+ActionController::RoutingError (No route matches [GET] "/.well-known/appspecific/com.chrome.devtools.json"):
+  
+Started POST "/auth/google_oauth2" for 172.18.0.1 at 2025-09-20 09:19:54 +0000
+Cannot render console from 172.18.0.1! Allowed networks: 127.0.0.0/127.255.255.255, ::1
+Started GET "/auth/google_oauth2/callback?state=4972842afd89a24735b55f78402bc5838bc113ee71f95042&code=4%2F0AVGzR1BrIDWPRtjYRA5KpOH1O3pSsBfKaz2uu-LBpgPwkLOhAMHzvUklrOOXYcWq-BNY1g&scope=email+profile+https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fuserinfo.profile+https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fuserinfo.email+openid&authuser=0&prompt=none" for 172.18.0.1 at 2025-09-20 09:19:57 +0000
+Cannot render console from 172.18.0.1! Allowed networks: 127.0.0.0/127.255.255.255, ::1
+  
+NameError (uninitialized constant ApplicationController::Auth):
+  
+app/controllers/application_controller.rb:2:in `<class:ApplicationController>'
+app/controllers/application_controller.rb:1:in `<main>'
+app/controllers/sessions_controller.rb:1:in `<main>'
+Started GET "/.well-known/appspecific/com.chrome.devtools.json" for 172.18.0.1 at 2025-09-20 09:19:59 +0000
+Cannot render console from 172.18.0.1! Allowed networks: 127.0.0.0/127.255.255.255, ::1
+  
+ActionController::RoutingError (No route matches [GET] "/.well-known/appspecific/com.chrome.devtools.json"):
+  
+Started GET "/favicon.ico" for 172.18.0.1 at 2025-09-20 09:19:59 +0000
+Cannot render console from 172.18.0.1! Allowed networks: 127.0.0.0/127.255.255.255, ::1
+  
+ActionController::RoutingError (No route matches [GET] "/favicon.ico"):
+  
+Started GET "/auth/google_oauth2/callback?state=4972842afd89a24735b55f78402bc5838bc113ee71f95042&code=4%2F0AVGzR1BrIDWPRtjYRA5KpOH1O3pSsBfKaz2uu-LBpgPwkLOhAMHzvUklrOOXYcWq-BNY1g&scope=email+profile+https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fuserinfo.profile+https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fuserinfo.email+openid&authuser=0&prompt=none" for 172.18.0.1 at 2025-09-20 09:20:10 +0000
+Cannot render console from 172.18.0.1! Allowed networks: 127.0.0.0/127.255.255.255, ::1
+  
+OAuth2::Error (invalid_grant: Bad Request
+{
+  "error": "invalid_grant",
+  "error_description": "Bad Request"
+}):
+  
+oauth2 (2.0.17) lib/oauth2/client.rb:174:in `request'
+oauth2 (2.0.17) lib/oauth2/client.rb:212:in `get_token'
+oauth2 (2.0.17) lib/oauth2/strategy/auth_code.rb:47:in `get_token'
+omniauth-google-oauth2 (1.2.1) lib/omniauth/strategies/google_oauth2.rb:143:in `client_get_token'
+omniauth-google-oauth2 (1.2.1) lib/omniauth/strategies/google_oauth2.rb:121:in `get_access_token'
+omniauth-google-oauth2 (1.2.1) lib/omniauth/strategies/google_oauth2.rb:96:in `custom_build_access_token'
+omniauth-oauth2 (1.8.0) lib/omniauth/strategies/oauth2.rb:91:in `callback_phase'
+omniauth (2.1.3) lib/omniauth/strategy.rb:272:in `callback_call'
+omniauth (2.1.3) lib/omniauth/strategy.rb:194:in `call!'
+omniauth (2.1.3) lib/omniauth/strategy.rb:169:in `call'
+omniauth (2.1.3) lib/omniauth/builder.rb:44:in `call'
+rack (3.2.1) lib/rack/tempfile_reaper.rb:20:in `call'
+rack (3.2.1) lib/rack/etag.rb:29:in `call'
+rack (3.2.1) lib/rack/conditional_get.rb:31:in `call'
+rack (3.2.1) lib/rack/head.rb:15:in `call'
+actionpack (8.0.2.1) lib/action_dispatch/http/permissions_policy.rb:38:in `call'
+actionpack (8.0.2.1) lib/action_dispatch/http/content_security_policy.rb:38:in `call'
+rack-session (2.1.1) lib/rack/session/abstract/id.rb:274:in `context'
+rack-session (2.1.1) lib/rack/session/abstract/id.rb:268:in `call'
+actionpack (8.0.2.1) lib/action_dispatch/middleware/cookies.rb:706:in `call'
+activerecord (8.0.2.1) lib/active_record/migration.rb:671:in `call'
+actionpack (8.0.2.1) lib/action_dispatch/middleware/callbacks.rb:31:in `block in call'
+activesupport (8.0.2.1) lib/active_support/callbacks.rb:100:in `run_callbacks'
+actionpack (8.0.2.1) lib/action_dispatch/middleware/callbacks.rb:30:in `call'
+actionpack (8.0.2.1) lib/action_dispatch/middleware/executor.rb:16:in `call'
+actionpack (8.0.2.1) lib/action_dispatch/middleware/actionable_exceptions.rb:18:in `call'
+actionpack (8.0.2.1) lib/action_dispatch/middleware/debug_exceptions.rb:31:in `call'
+web-console (4.2.1) lib/web_console/middleware.rb:132:in `call_app'
+web-console (4.2.1) lib/web_console/middleware.rb:19:in `block in call'
+web-console (4.2.1) lib/web_console/middleware.rb:17:in `catch'
+web-console (4.2.1) lib/web_console/middleware.rb:17:in `call'
+actionpack (8.0.2.1) lib/action_dispatch/middleware/show_exceptions.rb:32:in `call'
+railties (8.0.2.1) lib/rails/rack/logger.rb:41:in `call_app'
+railties (8.0.2.1) lib/rails/rack/logger.rb:29:in `call'
+actionpack (8.0.2.1) lib/action_dispatch/middleware/remote_ip.rb:96:in `call'
+actionpack (8.0.2.1) lib/action_dispatch/middleware/request_id.rb:34:in `call'
+rack (3.2.1) lib/rack/method_override.rb:28:in `call'
+rack (3.2.1) lib/rack/runtime.rb:24:in `call'
+actionpack (8.0.2.1) lib/action_dispatch/middleware/server_timing.rb:61:in `block in call'
+actionpack (8.0.2.1) lib/action_dispatch/middleware/server_timing.rb:26:in `collect_events'
+actionpack (8.0.2.1) lib/action_dispatch/middleware/server_timing.rb:60:in `call'
+actionpack (8.0.2.1) lib/action_dispatch/middleware/executor.rb:16:in `call'
+actionpack (8.0.2.1) lib/action_dispatch/middleware/static.rb:27:in `call'
+rack (3.2.1) lib/rack/sendfile.rb:114:in `call'
+actionpack (8.0.2.1) lib/action_dispatch/middleware/host_authorization.rb:143:in `call'
+railties (8.0.2.1) lib/rails/engine.rb:535:in `call'
+rack (3.2.1) lib/rack/tempfile_reaper.rb:20:in `call'
+rack (3.2.1) lib/rack/lint.rb:93:in `response'
+rack (3.2.1) lib/rack/lint.rb:16:in `call'
+rack (3.2.1) lib/rack/show_exceptions.rb:31:in `call'
+rack (3.2.1) lib/rack/common_logger.rb:43:in `call'
+rack (3.2.1) lib/rack/content_length.rb:20:in `call'
+unicorn (6.1.0) lib/unicorn/http_server.rb:634:in `process_client'
+unicorn (6.1.0) lib/unicorn/http_server.rb:739:in `worker_loop'
+unicorn (6.1.0) lib/unicorn/http_server.rb:547:in `spawn_missing_workers'
+unicorn (6.1.0) lib/unicorn/http_server.rb:143:in `start'
+unicorn (6.1.0) bin/unicorn:128:in `<top (required)>'
+/usr/local/bundle/bin/unicorn:25:in `load'
+/usr/local/bundle/bin/unicorn:25:in `<top (required)>'
+/usr/local/lib/ruby/3.2.0/bundler/cli/exec.rb:58:in `load'
+/usr/local/lib/ruby/3.2.0/bundler/cli/exec.rb:58:in `kernel_load'
+/usr/local/lib/ruby/3.2.0/bundler/cli/exec.rb:23:in `run'
+/usr/local/lib/ruby/3.2.0/bundler/cli.rb:492:in `exec'
+/usr/local/lib/ruby/3.2.0/bundler/vendor/thor/lib/thor/command.rb:27:in `run'
+/usr/local/lib/ruby/3.2.0/bundler/vendor/thor/lib/thor/invocation.rb:127:in `invoke_command'
+/usr/local/lib/ruby/3.2.0/bundler/vendor/thor/lib/thor.rb:392:in `dispatch'
+/usr/local/lib/ruby/3.2.0/bundler/cli.rb:34:in `dispatch'
+/usr/local/lib/ruby/3.2.0/bundler/vendor/thor/lib/thor/base.rb:485:in `start'
+/usr/local/lib/ruby/3.2.0/bundler/cli.rb:28:in `start'
+bundler (2.4.10) libexec/bundle:45:in `block in <top (required)>'
+/usr/local/lib/ruby/3.2.0/bundler/friendly_errors.rb:117:in `with_friendly_errors'
+bundler (2.4.10) libexec/bundle:33:in `<top (required)>'
+/usr/local/bin/bundle:25:in `load'
+/usr/local/bin/bundle:25:in `<main>'
+Started GET "/.well-known/appspecific/com.chrome.devtools.json" for 172.18.0.1 at 2025-09-20 09:20:10 +0000
+Cannot render console from 172.18.0.1! Allowed networks: 127.0.0.0/127.255.255.255, ::1
+  
+ActionController::RoutingError (No route matches [GET] "/.well-known/appspecific/com.chrome.devtools.json"):
+  
+Started GET "/auth/google_oauth2/callback?state=4972842afd89a24735b55f78402bc5838bc113ee71f95042&code=4%2F0AVGzR1BrIDWPRtjYRA5KpOH1O3pSsBfKaz2uu-LBpgPwkLOhAMHzvUklrOOXYcWq-BNY1g&scope=email+profile+https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fuserinfo.profile+https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fuserinfo.email+openid&authuser=0&prompt=none" for 172.18.0.1 at 2025-09-20 09:20:12 +0000
+Cannot render console from 172.18.0.1! Allowed networks: 127.0.0.0/127.255.255.255, ::1
+  
+OAuth2::Error (invalid_grant: Bad Request
+{
+  "error": "invalid_grant",
+  "error_description": "Bad Request"
+}):
+  
+oauth2 (2.0.17) lib/oauth2/client.rb:174:in `request'
+oauth2 (2.0.17) lib/oauth2/client.rb:212:in `get_token'
+oauth2 (2.0.17) lib/oauth2/strategy/auth_code.rb:47:in `get_token'
+omniauth-google-oauth2 (1.2.1) lib/omniauth/strategies/google_oauth2.rb:143:in `client_get_token'
+omniauth-google-oauth2 (1.2.1) lib/omniauth/strategies/google_oauth2.rb:121:in `get_access_token'
+omniauth-google-oauth2 (1.2.1) lib/omniauth/strategies/google_oauth2.rb:96:in `custom_build_access_token'
+omniauth-oauth2 (1.8.0) lib/omniauth/strategies/oauth2.rb:91:in `callback_phase'
+omniauth (2.1.3) lib/omniauth/strategy.rb:272:in `callback_call'
+omniauth (2.1.3) lib/omniauth/strategy.rb:194:in `call!'
+omniauth (2.1.3) lib/omniauth/strategy.rb:169:in `call'
+omniauth (2.1.3) lib/omniauth/builder.rb:44:in `call'
+rack (3.2.1) lib/rack/tempfile_reaper.rb:20:in `call'
+rack (3.2.1) lib/rack/etag.rb:29:in `call'
+rack (3.2.1) lib/rack/conditional_get.rb:31:in `call'
+rack (3.2.1) lib/rack/head.rb:15:in `call'
+actionpack (8.0.2.1) lib/action_dispatch/http/permissions_policy.rb:38:in `call'
+actionpack (8.0.2.1) lib/action_dispatch/http/content_security_policy.rb:38:in `call'
+rack-session (2.1.1) lib/rack/session/abstract/id.rb:274:in `context'
+rack-session (2.1.1) lib/rack/session/abstract/id.rb:268:in `call'
+actionpack (8.0.2.1) lib/action_dispatch/middleware/cookies.rb:706:in `call'
+activerecord (8.0.2.1) lib/active_record/migration.rb:671:in `call'
+actionpack (8.0.2.1) lib/action_dispatch/middleware/callbacks.rb:31:in `block in call'
+activesupport (8.0.2.1) lib/active_support/callbacks.rb:100:in `run_callbacks'
+actionpack (8.0.2.1) lib/action_dispatch/middleware/callbacks.rb:30:in `call'
+actionpack (8.0.2.1) lib/action_dispatch/middleware/executor.rb:16:in `call'
+actionpack (8.0.2.1) lib/action_dispatch/middleware/actionable_exceptions.rb:18:in `call'
+actionpack (8.0.2.1) lib/action_dispatch/middleware/debug_exceptions.rb:31:in `call'
+web-console (4.2.1) lib/web_console/middleware.rb:132:in `call_app'
+web-console (4.2.1) lib/web_console/middleware.rb:19:in `block in call'
+web-console (4.2.1) lib/web_console/middleware.rb:17:in `catch'
+web-console (4.2.1) lib/web_console/middleware.rb:17:in `call'
+actionpack (8.0.2.1) lib/action_dispatch/middleware/show_exceptions.rb:32:in `call'
+railties (8.0.2.1) lib/rails/rack/logger.rb:41:in `call_app'
+railties (8.0.2.1) lib/rails/rack/logger.rb:29:in `call'
+actionpack (8.0.2.1) lib/action_dispatch/middleware/remote_ip.rb:96:in `call'
+actionpack (8.0.2.1) lib/action_dispatch/middleware/request_id.rb:34:in `call'
+rack (3.2.1) lib/rack/method_override.rb:28:in `call'
+rack (3.2.1) lib/rack/runtime.rb:24:in `call'
+actionpack (8.0.2.1) lib/action_dispatch/middleware/server_timing.rb:61:in `block in call'
+actionpack (8.0.2.1) lib/action_dispatch/middleware/server_timing.rb:26:in `collect_events'
+actionpack (8.0.2.1) lib/action_dispatch/middleware/server_timing.rb:60:in `call'
+actionpack (8.0.2.1) lib/action_dispatch/middleware/executor.rb:16:in `call'
+actionpack (8.0.2.1) lib/action_dispatch/middleware/static.rb:27:in `call'
+rack (3.2.1) lib/rack/sendfile.rb:114:in `call'
+actionpack (8.0.2.1) lib/action_dispatch/middleware/host_authorization.rb:143:in `call'
+railties (8.0.2.1) lib/rails/engine.rb:535:in `call'
+rack (3.2.1) lib/rack/tempfile_reaper.rb:20:in `call'
+rack (3.2.1) lib/rack/lint.rb:93:in `response'
+rack (3.2.1) lib/rack/lint.rb:16:in `call'
+rack (3.2.1) lib/rack/show_exceptions.rb:31:in `call'
+rack (3.2.1) lib/rack/common_logger.rb:43:in `call'
+rack (3.2.1) lib/rack/content_length.rb:20:in `call'
+unicorn (6.1.0) lib/unicorn/http_server.rb:634:in `process_client'
+unicorn (6.1.0) lib/unicorn/http_server.rb:739:in `worker_loop'
+unicorn (6.1.0) lib/unicorn/http_server.rb:547:in `spawn_missing_workers'
+unicorn (6.1.0) lib/unicorn/http_server.rb:143:in `start'
+unicorn (6.1.0) bin/unicorn:128:in `<top (required)>'
+/usr/local/bundle/bin/unicorn:25:in `load'
+/usr/local/bundle/bin/unicorn:25:in `<top (required)>'
+/usr/local/lib/ruby/3.2.0/bundler/cli/exec.rb:58:in `load'
+/usr/local/lib/ruby/3.2.0/bundler/cli/exec.rb:58:in `kernel_load'
+/usr/local/lib/ruby/3.2.0/bundler/cli/exec.rb:23:in `run'
+/usr/local/lib/ruby/3.2.0/bundler/cli.rb:492:in `exec'
+/usr/local/lib/ruby/3.2.0/bundler/vendor/thor/lib/thor/command.rb:27:in `run'
+/usr/local/lib/ruby/3.2.0/bundler/vendor/thor/lib/thor/invocation.rb:127:in `invoke_command'
+/usr/local/lib/ruby/3.2.0/bundler/vendor/thor/lib/thor.rb:392:in `dispatch'
+/usr/local/lib/ruby/3.2.0/bundler/cli.rb:34:in `dispatch'
+/usr/local/lib/ruby/3.2.0/bundler/vendor/thor/lib/thor/base.rb:485:in `start'
+/usr/local/lib/ruby/3.2.0/bundler/cli.rb:28:in `start'
+bundler (2.4.10) libexec/bundle:45:in `block in <top (required)>'
+/usr/local/lib/ruby/3.2.0/bundler/friendly_errors.rb:117:in `with_friendly_errors'
+bundler (2.4.10) libexec/bundle:33:in `<top (required)>'
+/usr/local/bin/bundle:25:in `load'
+/usr/local/bin/bundle:25:in `<main>'
+Started GET "/.well-known/appspecific/com.chrome.devtools.json" for 172.18.0.1 at 2025-09-20 09:20:12 +0000
+Cannot render console from 172.18.0.1! Allowed networks: 127.0.0.0/127.255.255.255, ::1
+  
+ActionController::RoutingError (No route matches [GET] "/.well-known/appspecific/com.chrome.devtools.json"):
+  
+Started GET "/.well-known/appspecific/com.chrome.devtools.json" for 172.18.0.1 at 2025-09-20 09:20:13 +0000
+Started GET "/assets/application-8b441ae0.css" for 172.18.0.1 at 2025-09-20 09:20:13 +0000
+Cannot render console from 172.18.0.1! Allowed networks: 127.0.0.0/127.255.255.255, ::1
+Cannot render console from 172.18.0.1! Allowed networks: 127.0.0.0/127.255.255.255, ::1
+  
+ActionController::RoutingError (No route matches [GET] "/.well-known/appspecific/com.chrome.devtools.json"):
+  
+Started GET "/.well-known/appspecific/com.chrome.devtools.json" for 172.18.0.1 at 2025-09-20 09:20:13 +0000
+Cannot render console from 172.18.0.1! Allowed networks: 127.0.0.0/127.255.255.255, ::1
+  
+ActionController::RoutingError (No route matches [GET] "/.well-known/appspecific/com.chrome.devtools.json"):
+  
+Started GET "/" for 172.18.0.1 at 2025-09-20 09:20:14 +0000
+Cannot render console from 172.18.0.1! Allowed networks: 127.0.0.0/127.255.255.255, ::1
+  
+NameError (uninitialized constant ApplicationController::Auth):
+  
+app/controllers/application_controller.rb:2:in `<class:ApplicationController>'
+app/controllers/application_controller.rb:1:in `<main>'
+app/controllers/home_controller.rb:1:in `<main>'
+Started GET "/.well-known/appspecific/com.chrome.devtools.json" for 172.18.0.1 at 2025-09-20 09:20:14 +0000
+Cannot render console from 172.18.0.1! Allowed networks: 127.0.0.0/127.255.255.255, ::1
+  
+ActionController::RoutingError (No route matches [GET] "/.well-known/appspecific/com.chrome.devtools.json"):
+  
+Started GET "/" for 172.18.0.1 at 2025-09-20 09:20:15 +0000
+Cannot render console from 172.18.0.1! Allowed networks: 127.0.0.0/127.255.255.255, ::1
+  
+NameError (uninitialized constant ApplicationController::Auth):
+  
+app/controllers/application_controller.rb:2:in `<class:ApplicationController>'
+app/controllers/application_controller.rb:1:in `<main>'
+app/controllers/home_controller.rb:1:in `<main>'
+Started GET "/.well-known/appspecific/com.chrome.devtools.json" for 172.18.0.1 at 2025-09-20 09:20:16 +0000
+Cannot render console from 172.18.0.1! Allowed networks: 127.0.0.0/127.255.255.255, ::1
+Started GET "/" for 172.18.0.1 at 2025-09-20 09:20:16 +0000
+Cannot render console from 172.18.0.1! Allowed networks: 127.0.0.0/127.255.255.255, ::1
+  
+ActionController::RoutingError (No route matches [GET] "/.well-known/appspecific/com.chrome.devtools.json"):
+  
+  
+NameError (uninitialized constant ApplicationController::Auth):
+  
+app/controllers/application_controller.rb:2:in `<class:ApplicationController>'
+app/controllers/application_controller.rb:1:in `<main>'
+app/controllers/home_controller.rb:1:in `<main>'
+Started GET "/.well-known/appspecific/com.chrome.devtools.json" for 172.18.0.1 at 2025-09-20 09:20:17 +0000
+Cannot render console from 172.18.0.1! Allowed networks: 127.0.0.0/127.255.255.255, ::1
+  
+ActionController::RoutingError (No route matches [GET] "/.well-known/appspecific/com.chrome.devtools.json"):
+  
+Started GET "/" for 172.18.0.1 at 2025-09-20 09:20:17 +0000
+Cannot render console from 172.18.0.1! Allowed networks: 127.0.0.0/127.255.255.255, ::1
+  
+NameError (uninitialized constant ApplicationController::Auth):
+  
+app/controllers/application_controller.rb:2:in `<class:ApplicationController>'
+app/controllers/application_controller.rb:1:in `<main>'
+app/controllers/home_controller.rb:1:in `<main>'
+Started GET "/.well-known/appspecific/com.chrome.devtools.json" for 172.18.0.1 at 2025-09-20 09:20:18 +0000
+Cannot render console from 172.18.0.1! Allowed networks: 127.0.0.0/127.255.255.255, ::1
+  
+ActionController::RoutingError (No route matches [GET] "/.well-known/appspecific/com.chrome.devtools.json"):
+  
+Started GET "/" for 172.18.0.1 at 2025-09-20 09:20:45 +0000
+Cannot render console from 172.18.0.1! Allowed networks: 127.0.0.0/127.255.255.255, ::1
+  
+NameError (uninitialized constant ApplicationController::Auth):
+  
+app/controllers/application_controller.rb:2:in `<class:ApplicationController>'
+app/controllers/application_controller.rb:1:in `<main>'
+app/controllers/home_controller.rb:1:in `<main>'
+Started GET "/.well-known/appspecific/com.chrome.devtools.json" for 172.18.0.1 at 2025-09-20 09:20:46 +0000
+Cannot render console from 172.18.0.1! Allowed networks: 127.0.0.0/127.255.255.255, ::1
+  
+ActionController::RoutingError (No route matches [GET] "/.well-known/appspecific/com.chrome.devtools.json"):
+  
+Started GET "/" for 172.18.0.1 at 2025-09-20 09:21:33 +0000
+Cannot render console from 172.18.0.1! Allowed networks: 127.0.0.0/127.255.255.255, ::1
+Processing by HomeController#index as HTML
+  Rendering layout layouts/application.html.erb
+  Rendering home/index.html.erb within layouts/application
+  Rendered home/index.html.erb within layouts/application (Duration: 4.5ms | GC: 0.0ms)
+  Rendered layout layouts/application.html.erb (Duration: 15.1ms | GC: 0.0ms)
+Completed 200 OK in 256ms (Views: 22.9ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+Started GET "/.well-known/appspecific/com.chrome.devtools.json" for 172.18.0.1 at 2025-09-20 09:21:34 +0000
+Cannot render console from 172.18.0.1! Allowed networks: 127.0.0.0/127.255.255.255, ::1
+Started GET "/assets/application-8b441ae0.css" for 172.18.0.1 at 2025-09-20 09:21:34 +0000
+Cannot render console from 172.18.0.1! Allowed networks: 127.0.0.0/127.255.255.255, ::1
+  
+ActionController::RoutingError (No route matches [GET] "/.well-known/appspecific/com.chrome.devtools.json"):
+  
+Started POST "/auth/google_oauth2" for 172.18.0.1 at 2025-09-20 09:21:35 +0000
+Cannot render console from 172.18.0.1! Allowed networks: 127.0.0.0/127.255.255.255, ::1
+Started GET "/auth/google_oauth2/callback?state=bb59b9cee998b2a3d234b68aafa2835d66c08651090380dd&code=4%2F0AVGzR1BeDgSGFyYxUSlhmhcMulKlZRzTPQpl8-KoPdfZFo4q2UYcHIkuAeq_SM1CzrIHDg&scope=email+profile+https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fuserinfo.email+https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fuserinfo.profile+openid&authuser=0&prompt=none" for 172.18.0.1 at 2025-09-20 09:21:38 +0000
+Cannot render console from 172.18.0.1! Allowed networks: 127.0.0.0/127.255.255.255, ::1
+Processing by SessionsController#create as HTML
+  Parameters: {"state"=>"bb59b9cee998b2a3d234b68aafa2835d66c08651090380dd", "code"=>"4/0AVGzR1BeDgSGFyYxUSlhmhcMulKlZRzTPQpl8-KoPdfZFo4q2UYcHIkuAeq_SM1CzrIHDg", "scope"=>"email profile https://www.googleapis.com/auth/userinfo.email https://www.googleapis.com/auth/userinfo.profile openid", "authuser"=>"0", "prompt"=>"none", "provider"=>"google_oauth2"}
+Completed 500 Internal Server Error in 168ms (ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+  
+NoMethodError (undefined method `[]' for nil:NilClass):
+  
+app/controllers/sessions_controller.rb:6:in `create'
+Started GET "/.well-known/appspecific/com.chrome.devtools.json" for 172.18.0.1 at 2025-09-20 09:21:39 +0000
+Cannot render console from 172.18.0.1! Allowed networks: 127.0.0.0/127.255.255.255, ::1
+  
+ActionController::RoutingError (No route matches [GET] "/.well-known/appspecific/com.chrome.devtools.json"):
+  
+Started GET "/auth/google_oauth2/callback?state=bb59b9cee998b2a3d234b68aafa2835d66c08651090380dd&code=4%2F0AVGzR1BeDgSGFyYxUSlhmhcMulKlZRzTPQpl8-KoPdfZFo4q2UYcHIkuAeq_SM1CzrIHDg&scope=email+profile+https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fuserinfo.email+https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fuserinfo.profile+openid&authuser=0&prompt=none" for 172.18.0.1 at 2025-09-20 09:21:57 +0000
+Cannot render console from 172.18.0.1! Allowed networks: 127.0.0.0/127.255.255.255, ::1
+  
+OAuth2::Error (invalid_grant: Bad Request
+{
+  "error": "invalid_grant",
+  "error_description": "Bad Request"
+}):
+  
+oauth2 (2.0.17) lib/oauth2/client.rb:174:in `request'
+oauth2 (2.0.17) lib/oauth2/client.rb:212:in `get_token'
+oauth2 (2.0.17) lib/oauth2/strategy/auth_code.rb:47:in `get_token'
+omniauth-google-oauth2 (1.2.1) lib/omniauth/strategies/google_oauth2.rb:143:in `client_get_token'
+omniauth-google-oauth2 (1.2.1) lib/omniauth/strategies/google_oauth2.rb:121:in `get_access_token'
+omniauth-google-oauth2 (1.2.1) lib/omniauth/strategies/google_oauth2.rb:96:in `custom_build_access_token'
+omniauth-oauth2 (1.8.0) lib/omniauth/strategies/oauth2.rb:91:in `callback_phase'
+omniauth (2.1.3) lib/omniauth/strategy.rb:272:in `callback_call'
+omniauth (2.1.3) lib/omniauth/strategy.rb:194:in `call!'
+omniauth (2.1.3) lib/omniauth/strategy.rb:169:in `call'
+omniauth (2.1.3) lib/omniauth/builder.rb:44:in `call'
+rack (3.2.1) lib/rack/tempfile_reaper.rb:20:in `call'
+rack (3.2.1) lib/rack/etag.rb:29:in `call'
+rack (3.2.1) lib/rack/conditional_get.rb:31:in `call'
+rack (3.2.1) lib/rack/head.rb:15:in `call'
+actionpack (8.0.2.1) lib/action_dispatch/http/permissions_policy.rb:38:in `call'
+actionpack (8.0.2.1) lib/action_dispatch/http/content_security_policy.rb:38:in `call'
+rack-session (2.1.1) lib/rack/session/abstract/id.rb:274:in `context'
+rack-session (2.1.1) lib/rack/session/abstract/id.rb:268:in `call'
+actionpack (8.0.2.1) lib/action_dispatch/middleware/cookies.rb:706:in `call'
+activerecord (8.0.2.1) lib/active_record/migration.rb:671:in `call'
+actionpack (8.0.2.1) lib/action_dispatch/middleware/callbacks.rb:31:in `block in call'
+activesupport (8.0.2.1) lib/active_support/callbacks.rb:100:in `run_callbacks'
+actionpack (8.0.2.1) lib/action_dispatch/middleware/callbacks.rb:30:in `call'
+actionpack (8.0.2.1) lib/action_dispatch/middleware/executor.rb:16:in `call'
+actionpack (8.0.2.1) lib/action_dispatch/middleware/actionable_exceptions.rb:18:in `call'
+actionpack (8.0.2.1) lib/action_dispatch/middleware/debug_exceptions.rb:31:in `call'
+web-console (4.2.1) lib/web_console/middleware.rb:132:in `call_app'
+web-console (4.2.1) lib/web_console/middleware.rb:19:in `block in call'
+web-console (4.2.1) lib/web_console/middleware.rb:17:in `catch'
+web-console (4.2.1) lib/web_console/middleware.rb:17:in `call'
+actionpack (8.0.2.1) lib/action_dispatch/middleware/show_exceptions.rb:32:in `call'
+railties (8.0.2.1) lib/rails/rack/logger.rb:41:in `call_app'
+railties (8.0.2.1) lib/rails/rack/logger.rb:29:in `call'
+actionpack (8.0.2.1) lib/action_dispatch/middleware/remote_ip.rb:96:in `call'
+actionpack (8.0.2.1) lib/action_dispatch/middleware/request_id.rb:34:in `call'
+rack (3.2.1) lib/rack/method_override.rb:28:in `call'
+rack (3.2.1) lib/rack/runtime.rb:24:in `call'
+actionpack (8.0.2.1) lib/action_dispatch/middleware/server_timing.rb:61:in `block in call'
+actionpack (8.0.2.1) lib/action_dispatch/middleware/server_timing.rb:26:in `collect_events'
+actionpack (8.0.2.1) lib/action_dispatch/middleware/server_timing.rb:60:in `call'
+actionpack (8.0.2.1) lib/action_dispatch/middleware/executor.rb:16:in `call'
+actionpack (8.0.2.1) lib/action_dispatch/middleware/static.rb:27:in `call'
+rack (3.2.1) lib/rack/sendfile.rb:114:in `call'
+actionpack (8.0.2.1) lib/action_dispatch/middleware/host_authorization.rb:143:in `call'
+railties (8.0.2.1) lib/rails/engine.rb:535:in `call'
+rack (3.2.1) lib/rack/tempfile_reaper.rb:20:in `call'
+rack (3.2.1) lib/rack/lint.rb:93:in `response'
+rack (3.2.1) lib/rack/lint.rb:16:in `call'
+rack (3.2.1) lib/rack/show_exceptions.rb:31:in `call'
+rack (3.2.1) lib/rack/common_logger.rb:43:in `call'
+rack (3.2.1) lib/rack/content_length.rb:20:in `call'
+unicorn (6.1.0) lib/unicorn/http_server.rb:634:in `process_client'
+unicorn (6.1.0) lib/unicorn/http_server.rb:739:in `worker_loop'
+unicorn (6.1.0) lib/unicorn/http_server.rb:547:in `spawn_missing_workers'
+unicorn (6.1.0) lib/unicorn/http_server.rb:143:in `start'
+unicorn (6.1.0) bin/unicorn:128:in `<top (required)>'
+/usr/local/bundle/bin/unicorn:25:in `load'
+/usr/local/bundle/bin/unicorn:25:in `<top (required)>'
+/usr/local/lib/ruby/3.2.0/bundler/cli/exec.rb:58:in `load'
+/usr/local/lib/ruby/3.2.0/bundler/cli/exec.rb:58:in `kernel_load'
+/usr/local/lib/ruby/3.2.0/bundler/cli/exec.rb:23:in `run'
+/usr/local/lib/ruby/3.2.0/bundler/cli.rb:492:in `exec'
+/usr/local/lib/ruby/3.2.0/bundler/vendor/thor/lib/thor/command.rb:27:in `run'
+/usr/local/lib/ruby/3.2.0/bundler/vendor/thor/lib/thor/invocation.rb:127:in `invoke_command'
+/usr/local/lib/ruby/3.2.0/bundler/vendor/thor/lib/thor.rb:392:in `dispatch'
+/usr/local/lib/ruby/3.2.0/bundler/cli.rb:34:in `dispatch'
+/usr/local/lib/ruby/3.2.0/bundler/vendor/thor/lib/thor/base.rb:485:in `start'
+/usr/local/lib/ruby/3.2.0/bundler/cli.rb:28:in `start'
+bundler (2.4.10) libexec/bundle:45:in `block in <top (required)>'
+/usr/local/lib/ruby/3.2.0/bundler/friendly_errors.rb:117:in `with_friendly_errors'
+bundler (2.4.10) libexec/bundle:33:in `<top (required)>'
+/usr/local/bin/bundle:25:in `load'
+/usr/local/bin/bundle:25:in `<main>'
+Started GET "/.well-known/appspecific/com.chrome.devtools.json" for 172.18.0.1 at 2025-09-20 09:21:58 +0000
+Cannot render console from 172.18.0.1! Allowed networks: 127.0.0.0/127.255.255.255, ::1
+  
+ActionController::RoutingError (No route matches [GET] "/.well-known/appspecific/com.chrome.devtools.json"):
+  
+Started GET "/.well-known/appspecific/com.chrome.devtools.json" for 172.18.0.1 at 2025-09-20 09:22:00 +0000
+Cannot render console from 172.18.0.1! Allowed networks: 127.0.0.0/127.255.255.255, ::1
+Started GET "/assets/application-8b441ae0.css" for 172.18.0.1 at 2025-09-20 09:22:00 +0000
+Cannot render console from 172.18.0.1! Allowed networks: 127.0.0.0/127.255.255.255, ::1
+  
+ActionController::RoutingError (No route matches [GET] "/.well-known/appspecific/com.chrome.devtools.json"):
+  
+Started GET "/.well-known/appspecific/com.chrome.devtools.json" for 172.18.0.1 at 2025-09-20 09:22:00 +0000
+Cannot render console from 172.18.0.1! Allowed networks: 127.0.0.0/127.255.255.255, ::1
+  
+ActionController::RoutingError (No route matches [GET] "/.well-known/appspecific/com.chrome.devtools.json"):
+  
+Started POST "/auth/google_oauth2" for 172.18.0.1 at 2025-09-20 09:22:01 +0000
+Cannot render console from 172.18.0.1! Allowed networks: 127.0.0.0/127.255.255.255, ::1
+Started GET "/auth/google_oauth2/callback?state=c4561c0aa5aebfb9aeff979dd78d85ec3ed3f2a47c906fa5&code=4%2F0AVGzR1AYtPUbI7C6rMLncm7ddRZgiiDjNs37ZJxVBAp0vy9eXBe4WSQ74G-UmRLTXzj_HA&scope=email+profile+https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fuserinfo.email+https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fuserinfo.profile+openid&authuser=0&prompt=none" for 172.18.0.1 at 2025-09-20 09:22:04 +0000
+Cannot render console from 172.18.0.1! Allowed networks: 127.0.0.0/127.255.255.255, ::1
+Processing by SessionsController#create as HTML
+  Parameters: {"state"=>"c4561c0aa5aebfb9aeff979dd78d85ec3ed3f2a47c906fa5", "code"=>"4/0AVGzR1AYtPUbI7C6rMLncm7ddRZgiiDjNs37ZJxVBAp0vy9eXBe4WSQ74G-UmRLTXzj_HA", "scope"=>"email profile https://www.googleapis.com/auth/userinfo.email https://www.googleapis.com/auth/userinfo.profile openid", "authuser"=>"0", "prompt"=>"none", "provider"=>"google_oauth2"}
+  [1m[36mUser Load (32.6ms)[0m  [1m[34mSELECT `users`.* FROM `users` WHERE `users`.`email` IS NULL LIMIT 1 /*action='create',application='App',controller='sessions'*/[0m
+  ↳ app/controllers/sessions_controller.rb:6:in `create'
+  [1m[36mTRANSACTION (4.9ms)[0m  [1m[35mBEGIN /*action='create',application='App',controller='sessions'*/[0m
+  ↳ app/controllers/sessions_controller.rb:6:in `create'
+  [1m[36mUser Create (53.9ms)[0m  [1m[32mINSERT INTO `users` (`name`, `email`, `created_at`, `updated_at`) VALUES (NULL, NULL, '2025-09-20 09:22:05.012098', '2025-09-20 09:22:05.012098') /*action='create',application='App',controller='sessions'*/[0m
+  ↳ app/controllers/sessions_controller.rb:6:in `create'
+  [1m[36mTRANSACTION (23.0ms)[0m  [1m[35mCOMMIT /*action='create',application='App',controller='sessions'*/[0m
+  ↳ app/controllers/sessions_controller.rb:6:in `create'
+Completed 500 Internal Server Error in 333ms (ActiveRecord: 121.5ms (2 queries, 0 cached) | GC: 0.0ms)
+
+
+  
+NameError (undefined local variable or method `session' for Auth:Module):
+  
+lib/auth.rb:11:in `log_in'
+app/controllers/sessions_controller.rb:9:in `create'
+Started GET "/.well-known/appspecific/com.chrome.devtools.json" for 172.18.0.1 at 2025-09-20 09:22:05 +0000
+Cannot render console from 172.18.0.1! Allowed networks: 127.0.0.0/127.255.255.255, ::1
+  
+ActionController::RoutingError (No route matches [GET] "/.well-known/appspecific/com.chrome.devtools.json"):
+  
+Started GET "/auth/google_oauth2/callback?state=c4561c0aa5aebfb9aeff979dd78d85ec3ed3f2a47c906fa5&code=4%2F0AVGzR1AYtPUbI7C6rMLncm7ddRZgiiDjNs37ZJxVBAp0vy9eXBe4WSQ74G-UmRLTXzj_HA&scope=email+profile+https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fuserinfo.email+https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fuserinfo.profile+openid&authuser=0&prompt=none" for 172.18.0.1 at 2025-09-20 09:24:03 +0000
+Cannot render console from 172.18.0.1! Allowed networks: 127.0.0.0/127.255.255.255, ::1
+  
+OAuth2::Error (invalid_grant: Bad Request
+{
+  "error": "invalid_grant",
+  "error_description": "Bad Request"
+}):
+  
+oauth2 (2.0.17) lib/oauth2/client.rb:174:in `request'
+oauth2 (2.0.17) lib/oauth2/client.rb:212:in `get_token'
+oauth2 (2.0.17) lib/oauth2/strategy/auth_code.rb:47:in `get_token'
+omniauth-google-oauth2 (1.2.1) lib/omniauth/strategies/google_oauth2.rb:143:in `client_get_token'
+omniauth-google-oauth2 (1.2.1) lib/omniauth/strategies/google_oauth2.rb:121:in `get_access_token'
+omniauth-google-oauth2 (1.2.1) lib/omniauth/strategies/google_oauth2.rb:96:in `custom_build_access_token'
+omniauth-oauth2 (1.8.0) lib/omniauth/strategies/oauth2.rb:91:in `callback_phase'
+omniauth (2.1.3) lib/omniauth/strategy.rb:272:in `callback_call'
+omniauth (2.1.3) lib/omniauth/strategy.rb:194:in `call!'
+omniauth (2.1.3) lib/omniauth/strategy.rb:169:in `call'
+omniauth (2.1.3) lib/omniauth/builder.rb:44:in `call'
+rack (3.2.1) lib/rack/tempfile_reaper.rb:20:in `call'
+rack (3.2.1) lib/rack/etag.rb:29:in `call'
+rack (3.2.1) lib/rack/conditional_get.rb:31:in `call'
+rack (3.2.1) lib/rack/head.rb:15:in `call'
+actionpack (8.0.2.1) lib/action_dispatch/http/permissions_policy.rb:38:in `call'
+actionpack (8.0.2.1) lib/action_dispatch/http/content_security_policy.rb:38:in `call'
+rack-session (2.1.1) lib/rack/session/abstract/id.rb:274:in `context'
+rack-session (2.1.1) lib/rack/session/abstract/id.rb:268:in `call'
+actionpack (8.0.2.1) lib/action_dispatch/middleware/cookies.rb:706:in `call'
+activerecord (8.0.2.1) lib/active_record/migration.rb:671:in `call'
+actionpack (8.0.2.1) lib/action_dispatch/middleware/callbacks.rb:31:in `block in call'
+activesupport (8.0.2.1) lib/active_support/callbacks.rb:100:in `run_callbacks'
+actionpack (8.0.2.1) lib/action_dispatch/middleware/callbacks.rb:30:in `call'
+actionpack (8.0.2.1) lib/action_dispatch/middleware/executor.rb:16:in `call'
+actionpack (8.0.2.1) lib/action_dispatch/middleware/actionable_exceptions.rb:18:in `call'
+actionpack (8.0.2.1) lib/action_dispatch/middleware/debug_exceptions.rb:31:in `call'
+web-console (4.2.1) lib/web_console/middleware.rb:132:in `call_app'
+web-console (4.2.1) lib/web_console/middleware.rb:19:in `block in call'
+web-console (4.2.1) lib/web_console/middleware.rb:17:in `catch'
+web-console (4.2.1) lib/web_console/middleware.rb:17:in `call'
+actionpack (8.0.2.1) lib/action_dispatch/middleware/show_exceptions.rb:32:in `call'
+railties (8.0.2.1) lib/rails/rack/logger.rb:41:in `call_app'
+railties (8.0.2.1) lib/rails/rack/logger.rb:29:in `call'
+actionpack (8.0.2.1) lib/action_dispatch/middleware/remote_ip.rb:96:in `call'
+actionpack (8.0.2.1) lib/action_dispatch/middleware/request_id.rb:34:in `call'
+rack (3.2.1) lib/rack/method_override.rb:28:in `call'
+rack (3.2.1) lib/rack/runtime.rb:24:in `call'
+actionpack (8.0.2.1) lib/action_dispatch/middleware/server_timing.rb:61:in `block in call'
+actionpack (8.0.2.1) lib/action_dispatch/middleware/server_timing.rb:26:in `collect_events'
+actionpack (8.0.2.1) lib/action_dispatch/middleware/server_timing.rb:60:in `call'
+actionpack (8.0.2.1) lib/action_dispatch/middleware/executor.rb:16:in `call'
+actionpack (8.0.2.1) lib/action_dispatch/middleware/static.rb:27:in `call'
+rack (3.2.1) lib/rack/sendfile.rb:114:in `call'
+actionpack (8.0.2.1) lib/action_dispatch/middleware/host_authorization.rb:143:in `call'
+railties (8.0.2.1) lib/rails/engine.rb:535:in `call'
+rack (3.2.1) lib/rack/tempfile_reaper.rb:20:in `call'
+rack (3.2.1) lib/rack/lint.rb:93:in `response'
+rack (3.2.1) lib/rack/lint.rb:16:in `call'
+rack (3.2.1) lib/rack/show_exceptions.rb:31:in `call'
+rack (3.2.1) lib/rack/common_logger.rb:43:in `call'
+rack (3.2.1) lib/rack/content_length.rb:20:in `call'
+unicorn (6.1.0) lib/unicorn/http_server.rb:634:in `process_client'
+unicorn (6.1.0) lib/unicorn/http_server.rb:739:in `worker_loop'
+unicorn (6.1.0) lib/unicorn/http_server.rb:547:in `spawn_missing_workers'
+unicorn (6.1.0) lib/unicorn/http_server.rb:143:in `start'
+unicorn (6.1.0) bin/unicorn:128:in `<top (required)>'
+/usr/local/bundle/bin/unicorn:25:in `load'
+/usr/local/bundle/bin/unicorn:25:in `<top (required)>'
+/usr/local/lib/ruby/3.2.0/bundler/cli/exec.rb:58:in `load'
+/usr/local/lib/ruby/3.2.0/bundler/cli/exec.rb:58:in `kernel_load'
+/usr/local/lib/ruby/3.2.0/bundler/cli/exec.rb:23:in `run'
+/usr/local/lib/ruby/3.2.0/bundler/cli.rb:492:in `exec'
+/usr/local/lib/ruby/3.2.0/bundler/vendor/thor/lib/thor/command.rb:27:in `run'
+/usr/local/lib/ruby/3.2.0/bundler/vendor/thor/lib/thor/invocation.rb:127:in `invoke_command'
+/usr/local/lib/ruby/3.2.0/bundler/vendor/thor/lib/thor.rb:392:in `dispatch'
+/usr/local/lib/ruby/3.2.0/bundler/cli.rb:34:in `dispatch'
+/usr/local/lib/ruby/3.2.0/bundler/vendor/thor/lib/thor/base.rb:485:in `start'
+/usr/local/lib/ruby/3.2.0/bundler/cli.rb:28:in `start'
+bundler (2.4.10) libexec/bundle:45:in `block in <top (required)>'
+/usr/local/lib/ruby/3.2.0/bundler/friendly_errors.rb:117:in `with_friendly_errors'
+bundler (2.4.10) libexec/bundle:33:in `<top (required)>'
+/usr/local/bin/bundle:25:in `load'
+/usr/local/bin/bundle:25:in `<main>'
+Started GET "/.well-known/appspecific/com.chrome.devtools.json" for 172.18.0.1 at 2025-09-20 09:24:03 +0000
+Cannot render console from 172.18.0.1! Allowed networks: 127.0.0.0/127.255.255.255, ::1
+  
+ActionController::RoutingError (No route matches [GET] "/.well-known/appspecific/com.chrome.devtools.json"):
+  
+Started GET "/auth/google_oauth2/callback?state=c4561c0aa5aebfb9aeff979dd78d85ec3ed3f2a47c906fa5&code=4%2F0AVGzR1D7qgOpCvZLGFx7gphXhKfE5L5XELmfVR37sfISx-PwoIRZ4nZqfMxLXxQ6pQgUfQ&scope=email+profile+https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fuserinfo.profile+https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fuserinfo.email+openid&authuser=0&prompt=none" for 172.18.0.1 at 2025-09-20 09:24:08 +0000
+Cannot render console from 172.18.0.1! Allowed networks: 127.0.0.0/127.255.255.255, ::1
+  
+NameError (uninitialized constant ApplicationController::Auth):
+  
+app/controllers/application_controller.rb:2:in `<class:ApplicationController>'
+app/controllers/application_controller.rb:1:in `<main>'
+app/controllers/sessions_controller.rb:1:in `<main>'
+Started GET "/.well-known/appspecific/com.chrome.devtools.json" for 172.18.0.1 at 2025-09-20 09:24:09 +0000
+Cannot render console from 172.18.0.1! Allowed networks: 127.0.0.0/127.255.255.255, ::1
+  
+ActionController::RoutingError (No route matches [GET] "/.well-known/appspecific/com.chrome.devtools.json"):
+  
+Started GET "/auth/google_oauth2/callback?state=c4561c0aa5aebfb9aeff979dd78d85ec3ed3f2a47c906fa5&code=4%2F0AVGzR1D7qgOpCvZLGFx7gphXhKfE5L5XELmfVR37sfISx-PwoIRZ4nZqfMxLXxQ6pQgUfQ&scope=email+profile+https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fuserinfo.profile+https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fuserinfo.email+openid&authuser=0&prompt=none" for 172.18.0.1 at 2025-09-20 09:24:35 +0000
+Cannot render console from 172.18.0.1! Allowed networks: 127.0.0.0/127.255.255.255, ::1
+  
+OAuth2::Error (invalid_grant: Bad Request
+{
+  "error": "invalid_grant",
+  "error_description": "Bad Request"
+}):
+  
+oauth2 (2.0.17) lib/oauth2/client.rb:174:in `request'
+oauth2 (2.0.17) lib/oauth2/client.rb:212:in `get_token'
+oauth2 (2.0.17) lib/oauth2/strategy/auth_code.rb:47:in `get_token'
+omniauth-google-oauth2 (1.2.1) lib/omniauth/strategies/google_oauth2.rb:143:in `client_get_token'
+omniauth-google-oauth2 (1.2.1) lib/omniauth/strategies/google_oauth2.rb:121:in `get_access_token'
+omniauth-google-oauth2 (1.2.1) lib/omniauth/strategies/google_oauth2.rb:96:in `custom_build_access_token'
+omniauth-oauth2 (1.8.0) lib/omniauth/strategies/oauth2.rb:91:in `callback_phase'
+omniauth (2.1.3) lib/omniauth/strategy.rb:272:in `callback_call'
+omniauth (2.1.3) lib/omniauth/strategy.rb:194:in `call!'
+omniauth (2.1.3) lib/omniauth/strategy.rb:169:in `call'
+omniauth (2.1.3) lib/omniauth/builder.rb:44:in `call'
+rack (3.2.1) lib/rack/tempfile_reaper.rb:20:in `call'
+rack (3.2.1) lib/rack/etag.rb:29:in `call'
+rack (3.2.1) lib/rack/conditional_get.rb:31:in `call'
+rack (3.2.1) lib/rack/head.rb:15:in `call'
+actionpack (8.0.2.1) lib/action_dispatch/http/permissions_policy.rb:38:in `call'
+actionpack (8.0.2.1) lib/action_dispatch/http/content_security_policy.rb:38:in `call'
+rack-session (2.1.1) lib/rack/session/abstract/id.rb:274:in `context'
+rack-session (2.1.1) lib/rack/session/abstract/id.rb:268:in `call'
+actionpack (8.0.2.1) lib/action_dispatch/middleware/cookies.rb:706:in `call'
+activerecord (8.0.2.1) lib/active_record/migration.rb:671:in `call'
+actionpack (8.0.2.1) lib/action_dispatch/middleware/callbacks.rb:31:in `block in call'
+activesupport (8.0.2.1) lib/active_support/callbacks.rb:100:in `run_callbacks'
+actionpack (8.0.2.1) lib/action_dispatch/middleware/callbacks.rb:30:in `call'
+actionpack (8.0.2.1) lib/action_dispatch/middleware/executor.rb:16:in `call'
+actionpack (8.0.2.1) lib/action_dispatch/middleware/actionable_exceptions.rb:18:in `call'
+actionpack (8.0.2.1) lib/action_dispatch/middleware/debug_exceptions.rb:31:in `call'
+web-console (4.2.1) lib/web_console/middleware.rb:132:in `call_app'
+web-console (4.2.1) lib/web_console/middleware.rb:19:in `block in call'
+web-console (4.2.1) lib/web_console/middleware.rb:17:in `catch'
+web-console (4.2.1) lib/web_console/middleware.rb:17:in `call'
+actionpack (8.0.2.1) lib/action_dispatch/middleware/show_exceptions.rb:32:in `call'
+railties (8.0.2.1) lib/rails/rack/logger.rb:41:in `call_app'
+railties (8.0.2.1) lib/rails/rack/logger.rb:29:in `call'
+actionpack (8.0.2.1) lib/action_dispatch/middleware/remote_ip.rb:96:in `call'
+actionpack (8.0.2.1) lib/action_dispatch/middleware/request_id.rb:34:in `call'
+rack (3.2.1) lib/rack/method_override.rb:28:in `call'
+rack (3.2.1) lib/rack/runtime.rb:24:in `call'
+actionpack (8.0.2.1) lib/action_dispatch/middleware/server_timing.rb:61:in `block in call'
+actionpack (8.0.2.1) lib/action_dispatch/middleware/server_timing.rb:26:in `collect_events'
+actionpack (8.0.2.1) lib/action_dispatch/middleware/server_timing.rb:60:in `call'
+actionpack (8.0.2.1) lib/action_dispatch/middleware/executor.rb:16:in `call'
+actionpack (8.0.2.1) lib/action_dispatch/middleware/static.rb:27:in `call'
+rack (3.2.1) lib/rack/sendfile.rb:114:in `call'
+actionpack (8.0.2.1) lib/action_dispatch/middleware/host_authorization.rb:143:in `call'
+railties (8.0.2.1) lib/rails/engine.rb:535:in `call'
+rack (3.2.1) lib/rack/tempfile_reaper.rb:20:in `call'
+rack (3.2.1) lib/rack/lint.rb:93:in `response'
+rack (3.2.1) lib/rack/lint.rb:16:in `call'
+rack (3.2.1) lib/rack/show_exceptions.rb:31:in `call'
+rack (3.2.1) lib/rack/common_logger.rb:43:in `call'
+rack (3.2.1) lib/rack/content_length.rb:20:in `call'
+unicorn (6.1.0) lib/unicorn/http_server.rb:634:in `process_client'
+unicorn (6.1.0) lib/unicorn/http_server.rb:739:in `worker_loop'
+unicorn (6.1.0) lib/unicorn/http_server.rb:547:in `spawn_missing_workers'
+unicorn (6.1.0) lib/unicorn/http_server.rb:143:in `start'
+unicorn (6.1.0) bin/unicorn:128:in `<top (required)>'
+/usr/local/bundle/bin/unicorn:25:in `load'
+/usr/local/bundle/bin/unicorn:25:in `<top (required)>'
+/usr/local/lib/ruby/3.2.0/bundler/cli/exec.rb:58:in `load'
+/usr/local/lib/ruby/3.2.0/bundler/cli/exec.rb:58:in `kernel_load'
+/usr/local/lib/ruby/3.2.0/bundler/cli/exec.rb:23:in `run'
+/usr/local/lib/ruby/3.2.0/bundler/cli.rb:492:in `exec'
+/usr/local/lib/ruby/3.2.0/bundler/vendor/thor/lib/thor/command.rb:27:in `run'
+/usr/local/lib/ruby/3.2.0/bundler/vendor/thor/lib/thor/invocation.rb:127:in `invoke_command'
+/usr/local/lib/ruby/3.2.0/bundler/vendor/thor/lib/thor.rb:392:in `dispatch'
+/usr/local/lib/ruby/3.2.0/bundler/cli.rb:34:in `dispatch'
+/usr/local/lib/ruby/3.2.0/bundler/vendor/thor/lib/thor/base.rb:485:in `start'
+/usr/local/lib/ruby/3.2.0/bundler/cli.rb:28:in `start'
+bundler (2.4.10) libexec/bundle:45:in `block in <top (required)>'
+/usr/local/lib/ruby/3.2.0/bundler/friendly_errors.rb:117:in `with_friendly_errors'
+bundler (2.4.10) libexec/bundle:33:in `<top (required)>'
+/usr/local/bin/bundle:25:in `load'
+/usr/local/bin/bundle:25:in `<main>'
+Started GET "/.well-known/appspecific/com.chrome.devtools.json" for 172.18.0.1 at 2025-09-20 09:24:36 +0000
+Cannot render console from 172.18.0.1! Allowed networks: 127.0.0.0/127.255.255.255, ::1
+  
+ActionController::RoutingError (No route matches [GET] "/.well-known/appspecific/com.chrome.devtools.json"):
+  
+Started GET "/auth/google_oauth2/callback?state=c4561c0aa5aebfb9aeff979dd78d85ec3ed3f2a47c906fa5&code=4%2F0AVGzR1Dii_LrBOWVfTSFewCK1IKA9HeLir031qLhgRUoMdzqOglhd58XdNAZvf7jPQiaSw&scope=email+profile+https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fuserinfo.email+openid+https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fuserinfo.profile&authuser=0&prompt=none" for 172.18.0.1 at 2025-09-20 09:24:39 +0000
+Cannot render console from 172.18.0.1! Allowed networks: 127.0.0.0/127.255.255.255, ::1
+Processing by SessionsController#create as HTML
+  Parameters: {"state"=>"c4561c0aa5aebfb9aeff979dd78d85ec3ed3f2a47c906fa5", "code"=>"4/0AVGzR1Dii_LrBOWVfTSFewCK1IKA9HeLir031qLhgRUoMdzqOglhd58XdNAZvf7jPQiaSw", "scope"=>"email profile https://www.googleapis.com/auth/userinfo.email openid https://www.googleapis.com/auth/userinfo.profile", "authuser"=>"0", "prompt"=>"none", "provider"=>"google_oauth2"}
+  [1m[36mUser Load (0.7ms)[0m  [1m[34mSELECT `users`.* FROM `users` WHERE `users`.`email` IS NULL LIMIT 1 /*action='create',application='App',controller='sessions'*/[0m
+  ↳ app/controllers/sessions_controller.rb:6:in `create'
+Completed 500 Internal Server Error in 161ms (ActiveRecord: 24.3ms (1 query, 0 cached) | GC: 0.1ms)
+
+
+  
+NameError (uninitialized constant SessionsController::Auth):
+  
+app/controllers/sessions_controller.rb:9:in `create'
+Started GET "/.well-known/appspecific/com.chrome.devtools.json" for 172.18.0.1 at 2025-09-20 09:24:40 +0000
+Cannot render console from 172.18.0.1! Allowed networks: 127.0.0.0/127.255.255.255, ::1
+  
+ActionController::RoutingError (No route matches [GET] "/.well-known/appspecific/com.chrome.devtools.json"):
+  
+Started GET "/auth/google_oauth2/callback?state=c4561c0aa5aebfb9aeff979dd78d85ec3ed3f2a47c906fa5&code=4%2F0AVGzR1Dii_LrBOWVfTSFewCK1IKA9HeLir031qLhgRUoMdzqOglhd58XdNAZvf7jPQiaSw&scope=email+profile+https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fuserinfo.email+openid+https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fuserinfo.profile&authuser=0&prompt=none" for 172.18.0.1 at 2025-09-20 09:24:52 +0000
+Cannot render console from 172.18.0.1! Allowed networks: 127.0.0.0/127.255.255.255, ::1
+  
+OAuth2::Error (invalid_grant: Bad Request
+{
+  "error": "invalid_grant",
+  "error_description": "Bad Request"
+}):
+  
+oauth2 (2.0.17) lib/oauth2/client.rb:174:in `request'
+oauth2 (2.0.17) lib/oauth2/client.rb:212:in `get_token'
+oauth2 (2.0.17) lib/oauth2/strategy/auth_code.rb:47:in `get_token'
+omniauth-google-oauth2 (1.2.1) lib/omniauth/strategies/google_oauth2.rb:143:in `client_get_token'
+omniauth-google-oauth2 (1.2.1) lib/omniauth/strategies/google_oauth2.rb:121:in `get_access_token'
+omniauth-google-oauth2 (1.2.1) lib/omniauth/strategies/google_oauth2.rb:96:in `custom_build_access_token'
+omniauth-oauth2 (1.8.0) lib/omniauth/strategies/oauth2.rb:91:in `callback_phase'
+omniauth (2.1.3) lib/omniauth/strategy.rb:272:in `callback_call'
+omniauth (2.1.3) lib/omniauth/strategy.rb:194:in `call!'
+omniauth (2.1.3) lib/omniauth/strategy.rb:169:in `call'
+omniauth (2.1.3) lib/omniauth/builder.rb:44:in `call'
+rack (3.2.1) lib/rack/tempfile_reaper.rb:20:in `call'
+rack (3.2.1) lib/rack/etag.rb:29:in `call'
+rack (3.2.1) lib/rack/conditional_get.rb:31:in `call'
+rack (3.2.1) lib/rack/head.rb:15:in `call'
+actionpack (8.0.2.1) lib/action_dispatch/http/permissions_policy.rb:38:in `call'
+actionpack (8.0.2.1) lib/action_dispatch/http/content_security_policy.rb:38:in `call'
+rack-session (2.1.1) lib/rack/session/abstract/id.rb:274:in `context'
+rack-session (2.1.1) lib/rack/session/abstract/id.rb:268:in `call'
+actionpack (8.0.2.1) lib/action_dispatch/middleware/cookies.rb:706:in `call'
+activerecord (8.0.2.1) lib/active_record/migration.rb:671:in `call'
+actionpack (8.0.2.1) lib/action_dispatch/middleware/callbacks.rb:31:in `block in call'
+activesupport (8.0.2.1) lib/active_support/callbacks.rb:100:in `run_callbacks'
+actionpack (8.0.2.1) lib/action_dispatch/middleware/callbacks.rb:30:in `call'
+actionpack (8.0.2.1) lib/action_dispatch/middleware/executor.rb:16:in `call'
+actionpack (8.0.2.1) lib/action_dispatch/middleware/actionable_exceptions.rb:18:in `call'
+actionpack (8.0.2.1) lib/action_dispatch/middleware/debug_exceptions.rb:31:in `call'
+web-console (4.2.1) lib/web_console/middleware.rb:132:in `call_app'
+web-console (4.2.1) lib/web_console/middleware.rb:19:in `block in call'
+web-console (4.2.1) lib/web_console/middleware.rb:17:in `catch'
+web-console (4.2.1) lib/web_console/middleware.rb:17:in `call'
+actionpack (8.0.2.1) lib/action_dispatch/middleware/show_exceptions.rb:32:in `call'
+railties (8.0.2.1) lib/rails/rack/logger.rb:41:in `call_app'
+railties (8.0.2.1) lib/rails/rack/logger.rb:29:in `call'
+actionpack (8.0.2.1) lib/action_dispatch/middleware/remote_ip.rb:96:in `call'
+actionpack (8.0.2.1) lib/action_dispatch/middleware/request_id.rb:34:in `call'
+rack (3.2.1) lib/rack/method_override.rb:28:in `call'
+rack (3.2.1) lib/rack/runtime.rb:24:in `call'
+actionpack (8.0.2.1) lib/action_dispatch/middleware/server_timing.rb:61:in `block in call'
+actionpack (8.0.2.1) lib/action_dispatch/middleware/server_timing.rb:26:in `collect_events'
+actionpack (8.0.2.1) lib/action_dispatch/middleware/server_timing.rb:60:in `call'
+actionpack (8.0.2.1) lib/action_dispatch/middleware/executor.rb:16:in `call'
+actionpack (8.0.2.1) lib/action_dispatch/middleware/static.rb:27:in `call'
+rack (3.2.1) lib/rack/sendfile.rb:114:in `call'
+actionpack (8.0.2.1) lib/action_dispatch/middleware/host_authorization.rb:143:in `call'
+railties (8.0.2.1) lib/rails/engine.rb:535:in `call'
+rack (3.2.1) lib/rack/tempfile_reaper.rb:20:in `call'
+rack (3.2.1) lib/rack/lint.rb:93:in `response'
+rack (3.2.1) lib/rack/lint.rb:16:in `call'
+rack (3.2.1) lib/rack/show_exceptions.rb:31:in `call'
+rack (3.2.1) lib/rack/common_logger.rb:43:in `call'
+rack (3.2.1) lib/rack/content_length.rb:20:in `call'
+unicorn (6.1.0) lib/unicorn/http_server.rb:634:in `process_client'
+unicorn (6.1.0) lib/unicorn/http_server.rb:739:in `worker_loop'
+unicorn (6.1.0) lib/unicorn/http_server.rb:547:in `spawn_missing_workers'
+unicorn (6.1.0) lib/unicorn/http_server.rb:143:in `start'
+unicorn (6.1.0) bin/unicorn:128:in `<top (required)>'
+/usr/local/bundle/bin/unicorn:25:in `load'
+/usr/local/bundle/bin/unicorn:25:in `<top (required)>'
+/usr/local/lib/ruby/3.2.0/bundler/cli/exec.rb:58:in `load'
+/usr/local/lib/ruby/3.2.0/bundler/cli/exec.rb:58:in `kernel_load'
+/usr/local/lib/ruby/3.2.0/bundler/cli/exec.rb:23:in `run'
+/usr/local/lib/ruby/3.2.0/bundler/cli.rb:492:in `exec'
+/usr/local/lib/ruby/3.2.0/bundler/vendor/thor/lib/thor/command.rb:27:in `run'
+/usr/local/lib/ruby/3.2.0/bundler/vendor/thor/lib/thor/invocation.rb:127:in `invoke_command'
+/usr/local/lib/ruby/3.2.0/bundler/vendor/thor/lib/thor.rb:392:in `dispatch'
+/usr/local/lib/ruby/3.2.0/bundler/cli.rb:34:in `dispatch'
+/usr/local/lib/ruby/3.2.0/bundler/vendor/thor/lib/thor/base.rb:485:in `start'
+/usr/local/lib/ruby/3.2.0/bundler/cli.rb:28:in `start'
+bundler (2.4.10) libexec/bundle:45:in `block in <top (required)>'
+/usr/local/lib/ruby/3.2.0/bundler/friendly_errors.rb:117:in `with_friendly_errors'
+bundler (2.4.10) libexec/bundle:33:in `<top (required)>'
+/usr/local/bin/bundle:25:in `load'
+/usr/local/bin/bundle:25:in `<main>'
+Started GET "/.well-known/appspecific/com.chrome.devtools.json" for 172.18.0.1 at 2025-09-20 09:24:53 +0000
+Cannot render console from 172.18.0.1! Allowed networks: 127.0.0.0/127.255.255.255, ::1
+  
+ActionController::RoutingError (No route matches [GET] "/.well-known/appspecific/com.chrome.devtools.json"):
+  
+Started GET "/auth/google_oauth2/callback?state=c4561c0aa5aebfb9aeff979dd78d85ec3ed3f2a47c906fa5&code=4%2F0AVGzR1AEMUejCH16k1swBzuCcR17fA75Iqx2QCax_uI5yW0Eda0hYbE2UA6pcH91gJ4qPQ&scope=email+profile+https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fuserinfo.profile+https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fuserinfo.email+openid&authuser=0&prompt=none" for 172.18.0.1 at 2025-09-20 09:24:57 +0000
+Cannot render console from 172.18.0.1! Allowed networks: 127.0.0.0/127.255.255.255, ::1
+Processing by SessionsController#create as HTML
+  Parameters: {"state"=>"c4561c0aa5aebfb9aeff979dd78d85ec3ed3f2a47c906fa5", "code"=>"4/0AVGzR1AEMUejCH16k1swBzuCcR17fA75Iqx2QCax_uI5yW0Eda0hYbE2UA6pcH91gJ4qPQ", "scope"=>"email profile https://www.googleapis.com/auth/userinfo.profile https://www.googleapis.com/auth/userinfo.email openid", "authuser"=>"0", "prompt"=>"none", "provider"=>"google_oauth2"}
+  [1m[36mUser Load (0.8ms)[0m  [1m[34mSELECT `users`.* FROM `users` WHERE `users`.`email` IS NULL LIMIT 1 /*action='create',application='App',controller='sessions'*/[0m
+  ↳ app/controllers/sessions_controller.rb:6:in `create'
+Redirected to http://localhost:3000/
+Completed 302 Found in 171ms (ActiveRecord: 16.1ms (1 query, 0 cached) | GC: 0.0ms)
+
+
+Started GET "/" for 172.18.0.1 at 2025-09-20 09:24:58 +0000
+Cannot render console from 172.18.0.1! Allowed networks: 127.0.0.0/127.255.255.255, ::1
+Processing by HomeController#index as HTML
+  Rendering layout layouts/application.html.erb
+  Rendering home/index.html.erb within layouts/application
+  Rendered home/index.html.erb within layouts/application (Duration: 5.9ms | GC: 0.0ms)
+  Rendered layout layouts/application.html.erb (Duration: 19.1ms | GC: 0.5ms)
+Completed 200 OK in 184ms (Views: 29.4ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.5ms)
+
+
+Started GET "/.well-known/appspecific/com.chrome.devtools.json" for 172.18.0.1 at 2025-09-20 09:24:59 +0000
+Cannot render console from 172.18.0.1! Allowed networks: 127.0.0.0/127.255.255.255, ::1
+Started GET "/assets/application-8b441ae0.css" for 172.18.0.1 at 2025-09-20 09:24:59 +0000
+Cannot render console from 172.18.0.1! Allowed networks: 127.0.0.0/127.255.255.255, ::1
+  
+ActionController::RoutingError (No route matches [GET] "/.well-known/appspecific/com.chrome.devtools.json"):
+  
+Started POST "/auth/google_oauth2" for 172.18.0.1 at 2025-09-20 09:25:01 +0000
+Cannot render console from 172.18.0.1! Allowed networks: 127.0.0.0/127.255.255.255, ::1
+Started GET "/auth/google_oauth2/callback?state=ca1daac2c636e64db4f608cf0118bcaa74afd3346e44718a&code=4%2F0AVGzR1Cw-JaFFpjA_mli62mgJzkC_lyWhJivhOrXcTxn4Ut9pBtzLRzh1wfOzKUdU8mdaQ&scope=email+profile+https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fuserinfo.profile+openid+https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fuserinfo.email&authuser=0&prompt=none" for 172.18.0.1 at 2025-09-20 09:25:03 +0000
+Cannot render console from 172.18.0.1! Allowed networks: 127.0.0.0/127.255.255.255, ::1
+Processing by SessionsController#create as HTML
+  Parameters: {"state"=>"ca1daac2c636e64db4f608cf0118bcaa74afd3346e44718a", "code"=>"4/0AVGzR1Cw-JaFFpjA_mli62mgJzkC_lyWhJivhOrXcTxn4Ut9pBtzLRzh1wfOzKUdU8mdaQ", "scope"=>"email profile https://www.googleapis.com/auth/userinfo.profile openid https://www.googleapis.com/auth/userinfo.email", "authuser"=>"0", "prompt"=>"none", "provider"=>"google_oauth2"}
+  [1m[36mUser Load (0.8ms)[0m  [1m[34mSELECT `users`.* FROM `users` WHERE `users`.`email` IS NULL LIMIT 1 /*action='create',application='App',controller='sessions'*/[0m
+  ↳ app/controllers/sessions_controller.rb:6:in `create'
+Redirected to http://localhost:3000/
+Completed 302 Found in 125ms (ActiveRecord: 0.8ms (1 query, 0 cached) | GC: 0.0ms)
+
+
+Started GET "/" for 172.18.0.1 at 2025-09-20 09:25:04 +0000
+Cannot render console from 172.18.0.1! Allowed networks: 127.0.0.0/127.255.255.255, ::1
+Processing by HomeController#index as HTML
+  Rendering layout layouts/application.html.erb
+  Rendering home/index.html.erb within layouts/application
+  Rendered home/index.html.erb within layouts/application (Duration: 1.5ms | GC: 0.0ms)
+  Rendered layout layouts/application.html.erb (Duration: 5.7ms | GC: 0.0ms)
+Completed 200 OK in 146ms (Views: 7.7ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+Started GET "/.well-known/appspecific/com.chrome.devtools.json" for 172.18.0.1 at 2025-09-20 09:25:04 +0000
+Cannot render console from 172.18.0.1! Allowed networks: 127.0.0.0/127.255.255.255, ::1
+Started GET "/assets/application-8b441ae0.css" for 172.18.0.1 at 2025-09-20 09:25:04 +0000
+Cannot render console from 172.18.0.1! Allowed networks: 127.0.0.0/127.255.255.255, ::1
+  
+ActionController::RoutingError (No route matches [GET] "/.well-known/appspecific/com.chrome.devtools.json"):
+  
+Started GET "/" for 172.18.0.1 at 2025-09-20 09:25:55 +0000
+Cannot render console from 172.18.0.1! Allowed networks: 127.0.0.0/127.255.255.255, ::1
+Processing by HomeController#index as HTML
+  Rendering layout layouts/application.html.erb
+  Rendering home/index.html.erb within layouts/application
+  Rendered home/index.html.erb within layouts/application (Duration: 7.9ms | GC: 0.0ms)
+  Rendered layout layouts/application.html.erb (Duration: 23.3ms | GC: 0.0ms)
+Completed 200 OK in 389ms (Views: 36.3ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 1.0ms)
+
+
+Started GET "/.well-known/appspecific/com.chrome.devtools.json" for 172.18.0.1 at 2025-09-20 09:25:56 +0000
+Started GET "/assets/application-8b441ae0.css" for 172.18.0.1 at 2025-09-20 09:25:56 +0000
+Cannot render console from 172.18.0.1! Allowed networks: 127.0.0.0/127.255.255.255, ::1
+Cannot render console from 172.18.0.1! Allowed networks: 127.0.0.0/127.255.255.255, ::1
+  
+ActionController::RoutingError (No route matches [GET] "/.well-known/appspecific/com.chrome.devtools.json"):
+  
+Started POST "/auth/google_oauth2" for 172.18.0.1 at 2025-09-20 09:25:58 +0000
+Cannot render console from 172.18.0.1! Allowed networks: 127.0.0.0/127.255.255.255, ::1
+Started GET "/auth/google_oauth2/callback?state=599c285420f20d19d5b5c569ce71aad6cd197650ee6cbd6e&code=4%2F0AVGzR1C3vFTfJ7tFeM_mVKTpAedhecqtgZhL-Avl3XhAe7rBY7cbR_YCb3Ms5G3lTiJeNQ&scope=email+profile+openid+https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fuserinfo.profile+https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fuserinfo.email&authuser=0&prompt=none" for 172.18.0.1 at 2025-09-20 09:26:00 +0000
+Cannot render console from 172.18.0.1! Allowed networks: 127.0.0.0/127.255.255.255, ::1
+Processing by SessionsController#create as HTML
+  Parameters: {"state"=>"599c285420f20d19d5b5c569ce71aad6cd197650ee6cbd6e", "code"=>"4/0AVGzR1C3vFTfJ7tFeM_mVKTpAedhecqtgZhL-Avl3XhAe7rBY7cbR_YCb3Ms5G3lTiJeNQ", "scope"=>"email profile openid https://www.googleapis.com/auth/userinfo.profile https://www.googleapis.com/auth/userinfo.email", "authuser"=>"0", "prompt"=>"none", "provider"=>"google_oauth2"}
+  [1m[36mUser Load (0.7ms)[0m  [1m[34mSELECT `users`.* FROM `users` WHERE `users`.`email` IS NULL LIMIT 1 /*action='create',application='App',controller='sessions'*/[0m
+  ↳ app/controllers/sessions_controller.rb:6:in `create'
+  [1m[36mUser Load (0.7ms)[0m  [1m[34mSELECT `users`.* FROM `users` WHERE `users`.`id` = 2 LIMIT 1 /*action='create',application='App',controller='sessions'*/[0m
+  ↳ app/controllers/sessions_controller.rb:24:in `log_in'
+Redirected to http://localhost:3000/
+Completed 302 Found in 181ms (ActiveRecord: 12.0ms (2 queries, 0 cached) | GC: 0.5ms)
+
+
+Started GET "/" for 172.18.0.1 at 2025-09-20 09:26:01 +0000
+Cannot render console from 172.18.0.1! Allowed networks: 127.0.0.0/127.255.255.255, ::1
+Processing by HomeController#index as HTML
+  Rendering layout layouts/application.html.erb
+  Rendering home/index.html.erb within layouts/application
+  Rendered home/index.html.erb within layouts/application (Duration: 1.9ms | GC: 0.0ms)
+  Rendered layout layouts/application.html.erb (Duration: 7.2ms | GC: 0.0ms)
+Completed 200 OK in 124ms (Views: 9.4ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+Started GET "/.well-known/appspecific/com.chrome.devtools.json" for 172.18.0.1 at 2025-09-20 09:26:01 +0000
+Started GET "/assets/application-8b441ae0.css" for 172.18.0.1 at 2025-09-20 09:26:01 +0000
+Cannot render console from 172.18.0.1! Allowed networks: 127.0.0.0/127.255.255.255, ::1
+Cannot render console from 172.18.0.1! Allowed networks: 127.0.0.0/127.255.255.255, ::1
+  
+ActionController::RoutingError (No route matches [GET] "/.well-known/appspecific/com.chrome.devtools.json"):
+  
+Started GET "/" for 172.18.0.1 at 2025-09-20 09:26:31 +0000
+Cannot render console from 172.18.0.1! Allowed networks: 127.0.0.0/127.255.255.255, ::1
+Processing by HomeController#index as HTML
+  Rendering layout layouts/application.html.erb
+  Rendering home/index.html.erb within layouts/application
+  Rendered home/index.html.erb within layouts/application (Duration: 3.8ms | GC: 0.0ms)
+  Rendered layout layouts/application.html.erb (Duration: 12.2ms | GC: 0.0ms)
+Completed 200 OK in 159ms (Views: 17.9ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+Started GET "/.well-known/appspecific/com.chrome.devtools.json" for 172.18.0.1 at 2025-09-20 09:26:32 +0000
+Cannot render console from 172.18.0.1! Allowed networks: 127.0.0.0/127.255.255.255, ::1
+Started GET "/assets/application-8b441ae0.css" for 172.18.0.1 at 2025-09-20 09:26:32 +0000
+Cannot render console from 172.18.0.1! Allowed networks: 127.0.0.0/127.255.255.255, ::1
+  
+ActionController::RoutingError (No route matches [GET] "/.well-known/appspecific/com.chrome.devtools.json"):
+  
+Started POST "/auth/google_oauth2" for 172.18.0.1 at 2025-09-20 09:26:32 +0000
+Cannot render console from 172.18.0.1! Allowed networks: 127.0.0.0/127.255.255.255, ::1
+Started GET "/auth/google_oauth2/callback?state=b47bc6a54133c629a911225f583c7abbe13a3cb85ed65500&code=4%2F0AVGzR1DjpcvivYE_nubuTdePf4rLjxNAbC3ABb4ZX-iBO2EcihZTkUepgQid5iXVBsq1Dw&scope=email+profile+openid+https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fuserinfo.email+https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fuserinfo.profile&authuser=0&prompt=none" for 172.18.0.1 at 2025-09-20 09:26:35 +0000
+Cannot render console from 172.18.0.1! Allowed networks: 127.0.0.0/127.255.255.255, ::1
+Processing by SessionsController#create as HTML
+  Parameters: {"state"=>"b47bc6a54133c629a911225f583c7abbe13a3cb85ed65500", "code"=>"4/0AVGzR1DjpcvivYE_nubuTdePf4rLjxNAbC3ABb4ZX-iBO2EcihZTkUepgQid5iXVBsq1Dw", "scope"=>"email profile openid https://www.googleapis.com/auth/userinfo.email https://www.googleapis.com/auth/userinfo.profile", "authuser"=>"0", "prompt"=>"none", "provider"=>"google_oauth2"}
+  [1m[36mUser Load (0.6ms)[0m  [1m[34mSELECT `users`.* FROM `users` WHERE `users`.`email` IS NULL LIMIT 1 /*action='create',application='App',controller='sessions'*/[0m
+  ↳ app/controllers/sessions_controller.rb:6:in `create'
+Redirected to http://localhost:3000/
+Completed 302 Found in 151ms (ActiveRecord: 11.0ms (1 query, 0 cached) | GC: 0.0ms)
+
+
+Started GET "/" for 172.18.0.1 at 2025-09-20 09:26:36 +0000
+Cannot render console from 172.18.0.1! Allowed networks: 127.0.0.0/127.255.255.255, ::1
+Processing by HomeController#index as HTML
+  Rendering layout layouts/application.html.erb
+  Rendering home/index.html.erb within layouts/application
+  Rendered home/index.html.erb within layouts/application (Duration: 2.3ms | GC: 0.0ms)
+  Rendered layout layouts/application.html.erb (Duration: 9.0ms | GC: 0.0ms)
+Completed 200 OK in 112ms (Views: 12.0ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+Started GET "/.well-known/appspecific/com.chrome.devtools.json" for 172.18.0.1 at 2025-09-20 09:26:36 +0000
+Started GET "/assets/application-8b441ae0.css" for 172.18.0.1 at 2025-09-20 09:26:36 +0000
+Cannot render console from 172.18.0.1! Allowed networks: 127.0.0.0/127.255.255.255, ::1
+Cannot render console from 172.18.0.1! Allowed networks: 127.0.0.0/127.255.255.255, ::1
+  
+ActionController::RoutingError (No route matches [GET] "/.well-known/appspecific/com.chrome.devtools.json"):
+  
+Started GET "/" for 172.18.0.1 at 2025-09-20 09:27:01 +0000
+Cannot render console from 172.18.0.1! Allowed networks: 127.0.0.0/127.255.255.255, ::1
+Processing by HomeController#index as HTML
+  Rendering layout layouts/application.html.erb
+  Rendering home/index.html.erb within layouts/application
+  Rendered home/index.html.erb within layouts/application (Duration: 6.5ms | GC: 0.0ms)
+  Rendered layout layouts/application.html.erb (Duration: 20.6ms | GC: 0.0ms)
+Completed 200 OK in 322ms (Views: 30.6ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+Started GET "/.well-known/appspecific/com.chrome.devtools.json" for 172.18.0.1 at 2025-09-20 09:27:01 +0000
+Cannot render console from 172.18.0.1! Allowed networks: 127.0.0.0/127.255.255.255, ::1
+Started GET "/assets/application-8b441ae0.css" for 172.18.0.1 at 2025-09-20 09:27:01 +0000
+Cannot render console from 172.18.0.1! Allowed networks: 127.0.0.0/127.255.255.255, ::1
+  
+ActionController::RoutingError (No route matches [GET] "/.well-known/appspecific/com.chrome.devtools.json"):
+  
+Started POST "/auth/google_oauth2" for 172.18.0.1 at 2025-09-20 09:27:02 +0000
+Cannot render console from 172.18.0.1! Allowed networks: 127.0.0.0/127.255.255.255, ::1
+Started GET "/auth/google_oauth2/callback?state=23acef358ef98202b2821d80d44b3759359d5816a9386c53&code=4%2F0AVGzR1DrBvPP2tij_xdSuwzZVVclZnxhA80ZUnryT7KRACKvxwPFyzIOjLxljtyFoF7aZw&scope=email+profile+openid+https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fuserinfo.profile+https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fuserinfo.email&authuser=0&prompt=none" for 172.18.0.1 at 2025-09-20 09:27:05 +0000
+Cannot render console from 172.18.0.1! Allowed networks: 127.0.0.0/127.255.255.255, ::1
+Processing by SessionsController#create as HTML
+  Parameters: {"state"=>"23acef358ef98202b2821d80d44b3759359d5816a9386c53", "code"=>"4/0AVGzR1DrBvPP2tij_xdSuwzZVVclZnxhA80ZUnryT7KRACKvxwPFyzIOjLxljtyFoF7aZw", "scope"=>"email profile openid https://www.googleapis.com/auth/userinfo.profile https://www.googleapis.com/auth/userinfo.email", "authuser"=>"0", "prompt"=>"none", "provider"=>"google_oauth2"}
+  [1m[36mUser Load (0.7ms)[0m  [1m[34mSELECT `users`.* FROM `users` WHERE `users`.`email` IS NULL LIMIT 1 /*action='create',application='App',controller='sessions'*/[0m
+  ↳ app/controllers/sessions_controller.rb:6:in `create'
+Completed 500 Internal Server Error in 249ms (ActiveRecord: 13.4ms (1 query, 0 cached) | GC: 0.0ms)
+
+
+  
+RuntimeError (#<User id: 2, name: nil, email: nil, created_at: "2025-09-20 09:22:05.012098000 +0000", updated_at: "2025-09-20 09:22:05.012098000 +0000">):
+  
+app/controllers/sessions_controller.rb:23:in `log_in'
+app/controllers/sessions_controller.rb:9:in `create'
+Started GET "/.well-known/appspecific/com.chrome.devtools.json" for 172.18.0.1 at 2025-09-20 09:27:06 +0000
+Cannot render console from 172.18.0.1! Allowed networks: 127.0.0.0/127.255.255.255, ::1
+  
+ActionController::RoutingError (No route matches [GET] "/.well-known/appspecific/com.chrome.devtools.json"):
+  
+Started GET "/favicon.ico" for 172.18.0.1 at 2025-09-20 09:27:06 +0000
+Cannot render console from 172.18.0.1! Allowed networks: 127.0.0.0/127.255.255.255, ::1
+  
+ActionController::RoutingError (No route matches [GET] "/favicon.ico"):
+  
+Started GET "/auth/google_oauth2/callback?state=23acef358ef98202b2821d80d44b3759359d5816a9386c53&code=4%2F0AVGzR1DrBvPP2tij_xdSuwzZVVclZnxhA80ZUnryT7KRACKvxwPFyzIOjLxljtyFoF7aZw&scope=email+profile+openid+https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fuserinfo.profile+https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fuserinfo.email&authuser=0&prompt=none" for 172.18.0.1 at 2025-09-20 09:28:04 +0000
+Cannot render console from 172.18.0.1! Allowed networks: 127.0.0.0/127.255.255.255, ::1
+  
+OAuth2::Error (invalid_grant: Bad Request
+{
+  "error": "invalid_grant",
+  "error_description": "Bad Request"
+}):
+  
+oauth2 (2.0.17) lib/oauth2/client.rb:174:in `request'
+oauth2 (2.0.17) lib/oauth2/client.rb:212:in `get_token'
+oauth2 (2.0.17) lib/oauth2/strategy/auth_code.rb:47:in `get_token'
+omniauth-google-oauth2 (1.2.1) lib/omniauth/strategies/google_oauth2.rb:143:in `client_get_token'
+omniauth-google-oauth2 (1.2.1) lib/omniauth/strategies/google_oauth2.rb:121:in `get_access_token'
+omniauth-google-oauth2 (1.2.1) lib/omniauth/strategies/google_oauth2.rb:96:in `custom_build_access_token'
+omniauth-oauth2 (1.8.0) lib/omniauth/strategies/oauth2.rb:91:in `callback_phase'
+omniauth (2.1.3) lib/omniauth/strategy.rb:272:in `callback_call'
+omniauth (2.1.3) lib/omniauth/strategy.rb:194:in `call!'
+omniauth (2.1.3) lib/omniauth/strategy.rb:169:in `call'
+omniauth (2.1.3) lib/omniauth/builder.rb:44:in `call'
+rack (3.2.1) lib/rack/tempfile_reaper.rb:20:in `call'
+rack (3.2.1) lib/rack/etag.rb:29:in `call'
+rack (3.2.1) lib/rack/conditional_get.rb:31:in `call'
+rack (3.2.1) lib/rack/head.rb:15:in `call'
+actionpack (8.0.2.1) lib/action_dispatch/http/permissions_policy.rb:38:in `call'
+actionpack (8.0.2.1) lib/action_dispatch/http/content_security_policy.rb:38:in `call'
+rack-session (2.1.1) lib/rack/session/abstract/id.rb:274:in `context'
+rack-session (2.1.1) lib/rack/session/abstract/id.rb:268:in `call'
+actionpack (8.0.2.1) lib/action_dispatch/middleware/cookies.rb:706:in `call'
+activerecord (8.0.2.1) lib/active_record/migration.rb:671:in `call'
+actionpack (8.0.2.1) lib/action_dispatch/middleware/callbacks.rb:31:in `block in call'
+activesupport (8.0.2.1) lib/active_support/callbacks.rb:100:in `run_callbacks'
+actionpack (8.0.2.1) lib/action_dispatch/middleware/callbacks.rb:30:in `call'
+actionpack (8.0.2.1) lib/action_dispatch/middleware/executor.rb:16:in `call'
+actionpack (8.0.2.1) lib/action_dispatch/middleware/actionable_exceptions.rb:18:in `call'
+actionpack (8.0.2.1) lib/action_dispatch/middleware/debug_exceptions.rb:31:in `call'
+web-console (4.2.1) lib/web_console/middleware.rb:132:in `call_app'
+web-console (4.2.1) lib/web_console/middleware.rb:19:in `block in call'
+web-console (4.2.1) lib/web_console/middleware.rb:17:in `catch'
+web-console (4.2.1) lib/web_console/middleware.rb:17:in `call'
+actionpack (8.0.2.1) lib/action_dispatch/middleware/show_exceptions.rb:32:in `call'
+railties (8.0.2.1) lib/rails/rack/logger.rb:41:in `call_app'
+railties (8.0.2.1) lib/rails/rack/logger.rb:29:in `call'
+actionpack (8.0.2.1) lib/action_dispatch/middleware/remote_ip.rb:96:in `call'
+actionpack (8.0.2.1) lib/action_dispatch/middleware/request_id.rb:34:in `call'
+rack (3.2.1) lib/rack/method_override.rb:28:in `call'
+rack (3.2.1) lib/rack/runtime.rb:24:in `call'
+actionpack (8.0.2.1) lib/action_dispatch/middleware/server_timing.rb:61:in `block in call'
+actionpack (8.0.2.1) lib/action_dispatch/middleware/server_timing.rb:26:in `collect_events'
+actionpack (8.0.2.1) lib/action_dispatch/middleware/server_timing.rb:60:in `call'
+actionpack (8.0.2.1) lib/action_dispatch/middleware/executor.rb:16:in `call'
+actionpack (8.0.2.1) lib/action_dispatch/middleware/static.rb:27:in `call'
+rack (3.2.1) lib/rack/sendfile.rb:114:in `call'
+actionpack (8.0.2.1) lib/action_dispatch/middleware/host_authorization.rb:143:in `call'
+railties (8.0.2.1) lib/rails/engine.rb:535:in `call'
+rack (3.2.1) lib/rack/tempfile_reaper.rb:20:in `call'
+rack (3.2.1) lib/rack/lint.rb:93:in `response'
+rack (3.2.1) lib/rack/lint.rb:16:in `call'
+rack (3.2.1) lib/rack/show_exceptions.rb:31:in `call'
+rack (3.2.1) lib/rack/common_logger.rb:43:in `call'
+rack (3.2.1) lib/rack/content_length.rb:20:in `call'
+unicorn (6.1.0) lib/unicorn/http_server.rb:634:in `process_client'
+unicorn (6.1.0) lib/unicorn/http_server.rb:739:in `worker_loop'
+unicorn (6.1.0) lib/unicorn/http_server.rb:547:in `spawn_missing_workers'
+unicorn (6.1.0) lib/unicorn/http_server.rb:143:in `start'
+unicorn (6.1.0) bin/unicorn:128:in `<top (required)>'
+/usr/local/bundle/bin/unicorn:25:in `load'
+/usr/local/bundle/bin/unicorn:25:in `<top (required)>'
+/usr/local/lib/ruby/3.2.0/bundler/cli/exec.rb:58:in `load'
+/usr/local/lib/ruby/3.2.0/bundler/cli/exec.rb:58:in `kernel_load'
+/usr/local/lib/ruby/3.2.0/bundler/cli/exec.rb:23:in `run'
+/usr/local/lib/ruby/3.2.0/bundler/cli.rb:492:in `exec'
+/usr/local/lib/ruby/3.2.0/bundler/vendor/thor/lib/thor/command.rb:27:in `run'
+/usr/local/lib/ruby/3.2.0/bundler/vendor/thor/lib/thor/invocation.rb:127:in `invoke_command'
+/usr/local/lib/ruby/3.2.0/bundler/vendor/thor/lib/thor.rb:392:in `dispatch'
+/usr/local/lib/ruby/3.2.0/bundler/cli.rb:34:in `dispatch'
+/usr/local/lib/ruby/3.2.0/bundler/vendor/thor/lib/thor/base.rb:485:in `start'
+/usr/local/lib/ruby/3.2.0/bundler/cli.rb:28:in `start'
+bundler (2.4.10) libexec/bundle:45:in `block in <top (required)>'
+/usr/local/lib/ruby/3.2.0/bundler/friendly_errors.rb:117:in `with_friendly_errors'
+bundler (2.4.10) libexec/bundle:33:in `<top (required)>'
+/usr/local/bin/bundle:25:in `load'
+/usr/local/bin/bundle:25:in `<main>'
+Started GET "/.well-known/appspecific/com.chrome.devtools.json" for 172.18.0.1 at 2025-09-20 09:28:04 +0000
+Cannot render console from 172.18.0.1! Allowed networks: 127.0.0.0/127.255.255.255, ::1
+  
+ActionController::RoutingError (No route matches [GET] "/.well-known/appspecific/com.chrome.devtools.json"):
+  
+Started GET "/.well-known/appspecific/com.chrome.devtools.json" for 172.18.0.1 at 2025-09-20 09:28:06 +0000
+Cannot render console from 172.18.0.1! Allowed networks: 127.0.0.0/127.255.255.255, ::1
+Started GET "/assets/application-8b441ae0.css" for 172.18.0.1 at 2025-09-20 09:28:06 +0000
+Cannot render console from 172.18.0.1! Allowed networks: 127.0.0.0/127.255.255.255, ::1
+  
+ActionController::RoutingError (No route matches [GET] "/.well-known/appspecific/com.chrome.devtools.json"):
+  
+Started GET "/.well-known/appspecific/com.chrome.devtools.json" for 172.18.0.1 at 2025-09-20 09:28:07 +0000
+Cannot render console from 172.18.0.1! Allowed networks: 127.0.0.0/127.255.255.255, ::1
+  
+ActionController::RoutingError (No route matches [GET] "/.well-known/appspecific/com.chrome.devtools.json"):
+  
+Started GET "/" for 172.18.0.1 at 2025-09-20 09:28:08 +0000
+Cannot render console from 172.18.0.1! Allowed networks: 127.0.0.0/127.255.255.255, ::1
+Processing by HomeController#index as HTML
+  Rendering layout layouts/application.html.erb
+  Rendering home/index.html.erb within layouts/application
+  Rendered home/index.html.erb within layouts/application (Duration: 2.8ms | GC: 0.0ms)
+  Rendered layout layouts/application.html.erb (Duration: 10.4ms | GC: 0.0ms)
+Completed 200 OK in 126ms (Views: 15.1ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+Started GET "/.well-known/appspecific/com.chrome.devtools.json" for 172.18.0.1 at 2025-09-20 09:28:08 +0000
+Cannot render console from 172.18.0.1! Allowed networks: 127.0.0.0/127.255.255.255, ::1
+Started GET "/assets/application-8b441ae0.css" for 172.18.0.1 at 2025-09-20 09:28:08 +0000
+Cannot render console from 172.18.0.1! Allowed networks: 127.0.0.0/127.255.255.255, ::1
+  
+ActionController::RoutingError (No route matches [GET] "/.well-known/appspecific/com.chrome.devtools.json"):
+  
+Started POST "/auth/google_oauth2" for 172.18.0.1 at 2025-09-20 09:28:09 +0000
+Cannot render console from 172.18.0.1! Allowed networks: 127.0.0.0/127.255.255.255, ::1
+Started GET "/auth/google_oauth2/callback?state=f34b244eaf64ee4feb033ee24aae99211e0da3ac69083ff7&code=4%2F0AVGzR1DmS8oqC18EceYi6HbfMhvXh8kc_ms9igZMH9hkEEx3JYjbZ4eHd83-G_hAusN2MA&scope=email+profile+https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fuserinfo.profile+https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fuserinfo.email+openid&authuser=0&prompt=none" for 172.18.0.1 at 2025-09-20 09:28:12 +0000
+Cannot render console from 172.18.0.1! Allowed networks: 127.0.0.0/127.255.255.255, ::1
+Processing by SessionsController#create as HTML
+  Parameters: {"state"=>"f34b244eaf64ee4feb033ee24aae99211e0da3ac69083ff7", "code"=>"4/0AVGzR1DmS8oqC18EceYi6HbfMhvXh8kc_ms9igZMH9hkEEx3JYjbZ4eHd83-G_hAusN2MA", "scope"=>"email profile https://www.googleapis.com/auth/userinfo.profile https://www.googleapis.com/auth/userinfo.email openid", "authuser"=>"0", "prompt"=>"none", "provider"=>"google_oauth2"}
+  [1m[36mUser Load (0.9ms)[0m  [1m[34mSELECT `users`.* FROM `users` WHERE `users`.`email` IS NULL LIMIT 1 /*action='create',application='App',controller='sessions'*/[0m
+  ↳ app/controllers/sessions_controller.rb:6:in `create'
+Redirected to http://localhost:3000/
+Completed 302 Found in 188ms (ActiveRecord: 14.3ms (1 query, 0 cached) | GC: 0.5ms)
+
+
+Started GET "/" for 172.18.0.1 at 2025-09-20 09:28:13 +0000
+Cannot render console from 172.18.0.1! Allowed networks: 127.0.0.0/127.255.255.255, ::1
+Processing by HomeController#index as HTML
+  Rendering layout layouts/application.html.erb
+  Rendering home/index.html.erb within layouts/application
+  Rendered home/index.html.erb within layouts/application (Duration: 2.4ms | GC: 0.0ms)
+  Rendered layout layouts/application.html.erb (Duration: 10.0ms | GC: 0.0ms)
+Completed 200 OK in 230ms (Views: 13.6ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+Started GET "/.well-known/appspecific/com.chrome.devtools.json" for 172.18.0.1 at 2025-09-20 09:28:13 +0000
+Started GET "/assets/application-8b441ae0.css" for 172.18.0.1 at 2025-09-20 09:28:13 +0000
+Cannot render console from 172.18.0.1! Allowed networks: 127.0.0.0/127.255.255.255, ::1
+Cannot render console from 172.18.0.1! Allowed networks: 127.0.0.0/127.255.255.255, ::1
+  
+ActionController::RoutingError (No route matches [GET] "/.well-known/appspecific/com.chrome.devtools.json"):
+  
+Started GET "/" for 172.18.0.1 at 2025-09-20 09:28:36 +0000
+Cannot render console from 172.18.0.1! Allowed networks: 127.0.0.0/127.255.255.255, ::1
+Processing by HomeController#index as HTML
+  [1m[36mUser Load (1.2ms)[0m  [1m[34mSELECT `users`.* FROM `users` WHERE `users`.`id` = 2 LIMIT 1 /*action='index',application='App',controller='home'*/[0m
+  ↳ app/controllers/application_controller.rb:6:in `set_current_user'
+  Rendering layout layouts/application.html.erb
+  Rendering home/index.html.erb within layouts/application
+  Rendered home/index.html.erb within layouts/application (Duration: 5.2ms | GC: 0.0ms)
+  Rendered layout layouts/application.html.erb (Duration: 16.9ms | GC: 0.0ms)
+Completed 200 OK in 218ms (Views: 24.7ms | ActiveRecord: 15.9ms (1 query, 0 cached) | GC: 0.0ms)
+
+
+Started GET "/.well-known/appspecific/com.chrome.devtools.json" for 172.18.0.1 at 2025-09-20 09:28:36 +0000
+Cannot render console from 172.18.0.1! Allowed networks: 127.0.0.0/127.255.255.255, ::1
+Started GET "/assets/application-8b441ae0.css" for 172.18.0.1 at 2025-09-20 09:28:37 +0000
+Cannot render console from 172.18.0.1! Allowed networks: 127.0.0.0/127.255.255.255, ::1
+  
+ActionController::RoutingError (No route matches [GET] "/.well-known/appspecific/com.chrome.devtools.json"):
+  
+Started GET "/log_out" for 172.18.0.1 at 2025-09-20 09:28:39 +0000
+Cannot render console from 172.18.0.1! Allowed networks: 127.0.0.0/127.255.255.255, ::1
+Processing by SessionsController#destroy as HTML
+  [1m[36mUser Load (1.3ms)[0m  [1m[34mSELECT `users`.* FROM `users` WHERE `users`.`id` = 2 LIMIT 1 /*action='destroy',application='App',controller='sessions'*/[0m
+  ↳ app/controllers/application_controller.rb:6:in `set_current_user'
+Redirected to http://localhost:3000/
+Completed 302 Found in 140ms (ActiveRecord: 1.2ms (1 query, 0 cached) | GC: 0.0ms)
+
+
+Started GET "/" for 172.18.0.1 at 2025-09-20 09:28:39 +0000
+Cannot render console from 172.18.0.1! Allowed networks: 127.0.0.0/127.255.255.255, ::1
+Processing by HomeController#index as HTML
+  [1m[36mUser Load (3.0ms)[0m  [1m[34mSELECT `users`.* FROM `users` WHERE `users`.`id` IS NULL LIMIT 1 /*action='index',application='App',controller='home'*/[0m
+  ↳ app/controllers/application_controller.rb:6:in `set_current_user'
+  Rendering layout layouts/application.html.erb
+  Rendering home/index.html.erb within layouts/application
+  Rendered home/index.html.erb within layouts/application (Duration: 1.9ms | GC: 0.0ms)
+  Rendered layout layouts/application.html.erb (Duration: 6.3ms | GC: 0.0ms)
+Completed 200 OK in 148ms (Views: 8.9ms | ActiveRecord: 3.0ms (1 query, 0 cached) | GC: 0.0ms)
+
+
+Started GET "/.well-known/appspecific/com.chrome.devtools.json" for 172.18.0.1 at 2025-09-20 09:28:40 +0000
+Started GET "/assets/application-8b441ae0.css" for 172.18.0.1 at 2025-09-20 09:28:40 +0000
+Cannot render console from 172.18.0.1! Allowed networks: 127.0.0.0/127.255.255.255, ::1
+Cannot render console from 172.18.0.1! Allowed networks: 127.0.0.0/127.255.255.255, ::1
+  
+ActionController::RoutingError (No route matches [GET] "/.well-known/appspecific/com.chrome.devtools.json"):
+  
+Started POST "/auth/google_oauth2" for 172.18.0.1 at 2025-09-20 09:28:41 +0000
+Cannot render console from 172.18.0.1! Allowed networks: 127.0.0.0/127.255.255.255, ::1
+Started GET "/auth/google_oauth2/callback?state=07e35cf833009157e13d5bbfef146b92430139a5ceda55c4&code=4%2F0AVGzR1Cq74IZjhuCQK5b0asf-3fXnWwFyXY7eJdlBaCBnMjA9ywyu8QnpZI4h8SxjJae_Q&scope=email+profile+https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fuserinfo.email+https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fuserinfo.profile+openid&authuser=0&prompt=none" for 172.18.0.1 at 2025-09-20 09:28:44 +0000
+Cannot render console from 172.18.0.1! Allowed networks: 127.0.0.0/127.255.255.255, ::1
+Processing by SessionsController#create as HTML
+  Parameters: {"state"=>"07e35cf833009157e13d5bbfef146b92430139a5ceda55c4", "code"=>"4/0AVGzR1Cq74IZjhuCQK5b0asf-3fXnWwFyXY7eJdlBaCBnMjA9ywyu8QnpZI4h8SxjJae_Q", "scope"=>"email profile https://www.googleapis.com/auth/userinfo.email https://www.googleapis.com/auth/userinfo.profile openid", "authuser"=>"0", "prompt"=>"none", "provider"=>"google_oauth2"}
+  [1m[36mUser Load (1.0ms)[0m  [1m[34mSELECT `users`.* FROM `users` WHERE `users`.`id` IS NULL LIMIT 1 /*action='create',application='App',controller='sessions'*/[0m
+  ↳ app/controllers/application_controller.rb:6:in `set_current_user'
+  [1m[36mUser Load (1.3ms)[0m  [1m[34mSELECT `users`.* FROM `users` WHERE `users`.`email` IS NULL LIMIT 1 /*action='create',application='App',controller='sessions'*/[0m
+  ↳ app/controllers/sessions_controller.rb:6:in `create'
+Redirected to http://localhost:3000/
+Completed 302 Found in 128ms (ActiveRecord: 2.2ms (2 queries, 0 cached) | GC: 0.0ms)
+
+
+Started GET "/" for 172.18.0.1 at 2025-09-20 09:28:44 +0000
+Cannot render console from 172.18.0.1! Allowed networks: 127.0.0.0/127.255.255.255, ::1
+Processing by HomeController#index as HTML
+  [1m[36mUser Load (0.7ms)[0m  [1m[34mSELECT `users`.* FROM `users` WHERE `users`.`id` = 2 LIMIT 1 /*action='index',application='App',controller='home'*/[0m
+  ↳ app/controllers/application_controller.rb:6:in `set_current_user'
+  Rendering layout layouts/application.html.erb
+  Rendering home/index.html.erb within layouts/application
+  Rendered home/index.html.erb within layouts/application (Duration: 2.8ms | GC: 0.0ms)
+  Rendered layout layouts/application.html.erb (Duration: 7.5ms | GC: 0.0ms)
+Completed 200 OK in 138ms (Views: 10.0ms | ActiveRecord: 0.7ms (1 query, 0 cached) | GC: 0.0ms)
+
+
+Started GET "/.well-known/appspecific/com.chrome.devtools.json" for 172.18.0.1 at 2025-09-20 09:28:45 +0000
+Cannot render console from 172.18.0.1! Allowed networks: 127.0.0.0/127.255.255.255, ::1
+Started GET "/assets/application-8b441ae0.css" for 172.18.0.1 at 2025-09-20 09:28:45 +0000
+Cannot render console from 172.18.0.1! Allowed networks: 127.0.0.0/127.255.255.255, ::1
+  
+ActionController::RoutingError (No route matches [GET] "/.well-known/appspecific/com.chrome.devtools.json"):
+  
+Started GET "/" for 172.18.0.1 at 2025-09-20 09:28:59 +0000
+Cannot render console from 172.18.0.1! Allowed networks: 127.0.0.0/127.255.255.255, ::1
+Processing by HomeController#index as HTML
+  [1m[36mUser Load (0.9ms)[0m  [1m[34mSELECT `users`.* FROM `users` WHERE `users`.`id` = 2 LIMIT 1 /*action='index',application='App',controller='home'*/[0m
+  ↳ app/controllers/application_controller.rb:6:in `set_current_user'
+Completed 500 Internal Server Error in 172ms (ActiveRecord: 13.5ms (1 query, 0 cached) | GC: 0.3ms)
+
+
+  
+RuntimeError (#<User id: 2, name: nil, email: nil, created_at: "2025-09-20 09:22:05.012098000 +0000", updated_at: "2025-09-20 09:22:05.012098000 +0000">):
+  
+app/controllers/application_controller.rb:7:in `set_current_user'
+Started GET "/.well-known/appspecific/com.chrome.devtools.json" for 172.18.0.1 at 2025-09-20 09:29:01 +0000
+Cannot render console from 172.18.0.1! Allowed networks: 127.0.0.0/127.255.255.255, ::1
+Started GET "/favicon.ico" for 172.18.0.1 at 2025-09-20 09:29:01 +0000
+  
+ActionController::RoutingError (No route matches [GET] "/.well-known/appspecific/com.chrome.devtools.json"):
+  
+Cannot render console from 172.18.0.1! Allowed networks: 127.0.0.0/127.255.255.255, ::1
+  
+ActionController::RoutingError (No route matches [GET] "/favicon.ico"):
+  
+  [1m[36mUser Load (24.6ms)[0m  [1m[34mSELECT `users`.* FROM `users` /*application='App'*/[0m
+  [1m[36mTRANSACTION (0.7ms)[0m  [1m[35mBEGIN /*application='App'*/[0m
+  [1m[36mUser Destroy (20.6ms)[0m  [1m[31mDELETE FROM `users` WHERE `users`.`id` = 1 /*application='App'*/[0m
+  [1m[36mTRANSACTION (8.7ms)[0m  [1m[35mCOMMIT /*application='App'*/[0m
+  [1m[36mTRANSACTION (0.6ms)[0m  [1m[35mBEGIN /*application='App'*/[0m
+  [1m[36mUser Destroy (4.8ms)[0m  [1m[31mDELETE FROM `users` WHERE `users`.`id` = 2 /*application='App'*/[0m
+  [1m[36mTRANSACTION (12.3ms)[0m  [1m[35mCOMMIT /*application='App'*/[0m
+Started GET "/" for 172.18.0.1 at 2025-09-20 09:29:35 +0000
+Cannot render console from 172.18.0.1! Allowed networks: 127.0.0.0/127.255.255.255, ::1
+Processing by HomeController#index as HTML
+  [1m[36mUser Load (1.9ms)[0m  [1m[34mSELECT `users`.* FROM `users` WHERE `users`.`id` = 2 LIMIT 1 /*action='index',application='App',controller='home'*/[0m
+  ↳ app/controllers/application_controller.rb:6:in `set_current_user'
+Completed 500 Internal Server Error in 223ms (ActiveRecord: 1.9ms (1 query, 0 cached) | GC: 0.0ms)
+
+
+  
+RuntimeError (nil):
+  
+app/controllers/application_controller.rb:7:in `set_current_user'
+Started GET "/.well-known/appspecific/com.chrome.devtools.json" for 172.18.0.1 at 2025-09-20 09:29:36 +0000
+Cannot render console from 172.18.0.1! Allowed networks: 127.0.0.0/127.255.255.255, ::1
+Started GET "/favicon.ico" for 172.18.0.1 at 2025-09-20 09:29:36 +0000
+Cannot render console from 172.18.0.1! Allowed networks: 127.0.0.0/127.255.255.255, ::1
+  
+ActionController::RoutingError (No route matches [GET] "/favicon.ico"):
+  
+  
+ActionController::RoutingError (No route matches [GET] "/.well-known/appspecific/com.chrome.devtools.json"):
+  
+Started GET "/" for 172.18.0.1 at 2025-09-20 09:29:44 +0000
+Cannot render console from 172.18.0.1! Allowed networks: 127.0.0.0/127.255.255.255, ::1
+Processing by HomeController#index as HTML
+  [1m[36mUser Load (1.0ms)[0m  [1m[34mSELECT `users`.* FROM `users` WHERE `users`.`id` = 2 LIMIT 1 /*action='index',application='App',controller='home'*/[0m
+  ↳ app/controllers/application_controller.rb:6:in `set_current_user'
+  Rendering layout layouts/application.html.erb
+  Rendering home/index.html.erb within layouts/application
+  Rendered home/index.html.erb within layouts/application (Duration: 2.7ms | GC: 0.0ms)
+  Rendered layout layouts/application.html.erb (Duration: 9.5ms | GC: 0.0ms)
+Completed 200 OK in 168ms (Views: 14.6ms | ActiveRecord: 9.3ms (1 query, 0 cached) | GC: 0.3ms)
+
+
+Started GET "/.well-known/appspecific/com.chrome.devtools.json" for 172.18.0.1 at 2025-09-20 09:29:44 +0000
+Started GET "/assets/application-8b441ae0.css" for 172.18.0.1 at 2025-09-20 09:29:44 +0000
+Cannot render console from 172.18.0.1! Allowed networks: 127.0.0.0/127.255.255.255, ::1
+Cannot render console from 172.18.0.1! Allowed networks: 127.0.0.0/127.255.255.255, ::1
+  
+ActionController::RoutingError (No route matches [GET] "/.well-known/appspecific/com.chrome.devtools.json"):
+  
+Started GET "/" for 172.18.0.1 at 2025-09-20 09:30:10 +0000
+Cannot render console from 172.18.0.1! Allowed networks: 127.0.0.0/127.255.255.255, ::1
+Processing by HomeController#index as HTML
+  [1m[36mUser Load (0.8ms)[0m  [1m[34mSELECT `users`.* FROM `users` WHERE `users`.`id` = 2 LIMIT 1 /*action='index',application='App',controller='home'*/[0m
+  ↳ app/controllers/application_controller.rb:6:in `set_current_user'
+  Rendering layout layouts/application.html.erb
+  Rendering home/index.html.erb within layouts/application
+  Rendered home/index.html.erb within layouts/application (Duration: 3.1ms | GC: 0.0ms)
+  Rendered layout layouts/application.html.erb (Duration: 9.7ms | GC: 0.0ms)
+Completed 200 OK in 198ms (Views: 14.6ms | ActiveRecord: 3.9ms (1 query, 0 cached) | GC: 0.3ms)
+
+
+Started GET "/.well-known/appspecific/com.chrome.devtools.json" for 172.18.0.1 at 2025-09-20 09:30:11 +0000
+Started GET "/assets/application-8b441ae0.css" for 172.18.0.1 at 2025-09-20 09:30:11 +0000
+Cannot render console from 172.18.0.1! Allowed networks: 127.0.0.0/127.255.255.255, ::1
+Cannot render console from 172.18.0.1! Allowed networks: 127.0.0.0/127.255.255.255, ::1
+  
+ActionController::RoutingError (No route matches [GET] "/.well-known/appspecific/com.chrome.devtools.json"):
+  
+Started POST "/auth/google_oauth2" for 172.18.0.1 at 2025-09-20 09:30:12 +0000
+Cannot render console from 172.18.0.1! Allowed networks: 127.0.0.0/127.255.255.255, ::1
+Started GET "/auth/google_oauth2/callback?state=11208aae1b3645ebc427ba08ef6447f31c2df37f75c7b554&code=4%2F0AVGzR1DBDiYfI2buPPSuNi-bt8YCUafxvQ8gSlQ_ERG8Hcs6hqwwECzTtsqwbRIXpGhAYw&scope=email+profile+https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fuserinfo.profile+openid+https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fuserinfo.email&authuser=0&prompt=none" for 172.18.0.1 at 2025-09-20 09:30:15 +0000
+Cannot render console from 172.18.0.1! Allowed networks: 127.0.0.0/127.255.255.255, ::1
+Processing by SessionsController#create as HTML
+  Parameters: {"state"=>"11208aae1b3645ebc427ba08ef6447f31c2df37f75c7b554", "code"=>"4/0AVGzR1DBDiYfI2buPPSuNi-bt8YCUafxvQ8gSlQ_ERG8Hcs6hqwwECzTtsqwbRIXpGhAYw", "scope"=>"email profile https://www.googleapis.com/auth/userinfo.profile openid https://www.googleapis.com/auth/userinfo.email", "authuser"=>"0", "prompt"=>"none", "provider"=>"google_oauth2"}
+  [1m[36mUser Load (1.2ms)[0m  [1m[34mSELECT `users`.* FROM `users` WHERE `users`.`id` = 2 LIMIT 1 /*action='create',application='App',controller='sessions'*/[0m
+  ↳ app/controllers/application_controller.rb:6:in `set_current_user'
+  [1m[36mUser Load (0.7ms)[0m  [1m[34mSELECT `users`.* FROM `users` WHERE `users`.`email` IS NULL LIMIT 1 /*action='create',application='App',controller='sessions'*/[0m
+  ↳ app/controllers/sessions_controller.rb:6:in `create'
+  [1m[36mTRANSACTION (0.6ms)[0m  [1m[35mBEGIN /*action='create',application='App',controller='sessions'*/[0m
+  ↳ app/controllers/sessions_controller.rb:6:in `create'
+  [1m[36mUser Exists? (2.5ms)[0m  [1m[34mSELECT 1 AS one FROM `users` WHERE `users`.`email` IS NULL LIMIT 1 /*action='create',application='App',controller='sessions'*/[0m
+  ↳ app/controllers/sessions_controller.rb:6:in `create'
+  [1m[36mTRANSACTION (1.0ms)[0m  [1m[35mCOMMIT /*action='create',application='App',controller='sessions'*/[0m
+  ↳ app/controllers/sessions_controller.rb:6:in `create'
+Redirected to http://localhost:3000/
+Completed 302 Found in 176ms (ActiveRecord: 18.1ms (3 queries, 0 cached) | GC: 0.8ms)
+
+
+Started GET "/" for 172.18.0.1 at 2025-09-20 09:30:15 +0000
+Cannot render console from 172.18.0.1! Allowed networks: 127.0.0.0/127.255.255.255, ::1
+Processing by HomeController#index as HTML
+  [1m[36mUser Load (1.0ms)[0m  [1m[34mSELECT `users`.* FROM `users` WHERE `users`.`id` IS NULL LIMIT 1 /*action='index',application='App',controller='home'*/[0m
+  ↳ app/controllers/application_controller.rb:6:in `set_current_user'
+  Rendering layout layouts/application.html.erb
+  Rendering home/index.html.erb within layouts/application
+  Rendered home/index.html.erb within layouts/application (Duration: 1.5ms | GC: 0.0ms)
+  Rendered layout layouts/application.html.erb (Duration: 5.7ms | GC: 0.0ms)
+Completed 200 OK in 122ms (Views: 7.5ms | ActiveRecord: 1.0ms (1 query, 0 cached) | GC: 0.0ms)
+
+
+Started GET "/.well-known/appspecific/com.chrome.devtools.json" for 172.18.0.1 at 2025-09-20 09:30:16 +0000
+Cannot render console from 172.18.0.1! Allowed networks: 127.0.0.0/127.255.255.255, ::1
+Started GET "/assets/application-8b441ae0.css" for 172.18.0.1 at 2025-09-20 09:30:16 +0000
+Cannot render console from 172.18.0.1! Allowed networks: 127.0.0.0/127.255.255.255, ::1
+  
+ActionController::RoutingError (No route matches [GET] "/.well-known/appspecific/com.chrome.devtools.json"):
+  
+Started GET "/" for 172.18.0.1 at 2025-09-20 09:30:33 +0000
+Cannot render console from 172.18.0.1! Allowed networks: 127.0.0.0/127.255.255.255, ::1
+Processing by HomeController#index as HTML
+  [1m[36mUser Load (0.8ms)[0m  [1m[34mSELECT `users`.* FROM `users` WHERE `users`.`id` IS NULL LIMIT 1 /*action='index',application='App',controller='home'*/[0m
+  ↳ app/controllers/application_controller.rb:6:in `set_current_user'
+Completed 500 Internal Server Error in 178ms (ActiveRecord: 4.7ms (1 query, 0 cached) | GC: 0.2ms)
+
+
+  
+TypeError (exception class/object expected):
+  
+app/controllers/application_controller.rb:7:in `raise'
+app/controllers/application_controller.rb:7:in `set_current_user'
+Started GET "/.well-known/appspecific/com.chrome.devtools.json" for 172.18.0.1 at 2025-09-20 09:30:34 +0000
+Cannot render console from 172.18.0.1! Allowed networks: 127.0.0.0/127.255.255.255, ::1
+Started GET "/favicon.ico" for 172.18.0.1 at 2025-09-20 09:30:34 +0000
+Cannot render console from 172.18.0.1! Allowed networks: 127.0.0.0/127.255.255.255, ::1
+  
+ActionController::RoutingError (No route matches [GET] "/.well-known/appspecific/com.chrome.devtools.json"):
+  
+  
+ActionController::RoutingError (No route matches [GET] "/favicon.ico"):
+  
+Started GET "/" for 172.18.0.1 at 2025-09-20 09:30:46 +0000
+Cannot render console from 172.18.0.1! Allowed networks: 127.0.0.0/127.255.255.255, ::1
+Processing by HomeController#index as HTML
+  [1m[36mUser Load (0.8ms)[0m  [1m[34mSELECT `users`.* FROM `users` WHERE `users`.`id` IS NULL LIMIT 1 /*action='index',application='App',controller='home'*/[0m
+  ↳ app/controllers/application_controller.rb:6:in `set_current_user'
+Completed 500 Internal Server Error in 154ms (ActiveRecord: 3.6ms (1 query, 0 cached) | GC: 0.0ms)
+
+
+  
+RuntimeError (nil):
+  
+app/controllers/application_controller.rb:7:in `set_current_user'
+Started GET "/.well-known/appspecific/com.chrome.devtools.json" for 172.18.0.1 at 2025-09-20 09:30:47 +0000
+Cannot render console from 172.18.0.1! Allowed networks: 127.0.0.0/127.255.255.255, ::1
+  
+ActionController::RoutingError (No route matches [GET] "/.well-known/appspecific/com.chrome.devtools.json"):
+  
+Started GET "/favicon.ico" for 172.18.0.1 at 2025-09-20 09:30:47 +0000
+Cannot render console from 172.18.0.1! Allowed networks: 127.0.0.0/127.255.255.255, ::1
+  
+ActionController::RoutingError (No route matches [GET] "/favicon.ico"):
+  
+  [1m[36mUser Load (5.2ms)[0m  [1m[34mSELECT `users`.* FROM `users` /* loading for pp */ LIMIT 11 /*application='App'*/[0m
+Started GET "/auth/google_oauth2/callback?state=11208aae1b3645ebc427ba08ef6447f31c2df37f75c7b554&code=4%2F0AVGzR1A-wj74_zhAzH9acGkl-gzfoLnZS4CpWhp5-6rWt0KV8-aBucp6WyvnIP7lAA9cVA&scope=email+profile+https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fuserinfo.profile+https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fuserinfo.email+openid&authuser=0&prompt=none" for 172.18.0.1 at 2025-09-20 09:31:07 +0000
+Cannot render console from 172.18.0.1! Allowed networks: 127.0.0.0/127.255.255.255, ::1
+  
+OmniAuth::Strategies::OAuth2::CallbackError (csrf_detected | CSRF detected):
+  
+omniauth (2.1.3) lib/omniauth/failure_endpoint.rb:25:in `raise_out!'
+omniauth (2.1.3) lib/omniauth/failure_endpoint.rb:20:in `call'
+omniauth (2.1.3) lib/omniauth/failure_endpoint.rb:12:in `call'
+omniauth (2.1.3) lib/omniauth/strategy.rb:547:in `fail!'
+omniauth-oauth2 (1.8.0) lib/omniauth/strategies/oauth2.rb:87:in `callback_phase'
+omniauth (2.1.3) lib/omniauth/strategy.rb:272:in `callback_call'
+omniauth (2.1.3) lib/omniauth/strategy.rb:194:in `call!'
+omniauth (2.1.3) lib/omniauth/strategy.rb:169:in `call'
+omniauth (2.1.3) lib/omniauth/builder.rb:44:in `call'
+rack (3.2.1) lib/rack/tempfile_reaper.rb:20:in `call'
+rack (3.2.1) lib/rack/etag.rb:29:in `call'
+rack (3.2.1) lib/rack/conditional_get.rb:31:in `call'
+rack (3.2.1) lib/rack/head.rb:15:in `call'
+actionpack (8.0.2.1) lib/action_dispatch/http/permissions_policy.rb:38:in `call'
+actionpack (8.0.2.1) lib/action_dispatch/http/content_security_policy.rb:38:in `call'
+rack-session (2.1.1) lib/rack/session/abstract/id.rb:274:in `context'
+rack-session (2.1.1) lib/rack/session/abstract/id.rb:268:in `call'
+actionpack (8.0.2.1) lib/action_dispatch/middleware/cookies.rb:706:in `call'
+activerecord (8.0.2.1) lib/active_record/migration.rb:671:in `call'
+actionpack (8.0.2.1) lib/action_dispatch/middleware/callbacks.rb:31:in `block in call'
+activesupport (8.0.2.1) lib/active_support/callbacks.rb:100:in `run_callbacks'
+actionpack (8.0.2.1) lib/action_dispatch/middleware/callbacks.rb:30:in `call'
+actionpack (8.0.2.1) lib/action_dispatch/middleware/executor.rb:16:in `call'
+actionpack (8.0.2.1) lib/action_dispatch/middleware/actionable_exceptions.rb:18:in `call'
+actionpack (8.0.2.1) lib/action_dispatch/middleware/debug_exceptions.rb:31:in `call'
+web-console (4.2.1) lib/web_console/middleware.rb:132:in `call_app'
+web-console (4.2.1) lib/web_console/middleware.rb:19:in `block in call'
+web-console (4.2.1) lib/web_console/middleware.rb:17:in `catch'
+web-console (4.2.1) lib/web_console/middleware.rb:17:in `call'
+actionpack (8.0.2.1) lib/action_dispatch/middleware/show_exceptions.rb:32:in `call'
+railties (8.0.2.1) lib/rails/rack/logger.rb:41:in `call_app'
+railties (8.0.2.1) lib/rails/rack/logger.rb:29:in `call'
+actionpack (8.0.2.1) lib/action_dispatch/middleware/remote_ip.rb:96:in `call'
+actionpack (8.0.2.1) lib/action_dispatch/middleware/request_id.rb:34:in `call'
+rack (3.2.1) lib/rack/method_override.rb:28:in `call'
+rack (3.2.1) lib/rack/runtime.rb:24:in `call'
+actionpack (8.0.2.1) lib/action_dispatch/middleware/server_timing.rb:61:in `block in call'
+actionpack (8.0.2.1) lib/action_dispatch/middleware/server_timing.rb:26:in `collect_events'
+actionpack (8.0.2.1) lib/action_dispatch/middleware/server_timing.rb:60:in `call'
+actionpack (8.0.2.1) lib/action_dispatch/middleware/executor.rb:16:in `call'
+actionpack (8.0.2.1) lib/action_dispatch/middleware/static.rb:27:in `call'
+rack (3.2.1) lib/rack/sendfile.rb:114:in `call'
+actionpack (8.0.2.1) lib/action_dispatch/middleware/host_authorization.rb:143:in `call'
+railties (8.0.2.1) lib/rails/engine.rb:535:in `call'
+rack (3.2.1) lib/rack/tempfile_reaper.rb:20:in `call'
+rack (3.2.1) lib/rack/lint.rb:93:in `response'
+rack (3.2.1) lib/rack/lint.rb:16:in `call'
+rack (3.2.1) lib/rack/show_exceptions.rb:31:in `call'
+rack (3.2.1) lib/rack/common_logger.rb:43:in `call'
+rack (3.2.1) lib/rack/content_length.rb:20:in `call'
+unicorn (6.1.0) lib/unicorn/http_server.rb:634:in `process_client'
+unicorn (6.1.0) lib/unicorn/http_server.rb:739:in `worker_loop'
+unicorn (6.1.0) lib/unicorn/http_server.rb:547:in `spawn_missing_workers'
+unicorn (6.1.0) lib/unicorn/http_server.rb:143:in `start'
+unicorn (6.1.0) bin/unicorn:128:in `<top (required)>'
+/usr/local/bundle/bin/unicorn:25:in `load'
+/usr/local/bundle/bin/unicorn:25:in `<top (required)>'
+/usr/local/lib/ruby/3.2.0/bundler/cli/exec.rb:58:in `load'
+/usr/local/lib/ruby/3.2.0/bundler/cli/exec.rb:58:in `kernel_load'
+/usr/local/lib/ruby/3.2.0/bundler/cli/exec.rb:23:in `run'
+/usr/local/lib/ruby/3.2.0/bundler/cli.rb:492:in `exec'
+/usr/local/lib/ruby/3.2.0/bundler/vendor/thor/lib/thor/command.rb:27:in `run'
+/usr/local/lib/ruby/3.2.0/bundler/vendor/thor/lib/thor/invocation.rb:127:in `invoke_command'
+/usr/local/lib/ruby/3.2.0/bundler/vendor/thor/lib/thor.rb:392:in `dispatch'
+/usr/local/lib/ruby/3.2.0/bundler/cli.rb:34:in `dispatch'
+/usr/local/lib/ruby/3.2.0/bundler/vendor/thor/lib/thor/base.rb:485:in `start'
+/usr/local/lib/ruby/3.2.0/bundler/cli.rb:28:in `start'
+bundler (2.4.10) libexec/bundle:45:in `block in <top (required)>'
+/usr/local/lib/ruby/3.2.0/bundler/friendly_errors.rb:117:in `with_friendly_errors'
+bundler (2.4.10) libexec/bundle:33:in `<top (required)>'
+/usr/local/bin/bundle:25:in `load'
+/usr/local/bin/bundle:25:in `<main>'
+Started GET "/.well-known/appspecific/com.chrome.devtools.json" for 172.18.0.1 at 2025-09-20 09:31:08 +0000
+Cannot render console from 172.18.0.1! Allowed networks: 127.0.0.0/127.255.255.255, ::1
+  
+ActionController::RoutingError (No route matches [GET] "/.well-known/appspecific/com.chrome.devtools.json"):
+  
+Started GET "/.well-known/appspecific/com.chrome.devtools.json" for 172.18.0.1 at 2025-09-20 09:31:12 +0000
+Cannot render console from 172.18.0.1! Allowed networks: 127.0.0.0/127.255.255.255, ::1
+Started GET "/assets/application-8b441ae0.css" for 172.18.0.1 at 2025-09-20 09:31:12 +0000
+Cannot render console from 172.18.0.1! Allowed networks: 127.0.0.0/127.255.255.255, ::1
+  
+ActionController::RoutingError (No route matches [GET] "/.well-known/appspecific/com.chrome.devtools.json"):
+  
+Started GET "/.well-known/appspecific/com.chrome.devtools.json" for 172.18.0.1 at 2025-09-20 09:31:13 +0000
+Cannot render console from 172.18.0.1! Allowed networks: 127.0.0.0/127.255.255.255, ::1
+  
+ActionController::RoutingError (No route matches [GET] "/.well-known/appspecific/com.chrome.devtools.json"):
+  
+Started GET "/" for 172.18.0.1 at 2025-09-20 09:31:13 +0000
+Cannot render console from 172.18.0.1! Allowed networks: 127.0.0.0/127.255.255.255, ::1
+Processing by HomeController#index as HTML
+  [1m[36mUser Load (0.8ms)[0m  [1m[34mSELECT `users`.* FROM `users` WHERE `users`.`id` IS NULL LIMIT 1 /*action='index',application='App',controller='home'*/[0m
+  ↳ app/controllers/application_controller.rb:6:in `set_current_user'
+Completed 500 Internal Server Error in 122ms (ActiveRecord: 0.8ms (1 query, 0 cached) | GC: 0.0ms)
+
+
+  
+RuntimeError (nil):
+  
+app/controllers/application_controller.rb:7:in `set_current_user'
+Started GET "/.well-known/appspecific/com.chrome.devtools.json" for 172.18.0.1 at 2025-09-20 09:31:14 +0000
+Cannot render console from 172.18.0.1! Allowed networks: 127.0.0.0/127.255.255.255, ::1
+  
+ActionController::RoutingError (No route matches [GET] "/.well-known/appspecific/com.chrome.devtools.json"):
+  
+Started GET "/" for 172.18.0.1 at 2025-09-20 09:31:20 +0000
+Cannot render console from 172.18.0.1! Allowed networks: 127.0.0.0/127.255.255.255, ::1
+Processing by HomeController#index as HTML
+  [1m[36mUser Load (0.5ms)[0m  [1m[34mSELECT `users`.* FROM `users` WHERE `users`.`id` IS NULL LIMIT 1 /*action='index',application='App',controller='home'*/[0m
+  ↳ app/controllers/application_controller.rb:6:in `set_current_user'
+  Rendering layout layouts/application.html.erb
+  Rendering home/index.html.erb within layouts/application
+  Rendered home/index.html.erb within layouts/application (Duration: 3.0ms | GC: 0.0ms)
+  Rendered layout layouts/application.html.erb (Duration: 9.8ms | GC: 0.0ms)
+Completed 200 OK in 155ms (Views: 14.7ms | ActiveRecord: 4.0ms (1 query, 0 cached) | GC: 0.1ms)
+
+
+Started GET "/.well-known/appspecific/com.chrome.devtools.json" for 172.18.0.1 at 2025-09-20 09:31:20 +0000
+Started GET "/assets/application-8b441ae0.css" for 172.18.0.1 at 2025-09-20 09:31:20 +0000
+Cannot render console from 172.18.0.1! Allowed networks: 127.0.0.0/127.255.255.255, ::1
+Cannot render console from 172.18.0.1! Allowed networks: 127.0.0.0/127.255.255.255, ::1
+  
+ActionController::RoutingError (No route matches [GET] "/.well-known/appspecific/com.chrome.devtools.json"):
+  
+Started POST "/auth/google_oauth2" for 172.18.0.1 at 2025-09-20 09:31:21 +0000
+Cannot render console from 172.18.0.1! Allowed networks: 127.0.0.0/127.255.255.255, ::1
+Started GET "/auth/google_oauth2/callback?state=3447c58ab528ad149179c568317e47eeb9856b39ed59332a&code=4%2F0AVGzR1AmZhG0g8Xfw5Qv3h8nKCvIqC1njcpboBl0KXseS-9ObyS3TFLGGqU87VPO-LulGw&scope=email+profile+https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fuserinfo.email+https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fuserinfo.profile+openid&authuser=0&prompt=none" for 172.18.0.1 at 2025-09-20 09:31:24 +0000
+Cannot render console from 172.18.0.1! Allowed networks: 127.0.0.0/127.255.255.255, ::1
+Processing by SessionsController#create as HTML
+  Parameters: {"state"=>"3447c58ab528ad149179c568317e47eeb9856b39ed59332a", "code"=>"4/0AVGzR1AmZhG0g8Xfw5Qv3h8nKCvIqC1njcpboBl0KXseS-9ObyS3TFLGGqU87VPO-LulGw", "scope"=>"email profile https://www.googleapis.com/auth/userinfo.email https://www.googleapis.com/auth/userinfo.profile openid", "authuser"=>"0", "prompt"=>"none", "provider"=>"google_oauth2"}
+  [1m[36mUser Load (0.6ms)[0m  [1m[34mSELECT `users`.* FROM `users` WHERE `users`.`id` IS NULL LIMIT 1 /*action='create',application='App',controller='sessions'*/[0m
+  ↳ app/controllers/application_controller.rb:6:in `set_current_user'
+  [1m[36mUser Load (0.7ms)[0m  [1m[34mSELECT `users`.* FROM `users` WHERE `users`.`email` IS NULL LIMIT 1 /*action='create',application='App',controller='sessions'*/[0m
+  ↳ app/controllers/sessions_controller.rb:6:in `create'
+  [1m[36mTRANSACTION (0.4ms)[0m  [1m[35mBEGIN /*action='create',application='App',controller='sessions'*/[0m
+  ↳ app/controllers/sessions_controller.rb:6:in `create'
+  [1m[36mUser Exists? (0.5ms)[0m  [1m[34mSELECT 1 AS one FROM `users` WHERE `users`.`email` IS NULL LIMIT 1 /*action='create',application='App',controller='sessions'*/[0m
+  ↳ app/controllers/sessions_controller.rb:6:in `create'
+  [1m[36mTRANSACTION (0.4ms)[0m  [1m[35mCOMMIT /*action='create',application='App',controller='sessions'*/[0m
+  ↳ app/controllers/sessions_controller.rb:6:in `create'
+Redirected to http://localhost:3000/
+Completed 302 Found in 156ms (ActiveRecord: 9.6ms (3 queries, 0 cached) | GC: 0.3ms)
+
+
+Started GET "/" for 172.18.0.1 at 2025-09-20 09:31:25 +0000
+Cannot render console from 172.18.0.1! Allowed networks: 127.0.0.0/127.255.255.255, ::1
+Processing by HomeController#index as HTML
+  [1m[36mUser Load (0.7ms)[0m  [1m[34mSELECT `users`.* FROM `users` WHERE `users`.`id` IS NULL LIMIT 1 /*action='index',application='App',controller='home'*/[0m
+  ↳ app/controllers/application_controller.rb:6:in `set_current_user'
+  Rendering layout layouts/application.html.erb
+  Rendering home/index.html.erb within layouts/application
+  Rendered home/index.html.erb within layouts/application (Duration: 1.7ms | GC: 0.0ms)
+  Rendered layout layouts/application.html.erb (Duration: 6.9ms | GC: 0.0ms)
+Completed 200 OK in 130ms (Views: 8.7ms | ActiveRecord: 0.7ms (1 query, 0 cached) | GC: 0.0ms)
+
+
+Started GET "/.well-known/appspecific/com.chrome.devtools.json" for 172.18.0.1 at 2025-09-20 09:31:25 +0000
+Started GET "/assets/application-8b441ae0.css" for 172.18.0.1 at 2025-09-20 09:31:25 +0000
+Cannot render console from 172.18.0.1! Allowed networks: 127.0.0.0/127.255.255.255, ::1
+Cannot render console from 172.18.0.1! Allowed networks: 127.0.0.0/127.255.255.255, ::1
+  
+ActionController::RoutingError (No route matches [GET] "/.well-known/appspecific/com.chrome.devtools.json"):
+  
+Started POST "/auth/google_oauth2" for 172.18.0.1 at 2025-09-20 09:31:37 +0000
+Cannot render console from 172.18.0.1! Allowed networks: 127.0.0.0/127.255.255.255, ::1
+Started GET "/auth/google_oauth2/callback?state=b96f1877fcc46d558cc47ce71b58c49ad9db3d0d1947e63e&code=4%2F0AVGzR1DtXGi5fLXGK8fvETFY3n6QyYAISvJydtbbBQXaA7-znU--8SbKwlt8XKBsyHMYeA&scope=email+profile+https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fuserinfo.email+https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fuserinfo.profile+openid&authuser=0&prompt=none" for 172.18.0.1 at 2025-09-20 09:31:40 +0000
+Cannot render console from 172.18.0.1! Allowed networks: 127.0.0.0/127.255.255.255, ::1
+Processing by SessionsController#create as HTML
+  Parameters: {"state"=>"b96f1877fcc46d558cc47ce71b58c49ad9db3d0d1947e63e", "code"=>"4/0AVGzR1DtXGi5fLXGK8fvETFY3n6QyYAISvJydtbbBQXaA7-znU--8SbKwlt8XKBsyHMYeA", "scope"=>"email profile https://www.googleapis.com/auth/userinfo.email https://www.googleapis.com/auth/userinfo.profile openid", "authuser"=>"0", "prompt"=>"none", "provider"=>"google_oauth2"}
+  [1m[36mUser Load (0.5ms)[0m  [1m[34mSELECT `users`.* FROM `users` WHERE `users`.`id` IS NULL LIMIT 1 /*action='create',application='App',controller='sessions'*/[0m
+  ↳ app/controllers/application_controller.rb:6:in `set_current_user'
+  [1m[36mUser Load (0.8ms)[0m  [1m[34mSELECT `users`.* FROM `users` WHERE `users`.`email` IS NULL LIMIT 1 /*action='create',application='App',controller='sessions'*/[0m
+  ↳ app/controllers/sessions_controller.rb:6:in `create'
+  [1m[36mTRANSACTION (0.4ms)[0m  [1m[35mBEGIN /*action='create',application='App',controller='sessions'*/[0m
+  ↳ app/controllers/sessions_controller.rb:6:in `create'
+  [1m[36mUser Exists? (0.5ms)[0m  [1m[34mSELECT 1 AS one FROM `users` WHERE `users`.`email` IS NULL LIMIT 1 /*action='create',application='App',controller='sessions'*/[0m
+  ↳ app/controllers/sessions_controller.rb:6:in `create'
+  [1m[36mTRANSACTION (0.5ms)[0m  [1m[35mCOMMIT /*action='create',application='App',controller='sessions'*/[0m
+  ↳ app/controllers/sessions_controller.rb:6:in `create'
+Completed 500 Internal Server Error in 164ms (ActiveRecord: 13.2ms (3 queries, 0 cached) | GC: 0.4ms)
+
+
+  
+RuntimeError (#<User id: nil, name: nil, email: nil, created_at: nil, updated_at: nil>):
+  
+app/controllers/sessions_controller.rb:9:in `create'
+Started GET "/.well-known/appspecific/com.chrome.devtools.json" for 172.18.0.1 at 2025-09-20 09:31:42 +0000
+Cannot render console from 172.18.0.1! Allowed networks: 127.0.0.0/127.255.255.255, ::1
+  
+ActionController::RoutingError (No route matches [GET] "/.well-known/appspecific/com.chrome.devtools.json"):
+  
+Started GET "/favicon.ico" for 172.18.0.1 at 2025-09-20 09:31:42 +0000
+Cannot render console from 172.18.0.1! Allowed networks: 127.0.0.0/127.255.255.255, ::1
+  
+ActionController::RoutingError (No route matches [GET] "/favicon.ico"):
+  
+Started GET "/auth/google_oauth2/callback?state=b96f1877fcc46d558cc47ce71b58c49ad9db3d0d1947e63e&code=4%2F0AVGzR1DtXGi5fLXGK8fvETFY3n6QyYAISvJydtbbBQXaA7-znU--8SbKwlt8XKBsyHMYeA&scope=email+profile+https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fuserinfo.email+https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fuserinfo.profile+openid&authuser=0&prompt=none" for 172.18.0.1 at 2025-09-20 09:31:53 +0000
+Cannot render console from 172.18.0.1! Allowed networks: 127.0.0.0/127.255.255.255, ::1
+  
+OAuth2::Error (invalid_grant: Bad Request
+{
+  "error": "invalid_grant",
+  "error_description": "Bad Request"
+}):
+  
+oauth2 (2.0.17) lib/oauth2/client.rb:174:in `request'
+oauth2 (2.0.17) lib/oauth2/client.rb:212:in `get_token'
+oauth2 (2.0.17) lib/oauth2/strategy/auth_code.rb:47:in `get_token'
+omniauth-google-oauth2 (1.2.1) lib/omniauth/strategies/google_oauth2.rb:143:in `client_get_token'
+omniauth-google-oauth2 (1.2.1) lib/omniauth/strategies/google_oauth2.rb:121:in `get_access_token'
+omniauth-google-oauth2 (1.2.1) lib/omniauth/strategies/google_oauth2.rb:96:in `custom_build_access_token'
+omniauth-oauth2 (1.8.0) lib/omniauth/strategies/oauth2.rb:91:in `callback_phase'
+omniauth (2.1.3) lib/omniauth/strategy.rb:272:in `callback_call'
+omniauth (2.1.3) lib/omniauth/strategy.rb:194:in `call!'
+omniauth (2.1.3) lib/omniauth/strategy.rb:169:in `call'
+omniauth (2.1.3) lib/omniauth/builder.rb:44:in `call'
+rack (3.2.1) lib/rack/tempfile_reaper.rb:20:in `call'
+rack (3.2.1) lib/rack/etag.rb:29:in `call'
+rack (3.2.1) lib/rack/conditional_get.rb:31:in `call'
+rack (3.2.1) lib/rack/head.rb:15:in `call'
+actionpack (8.0.2.1) lib/action_dispatch/http/permissions_policy.rb:38:in `call'
+actionpack (8.0.2.1) lib/action_dispatch/http/content_security_policy.rb:38:in `call'
+rack-session (2.1.1) lib/rack/session/abstract/id.rb:274:in `context'
+rack-session (2.1.1) lib/rack/session/abstract/id.rb:268:in `call'
+actionpack (8.0.2.1) lib/action_dispatch/middleware/cookies.rb:706:in `call'
+activerecord (8.0.2.1) lib/active_record/migration.rb:671:in `call'
+actionpack (8.0.2.1) lib/action_dispatch/middleware/callbacks.rb:31:in `block in call'
+activesupport (8.0.2.1) lib/active_support/callbacks.rb:100:in `run_callbacks'
+actionpack (8.0.2.1) lib/action_dispatch/middleware/callbacks.rb:30:in `call'
+actionpack (8.0.2.1) lib/action_dispatch/middleware/executor.rb:16:in `call'
+actionpack (8.0.2.1) lib/action_dispatch/middleware/actionable_exceptions.rb:18:in `call'
+actionpack (8.0.2.1) lib/action_dispatch/middleware/debug_exceptions.rb:31:in `call'
+web-console (4.2.1) lib/web_console/middleware.rb:132:in `call_app'
+web-console (4.2.1) lib/web_console/middleware.rb:19:in `block in call'
+web-console (4.2.1) lib/web_console/middleware.rb:17:in `catch'
+web-console (4.2.1) lib/web_console/middleware.rb:17:in `call'
+actionpack (8.0.2.1) lib/action_dispatch/middleware/show_exceptions.rb:32:in `call'
+railties (8.0.2.1) lib/rails/rack/logger.rb:41:in `call_app'
+railties (8.0.2.1) lib/rails/rack/logger.rb:29:in `call'
+actionpack (8.0.2.1) lib/action_dispatch/middleware/remote_ip.rb:96:in `call'
+actionpack (8.0.2.1) lib/action_dispatch/middleware/request_id.rb:34:in `call'
+rack (3.2.1) lib/rack/method_override.rb:28:in `call'
+rack (3.2.1) lib/rack/runtime.rb:24:in `call'
+actionpack (8.0.2.1) lib/action_dispatch/middleware/server_timing.rb:61:in `block in call'
+actionpack (8.0.2.1) lib/action_dispatch/middleware/server_timing.rb:26:in `collect_events'
+actionpack (8.0.2.1) lib/action_dispatch/middleware/server_timing.rb:60:in `call'
+actionpack (8.0.2.1) lib/action_dispatch/middleware/executor.rb:16:in `call'
+actionpack (8.0.2.1) lib/action_dispatch/middleware/static.rb:27:in `call'
+rack (3.2.1) lib/rack/sendfile.rb:114:in `call'
+actionpack (8.0.2.1) lib/action_dispatch/middleware/host_authorization.rb:143:in `call'
+railties (8.0.2.1) lib/rails/engine.rb:535:in `call'
+rack (3.2.1) lib/rack/tempfile_reaper.rb:20:in `call'
+rack (3.2.1) lib/rack/lint.rb:93:in `response'
+rack (3.2.1) lib/rack/lint.rb:16:in `call'
+rack (3.2.1) lib/rack/show_exceptions.rb:31:in `call'
+rack (3.2.1) lib/rack/common_logger.rb:43:in `call'
+rack (3.2.1) lib/rack/content_length.rb:20:in `call'
+unicorn (6.1.0) lib/unicorn/http_server.rb:634:in `process_client'
+unicorn (6.1.0) lib/unicorn/http_server.rb:739:in `worker_loop'
+unicorn (6.1.0) lib/unicorn/http_server.rb:547:in `spawn_missing_workers'
+unicorn (6.1.0) lib/unicorn/http_server.rb:143:in `start'
+unicorn (6.1.0) bin/unicorn:128:in `<top (required)>'
+/usr/local/bundle/bin/unicorn:25:in `load'
+/usr/local/bundle/bin/unicorn:25:in `<top (required)>'
+/usr/local/lib/ruby/3.2.0/bundler/cli/exec.rb:58:in `load'
+/usr/local/lib/ruby/3.2.0/bundler/cli/exec.rb:58:in `kernel_load'
+/usr/local/lib/ruby/3.2.0/bundler/cli/exec.rb:23:in `run'
+/usr/local/lib/ruby/3.2.0/bundler/cli.rb:492:in `exec'
+/usr/local/lib/ruby/3.2.0/bundler/vendor/thor/lib/thor/command.rb:27:in `run'
+/usr/local/lib/ruby/3.2.0/bundler/vendor/thor/lib/thor/invocation.rb:127:in `invoke_command'
+/usr/local/lib/ruby/3.2.0/bundler/vendor/thor/lib/thor.rb:392:in `dispatch'
+/usr/local/lib/ruby/3.2.0/bundler/cli.rb:34:in `dispatch'
+/usr/local/lib/ruby/3.2.0/bundler/vendor/thor/lib/thor/base.rb:485:in `start'
+/usr/local/lib/ruby/3.2.0/bundler/cli.rb:28:in `start'
+bundler (2.4.10) libexec/bundle:45:in `block in <top (required)>'
+/usr/local/lib/ruby/3.2.0/bundler/friendly_errors.rb:117:in `with_friendly_errors'
+bundler (2.4.10) libexec/bundle:33:in `<top (required)>'
+/usr/local/bin/bundle:25:in `load'
+/usr/local/bin/bundle:25:in `<main>'
+Started GET "/.well-known/appspecific/com.chrome.devtools.json" for 172.18.0.1 at 2025-09-20 09:31:54 +0000
+Cannot render console from 172.18.0.1! Allowed networks: 127.0.0.0/127.255.255.255, ::1
+  
+ActionController::RoutingError (No route matches [GET] "/.well-known/appspecific/com.chrome.devtools.json"):
+  
+Started GET "/favicon.ico" for 172.18.0.1 at 2025-09-20 09:31:54 +0000
+Cannot render console from 172.18.0.1! Allowed networks: 127.0.0.0/127.255.255.255, ::1
+  
+ActionController::RoutingError (No route matches [GET] "/favicon.ico"):
+  
+Started GET "/.well-known/appspecific/com.chrome.devtools.json" for 172.18.0.1 at 2025-09-20 09:31:56 +0000
+Started GET "/assets/application-8b441ae0.css" for 172.18.0.1 at 2025-09-20 09:31:56 +0000
+Cannot render console from 172.18.0.1! Allowed networks: 127.0.0.0/127.255.255.255, ::1
+Cannot render console from 172.18.0.1! Allowed networks: 127.0.0.0/127.255.255.255, ::1
+  
+ActionController::RoutingError (No route matches [GET] "/.well-known/appspecific/com.chrome.devtools.json"):
+  
+Started GET "/.well-known/appspecific/com.chrome.devtools.json" for 172.18.0.1 at 2025-09-20 09:31:56 +0000
+Cannot render console from 172.18.0.1! Allowed networks: 127.0.0.0/127.255.255.255, ::1
+  
+ActionController::RoutingError (No route matches [GET] "/.well-known/appspecific/com.chrome.devtools.json"):
+  
+Started POST "/auth/google_oauth2" for 172.18.0.1 at 2025-09-20 09:31:57 +0000
+Cannot render console from 172.18.0.1! Allowed networks: 127.0.0.0/127.255.255.255, ::1
+Started GET "/auth/google_oauth2/callback?state=dda2d3efc2bcc390370ed6fa75d048bd177b0f52ff120690&code=4%2F0AVGzR1C_nvhVqoRezceFC8PjPCYz8uZ5T_wfynWDs7kh10AIbIpTomXp9sM9CGbk_DoS2g&scope=email+profile+openid+https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fuserinfo.profile+https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fuserinfo.email&authuser=0&prompt=none" for 172.18.0.1 at 2025-09-20 09:32:00 +0000
+Cannot render console from 172.18.0.1! Allowed networks: 127.0.0.0/127.255.255.255, ::1
+Processing by SessionsController#create as HTML
+  Parameters: {"state"=>"dda2d3efc2bcc390370ed6fa75d048bd177b0f52ff120690", "code"=>"4/0AVGzR1C_nvhVqoRezceFC8PjPCYz8uZ5T_wfynWDs7kh10AIbIpTomXp9sM9CGbk_DoS2g", "scope"=>"email profile openid https://www.googleapis.com/auth/userinfo.profile https://www.googleapis.com/auth/userinfo.email", "authuser"=>"0", "prompt"=>"none", "provider"=>"google_oauth2"}
+  [1m[36mUser Load (0.9ms)[0m  [1m[34mSELECT `users`.* FROM `users` WHERE `users`.`id` IS NULL LIMIT 1 /*action='create',application='App',controller='sessions'*/[0m
+  ↳ app/controllers/application_controller.rb:6:in `set_current_user'
+Completed 500 Internal Server Error in 192ms (ActiveRecord: 4.4ms (1 query, 0 cached) | GC: 0.0ms)
+
+
+  
+RuntimeError (nil):
+  
+app/controllers/sessions_controller.rb:6:in `create'
+Started GET "/.well-known/appspecific/com.chrome.devtools.json" for 172.18.0.1 at 2025-09-20 09:32:01 +0000
+Cannot render console from 172.18.0.1! Allowed networks: 127.0.0.0/127.255.255.255, ::1
+  
+ActionController::RoutingError (No route matches [GET] "/.well-known/appspecific/com.chrome.devtools.json"):
+  
+Started GET "/auth/google_oauth2/callback?state=dda2d3efc2bcc390370ed6fa75d048bd177b0f52ff120690&code=4%2F0AVGzR1C_nvhVqoRezceFC8PjPCYz8uZ5T_wfynWDs7kh10AIbIpTomXp9sM9CGbk_DoS2g&scope=email+profile+openid+https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fuserinfo.profile+https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fuserinfo.email&authuser=0&prompt=none" for 172.18.0.1 at 2025-09-20 09:32:21 +0000
+Cannot render console from 172.18.0.1! Allowed networks: 127.0.0.0/127.255.255.255, ::1
+  
+OAuth2::Error (invalid_grant: Bad Request
+{
+  "error": "invalid_grant",
+  "error_description": "Bad Request"
+}):
+  
+oauth2 (2.0.17) lib/oauth2/client.rb:174:in `request'
+oauth2 (2.0.17) lib/oauth2/client.rb:212:in `get_token'
+oauth2 (2.0.17) lib/oauth2/strategy/auth_code.rb:47:in `get_token'
+omniauth-google-oauth2 (1.2.1) lib/omniauth/strategies/google_oauth2.rb:143:in `client_get_token'
+omniauth-google-oauth2 (1.2.1) lib/omniauth/strategies/google_oauth2.rb:121:in `get_access_token'
+omniauth-google-oauth2 (1.2.1) lib/omniauth/strategies/google_oauth2.rb:96:in `custom_build_access_token'
+omniauth-oauth2 (1.8.0) lib/omniauth/strategies/oauth2.rb:91:in `callback_phase'
+omniauth (2.1.3) lib/omniauth/strategy.rb:272:in `callback_call'
+omniauth (2.1.3) lib/omniauth/strategy.rb:194:in `call!'
+omniauth (2.1.3) lib/omniauth/strategy.rb:169:in `call'
+omniauth (2.1.3) lib/omniauth/builder.rb:44:in `call'
+rack (3.2.1) lib/rack/tempfile_reaper.rb:20:in `call'
+rack (3.2.1) lib/rack/etag.rb:29:in `call'
+rack (3.2.1) lib/rack/conditional_get.rb:31:in `call'
+rack (3.2.1) lib/rack/head.rb:15:in `call'
+actionpack (8.0.2.1) lib/action_dispatch/http/permissions_policy.rb:38:in `call'
+actionpack (8.0.2.1) lib/action_dispatch/http/content_security_policy.rb:38:in `call'
+rack-session (2.1.1) lib/rack/session/abstract/id.rb:274:in `context'
+rack-session (2.1.1) lib/rack/session/abstract/id.rb:268:in `call'
+actionpack (8.0.2.1) lib/action_dispatch/middleware/cookies.rb:706:in `call'
+activerecord (8.0.2.1) lib/active_record/migration.rb:671:in `call'
+actionpack (8.0.2.1) lib/action_dispatch/middleware/callbacks.rb:31:in `block in call'
+activesupport (8.0.2.1) lib/active_support/callbacks.rb:100:in `run_callbacks'
+actionpack (8.0.2.1) lib/action_dispatch/middleware/callbacks.rb:30:in `call'
+actionpack (8.0.2.1) lib/action_dispatch/middleware/executor.rb:16:in `call'
+actionpack (8.0.2.1) lib/action_dispatch/middleware/actionable_exceptions.rb:18:in `call'
+actionpack (8.0.2.1) lib/action_dispatch/middleware/debug_exceptions.rb:31:in `call'
+web-console (4.2.1) lib/web_console/middleware.rb:132:in `call_app'
+web-console (4.2.1) lib/web_console/middleware.rb:19:in `block in call'
+web-console (4.2.1) lib/web_console/middleware.rb:17:in `catch'
+web-console (4.2.1) lib/web_console/middleware.rb:17:in `call'
+actionpack (8.0.2.1) lib/action_dispatch/middleware/show_exceptions.rb:32:in `call'
+railties (8.0.2.1) lib/rails/rack/logger.rb:41:in `call_app'
+railties (8.0.2.1) lib/rails/rack/logger.rb:29:in `call'
+actionpack (8.0.2.1) lib/action_dispatch/middleware/remote_ip.rb:96:in `call'
+actionpack (8.0.2.1) lib/action_dispatch/middleware/request_id.rb:34:in `call'
+rack (3.2.1) lib/rack/method_override.rb:28:in `call'
+rack (3.2.1) lib/rack/runtime.rb:24:in `call'
+actionpack (8.0.2.1) lib/action_dispatch/middleware/server_timing.rb:61:in `block in call'
+actionpack (8.0.2.1) lib/action_dispatch/middleware/server_timing.rb:26:in `collect_events'
+actionpack (8.0.2.1) lib/action_dispatch/middleware/server_timing.rb:60:in `call'
+actionpack (8.0.2.1) lib/action_dispatch/middleware/executor.rb:16:in `call'
+actionpack (8.0.2.1) lib/action_dispatch/middleware/static.rb:27:in `call'
+rack (3.2.1) lib/rack/sendfile.rb:114:in `call'
+actionpack (8.0.2.1) lib/action_dispatch/middleware/host_authorization.rb:143:in `call'
+railties (8.0.2.1) lib/rails/engine.rb:535:in `call'
+rack (3.2.1) lib/rack/tempfile_reaper.rb:20:in `call'
+rack (3.2.1) lib/rack/lint.rb:93:in `response'
+rack (3.2.1) lib/rack/lint.rb:16:in `call'
+rack (3.2.1) lib/rack/show_exceptions.rb:31:in `call'
+rack (3.2.1) lib/rack/common_logger.rb:43:in `call'
+rack (3.2.1) lib/rack/content_length.rb:20:in `call'
+unicorn (6.1.0) lib/unicorn/http_server.rb:634:in `process_client'
+unicorn (6.1.0) lib/unicorn/http_server.rb:739:in `worker_loop'
+unicorn (6.1.0) lib/unicorn/http_server.rb:547:in `spawn_missing_workers'
+unicorn (6.1.0) lib/unicorn/http_server.rb:143:in `start'
+unicorn (6.1.0) bin/unicorn:128:in `<top (required)>'
+/usr/local/bundle/bin/unicorn:25:in `load'
+/usr/local/bundle/bin/unicorn:25:in `<top (required)>'
+/usr/local/lib/ruby/3.2.0/bundler/cli/exec.rb:58:in `load'
+/usr/local/lib/ruby/3.2.0/bundler/cli/exec.rb:58:in `kernel_load'
+/usr/local/lib/ruby/3.2.0/bundler/cli/exec.rb:23:in `run'
+/usr/local/lib/ruby/3.2.0/bundler/cli.rb:492:in `exec'
+/usr/local/lib/ruby/3.2.0/bundler/vendor/thor/lib/thor/command.rb:27:in `run'
+/usr/local/lib/ruby/3.2.0/bundler/vendor/thor/lib/thor/invocation.rb:127:in `invoke_command'
+/usr/local/lib/ruby/3.2.0/bundler/vendor/thor/lib/thor.rb:392:in `dispatch'
+/usr/local/lib/ruby/3.2.0/bundler/cli.rb:34:in `dispatch'
+/usr/local/lib/ruby/3.2.0/bundler/vendor/thor/lib/thor/base.rb:485:in `start'
+/usr/local/lib/ruby/3.2.0/bundler/cli.rb:28:in `start'
+bundler (2.4.10) libexec/bundle:45:in `block in <top (required)>'
+/usr/local/lib/ruby/3.2.0/bundler/friendly_errors.rb:117:in `with_friendly_errors'
+bundler (2.4.10) libexec/bundle:33:in `<top (required)>'
+/usr/local/bin/bundle:25:in `load'
+/usr/local/bin/bundle:25:in `<main>'
+Started GET "/.well-known/appspecific/com.chrome.devtools.json" for 172.18.0.1 at 2025-09-20 09:32:22 +0000
+Cannot render console from 172.18.0.1! Allowed networks: 127.0.0.0/127.255.255.255, ::1
+  
+ActionController::RoutingError (No route matches [GET] "/.well-known/appspecific/com.chrome.devtools.json"):
+  
+Started GET "/favicon.ico" for 172.18.0.1 at 2025-09-20 09:32:22 +0000
+Cannot render console from 172.18.0.1! Allowed networks: 127.0.0.0/127.255.255.255, ::1
+  
+ActionController::RoutingError (No route matches [GET] "/favicon.ico"):
+  
+Started GET "/.well-known/appspecific/com.chrome.devtools.json" for 172.18.0.1 at 2025-09-20 09:32:25 +0000
+Cannot render console from 172.18.0.1! Allowed networks: 127.0.0.0/127.255.255.255, ::1
+  
+ActionController::RoutingError (No route matches [GET] "/.well-known/appspecific/com.chrome.devtools.json"):
+  
+Started GET "/.well-known/appspecific/com.chrome.devtools.json" for 172.18.0.1 at 2025-09-20 09:32:26 +0000
+Cannot render console from 172.18.0.1! Allowed networks: 127.0.0.0/127.255.255.255, ::1
+  
+ActionController::RoutingError (No route matches [GET] "/.well-known/appspecific/com.chrome.devtools.json"):
+  
+Started GET "/" for 172.18.0.1 at 2025-09-20 09:32:26 +0000
+Cannot render console from 172.18.0.1! Allowed networks: 127.0.0.0/127.255.255.255, ::1
+Processing by HomeController#index as HTML
+  [1m[36mUser Load (0.7ms)[0m  [1m[34mSELECT `users`.* FROM `users` WHERE `users`.`id` IS NULL LIMIT 1 /*action='index',application='App',controller='home'*/[0m
+  ↳ app/controllers/application_controller.rb:6:in `set_current_user'
+  Rendering layout layouts/application.html.erb
+  Rendering home/index.html.erb within layouts/application
+  Rendered home/index.html.erb within layouts/application (Duration: 3.0ms | GC: 0.0ms)
+  Rendered layout layouts/application.html.erb (Duration: 9.7ms | GC: 0.0ms)
+Completed 200 OK in 148ms (Views: 14.4ms | ActiveRecord: 4.1ms (1 query, 0 cached) | GC: 0.0ms)
+
+
+Started GET "/.well-known/appspecific/com.chrome.devtools.json" for 172.18.0.1 at 2025-09-20 09:32:26 +0000
+Started GET "/assets/application-8b441ae0.css" for 172.18.0.1 at 2025-09-20 09:32:26 +0000
+Cannot render console from 172.18.0.1! Allowed networks: 127.0.0.0/127.255.255.255, ::1
+Cannot render console from 172.18.0.1! Allowed networks: 127.0.0.0/127.255.255.255, ::1
+  
+ActionController::RoutingError (No route matches [GET] "/.well-known/appspecific/com.chrome.devtools.json"):
+  
+Started POST "/auth/google_oauth2" for 172.18.0.1 at 2025-09-20 09:32:27 +0000
+Cannot render console from 172.18.0.1! Allowed networks: 127.0.0.0/127.255.255.255, ::1
+Started GET "/auth/google_oauth2/callback?state=904fd94f9635168c37ad43a360b82485ffa240280ff59866&code=4%2F0AVGzR1AndsVKaK5Ba_3Ee9RaegfZicsNf1BCo5S37791006nF619r_KkyQN_Ci5_-uzg2g&scope=email+profile+openid+https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fuserinfo.email+https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fuserinfo.profile&authuser=0&prompt=none" for 172.18.0.1 at 2025-09-20 09:32:29 +0000
+Cannot render console from 172.18.0.1! Allowed networks: 127.0.0.0/127.255.255.255, ::1
+Processing by SessionsController#create as HTML
+  Parameters: {"state"=>"904fd94f9635168c37ad43a360b82485ffa240280ff59866", "code"=>"4/0AVGzR1AndsVKaK5Ba_3Ee9RaegfZicsNf1BCo5S37791006nF619r_KkyQN_Ci5_-uzg2g", "scope"=>"email profile openid https://www.googleapis.com/auth/userinfo.email https://www.googleapis.com/auth/userinfo.profile", "authuser"=>"0", "prompt"=>"none", "provider"=>"google_oauth2"}
+  [1m[36mUser Load (1.1ms)[0m  [1m[34mSELECT `users`.* FROM `users` WHERE `users`.`id` IS NULL LIMIT 1 /*action='create',application='App',controller='sessions'*/[0m
+  ↳ app/controllers/application_controller.rb:6:in `set_current_user'
+  [1m[36mUser Load (1.1ms)[0m  [1m[34mSELECT `users`.* FROM `users` WHERE `users`.`email` = 'riki.riki0218@gmail.com' LIMIT 1 /*action='create',application='App',controller='sessions'*/[0m
+  ↳ app/controllers/sessions_controller.rb:6:in `create'
+  [1m[36mTRANSACTION (0.5ms)[0m  [1m[35mBEGIN /*action='create',application='App',controller='sessions'*/[0m
+  ↳ app/controllers/sessions_controller.rb:6:in `create'
+  [1m[36mUser Exists? (0.6ms)[0m  [1m[34mSELECT 1 AS one FROM `users` WHERE `users`.`email` = 'riki.riki0218@gmail.com' LIMIT 1 /*action='create',application='App',controller='sessions'*/[0m
+  ↳ app/controllers/sessions_controller.rb:6:in `create'
+  [1m[36mUser Create (1.9ms)[0m  [1m[32mINSERT INTO `users` (`name`, `email`, `created_at`, `updated_at`) VALUES ('高橋凌希', 'riki.riki0218@gmail.com', '2025-09-20 09:32:30.753777', '2025-09-20 09:32:30.753777') /*action='create',application='App',controller='sessions'*/[0m
+  ↳ app/controllers/sessions_controller.rb:6:in `create'
+  [1m[36mTRANSACTION (16.7ms)[0m  [1m[35mCOMMIT /*action='create',application='App',controller='sessions'*/[0m
+  ↳ app/controllers/sessions_controller.rb:6:in `create'
+Redirected to http://localhost:3000/
+Completed 302 Found in 229ms (ActiveRecord: 32.1ms (4 queries, 0 cached) | GC: 0.2ms)
+
+
+Started GET "/" for 172.18.0.1 at 2025-09-20 09:32:30 +0000
+Cannot render console from 172.18.0.1! Allowed networks: 127.0.0.0/127.255.255.255, ::1
+Processing by HomeController#index as HTML
+  [1m[36mUser Load (0.8ms)[0m  [1m[34mSELECT `users`.* FROM `users` WHERE `users`.`id` = 3 LIMIT 1 /*action='index',application='App',controller='home'*/[0m
+  ↳ app/controllers/application_controller.rb:6:in `set_current_user'
+  Rendering layout layouts/application.html.erb
+  Rendering home/index.html.erb within layouts/application
+  Rendered home/index.html.erb within layouts/application (Duration: 1.4ms | GC: 0.0ms)
+  Rendered layout layouts/application.html.erb (Duration: 5.5ms | GC: 0.0ms)
+Completed 200 OK in 125ms (Views: 7.4ms | ActiveRecord: 0.8ms (1 query, 0 cached) | GC: 0.0ms)
+
+
+Started GET "/.well-known/appspecific/com.chrome.devtools.json" for 172.18.0.1 at 2025-09-20 09:32:31 +0000
+Started GET "/assets/application-8b441ae0.css" for 172.18.0.1 at 2025-09-20 09:32:31 +0000
+Cannot render console from 172.18.0.1! Allowed networks: 127.0.0.0/127.255.255.255, ::1
+Cannot render console from 172.18.0.1! Allowed networks: 127.0.0.0/127.255.255.255, ::1
+  
+ActionController::RoutingError (No route matches [GET] "/.well-known/appspecific/com.chrome.devtools.json"):
+  
+Started GET "/" for 172.18.0.1 at 2025-09-20 09:32:34 +0000
+Cannot render console from 172.18.0.1! Allowed networks: 127.0.0.0/127.255.255.255, ::1
+Processing by HomeController#index as HTML
+  [1m[36mUser Load (2.0ms)[0m  [1m[34mSELECT `users`.* FROM `users` WHERE `users`.`id` = 3 LIMIT 1 /*action='index',application='App',controller='home'*/[0m
+  ↳ app/controllers/application_controller.rb:6:in `set_current_user'
+  Rendering layout layouts/application.html.erb
+  Rendering home/index.html.erb within layouts/application
+  Rendered home/index.html.erb within layouts/application (Duration: 3.4ms | GC: 0.0ms)
+  Rendered layout layouts/application.html.erb (Duration: 13.0ms | GC: 0.0ms)
+Completed 200 OK in 205ms (Views: 17.8ms | ActiveRecord: 2.0ms (1 query, 0 cached) | GC: 0.0ms)
+
+
+Started GET "/.well-known/appspecific/com.chrome.devtools.json" for 172.18.0.1 at 2025-09-20 09:32:34 +0000
+Started GET "/assets/application-8b441ae0.css" for 172.18.0.1 at 2025-09-20 09:32:34 +0000
+Cannot render console from 172.18.0.1! Allowed networks: 127.0.0.0/127.255.255.255, ::1
+Cannot render console from 172.18.0.1! Allowed networks: 127.0.0.0/127.255.255.255, ::1
+  
+ActionController::RoutingError (No route matches [GET] "/.well-known/appspecific/com.chrome.devtools.json"):
+  
+Started GET "/" for 172.18.0.1 at 2025-09-20 09:32:35 +0000
+Cannot render console from 172.18.0.1! Allowed networks: 127.0.0.0/127.255.255.255, ::1
+Processing by HomeController#index as HTML
+  [1m[36mUser Load (12.8ms)[0m  [1m[34mSELECT `users`.* FROM `users` WHERE `users`.`id` = 3 LIMIT 1 /*action='index',application='App',controller='home'*/[0m
+  ↳ app/controllers/application_controller.rb:6:in `set_current_user'
+  Rendering layout layouts/application.html.erb
+  Rendering home/index.html.erb within layouts/application
+  Rendered home/index.html.erb within layouts/application (Duration: 4.0ms | GC: 0.0ms)
+  Rendered layout layouts/application.html.erb (Duration: 18.1ms | GC: 0.0ms)
+Completed 200 OK in 237ms (Views: 23.9ms | ActiveRecord: 16.1ms (1 query, 0 cached) | GC: 0.0ms)
+
+
+Started GET "/.well-known/appspecific/com.chrome.devtools.json" for 172.18.0.1 at 2025-09-20 09:32:35 +0000
+Started GET "/assets/application-8b441ae0.css" for 172.18.0.1 at 2025-09-20 09:32:35 +0000
+Cannot render console from 172.18.0.1! Allowed networks: 127.0.0.0/127.255.255.255, ::1
+Cannot render console from 172.18.0.1! Allowed networks: 127.0.0.0/127.255.255.255, ::1
+  
+ActionController::RoutingError (No route matches [GET] "/.well-known/appspecific/com.chrome.devtools.json"):
+  
+Started GET "/" for 172.18.0.1 at 2025-09-20 09:32:36 +0000
+Cannot render console from 172.18.0.1! Allowed networks: 127.0.0.0/127.255.255.255, ::1
+Processing by HomeController#index as HTML
+  [1m[36mUser Load (1.9ms)[0m  [1m[34mSELECT `users`.* FROM `users` WHERE `users`.`id` = 3 LIMIT 1 /*action='index',application='App',controller='home'*/[0m
+  ↳ app/controllers/application_controller.rb:6:in `set_current_user'
+  Rendering layout layouts/application.html.erb
+  Rendering home/index.html.erb within layouts/application
+  Rendered home/index.html.erb within layouts/application (Duration: 2.2ms | GC: 0.0ms)
+  Rendered layout layouts/application.html.erb (Duration: 7.7ms | GC: 0.0ms)
+Completed 200 OK in 143ms (Views: 10.3ms | ActiveRecord: 1.9ms (1 query, 0 cached) | GC: 0.0ms)
+
+
+Started GET "/assets/application-8b441ae0.css" for 172.18.0.1 at 2025-09-20 09:32:36 +0000
+Started GET "/.well-known/appspecific/com.chrome.devtools.json" for 172.18.0.1 at 2025-09-20 09:32:36 +0000
+Cannot render console from 172.18.0.1! Allowed networks: 127.0.0.0/127.255.255.255, ::1
+Cannot render console from 172.18.0.1! Allowed networks: 127.0.0.0/127.255.255.255, ::1
+  
+ActionController::RoutingError (No route matches [GET] "/.well-known/appspecific/com.chrome.devtools.json"):
+  

@@ -1,0 +1,208 @@
+D, [2025-09-20T06:34:46.671009 #11] DEBUG -- omniauth: (google_oauth2) Request phase initiated.
+D, [2025-09-20T06:36:12.795719 #12] DEBUG -- omniauth: (google_oauth2) Request phase initiated.
+D, [2025-09-20T06:36:43.979324 #13] DEBUG -- omniauth: (google_oauth2) Request phase initiated.
+D, [2025-09-20T06:36:52.715143 #12] DEBUG -- omniauth: (google_oauth2) Callback phase initiated.
+D, [2025-09-20T06:37:22.893180 #12] DEBUG -- omniauth: (google_oauth2) Callback phase initiated.
+E, [2025-09-20T06:37:23.134473 #12] ERROR -- omniauth: (google_oauth2) Authentication failure! invalid_credentials: OAuth2::Error, invalid_grant: Bad Request
+{
+  "error": "invalid_grant",
+  "error_description": "Bad Request"
+}
+E, [2025-09-20T06:37:23.136660 #12] ERROR -- omniauth: (google_oauth2) Authentication failure! invalid_grant: Bad Request
+{
+  "error": "invalid_grant",
+  "error_description": "Bad Request"
+}: OAuth2::Error, invalid_grant: Bad Request
+{
+  "error": "invalid_grant",
+  "error_description": "Bad Request"
+}
+D, [2025-09-20T06:37:31.409290 #12] DEBUG -- omniauth: (google_oauth2) Callback phase initiated.
+E, [2025-09-20T06:37:31.647948 #12] ERROR -- omniauth: (google_oauth2) Authentication failure! invalid_credentials: OAuth2::Error, invalid_grant: Bad Request
+{
+  "error": "invalid_grant",
+  "error_description": "Bad Request"
+}
+E, [2025-09-20T06:37:31.649535 #12] ERROR -- omniauth: (google_oauth2) Authentication failure! invalid_grant: Bad Request
+{
+  "error": "invalid_grant",
+  "error_description": "Bad Request"
+}: OAuth2::Error, invalid_grant: Bad Request
+{
+  "error": "invalid_grant",
+  "error_description": "Bad Request"
+}
+D, [2025-09-20T06:37:37.265883 #12] DEBUG -- omniauth: (google_oauth2) Request phase initiated.
+D, [2025-09-20T06:37:41.250227 #12] DEBUG -- omniauth: (google_oauth2) Callback phase initiated.
+D, [2025-09-20T06:38:08.999466 #12] DEBUG -- omniauth: (google_oauth2) Request phase initiated.
+D, [2025-09-20T06:38:11.778028 #12] DEBUG -- omniauth: (google_oauth2) Callback phase initiated.
+D, [2025-09-20T09:19:54.297810 #12] DEBUG -- omniauth: (google_oauth2) Request phase initiated.
+D, [2025-09-20T09:19:57.651544 #12] DEBUG -- omniauth: (google_oauth2) Callback phase initiated.
+D, [2025-09-20T09:20:10.104846 #12] DEBUG -- omniauth: (google_oauth2) Callback phase initiated.
+E, [2025-09-20T09:20:10.343994 #12] ERROR -- omniauth: (google_oauth2) Authentication failure! invalid_credentials: OAuth2::Error, invalid_grant: Bad Request
+{
+  "error": "invalid_grant",
+  "error_description": "Bad Request"
+}
+E, [2025-09-20T09:20:10.346109 #12] ERROR -- omniauth: (google_oauth2) Authentication failure! invalid_grant: Bad Request
+{
+  "error": "invalid_grant",
+  "error_description": "Bad Request"
+}: OAuth2::Error, invalid_grant: Bad Request
+{
+  "error": "invalid_grant",
+  "error_description": "Bad Request"
+}
+D, [2025-09-20T09:20:12.195714 #12] DEBUG -- omniauth: (google_oauth2) Callback phase initiated.
+E, [2025-09-20T09:20:12.439294 #12] ERROR -- omniauth: (google_oauth2) Authentication failure! invalid_credentials: OAuth2::Error, invalid_grant: Bad Request
+{
+  "error": "invalid_grant",
+  "error_description": "Bad Request"
+}
+E, [2025-09-20T09:20:12.442074 #12] ERROR -- omniauth: (google_oauth2) Authentication failure! invalid_grant: Bad Request
+{
+  "error": "invalid_grant",
+  "error_description": "Bad Request"
+}: OAuth2::Error, invalid_grant: Bad Request
+{
+  "error": "invalid_grant",
+  "error_description": "Bad Request"
+}
+D, [2025-09-20T09:21:35.833372 #12] DEBUG -- omniauth: (google_oauth2) Request phase initiated.
+D, [2025-09-20T09:21:38.540805 #12] DEBUG -- omniauth: (google_oauth2) Callback phase initiated.
+D, [2025-09-20T09:21:57.729510 #12] DEBUG -- omniauth: (google_oauth2) Callback phase initiated.
+E, [2025-09-20T09:21:57.941744 #12] ERROR -- omniauth: (google_oauth2) Authentication failure! invalid_credentials: OAuth2::Error, invalid_grant: Bad Request
+{
+  "error": "invalid_grant",
+  "error_description": "Bad Request"
+}
+E, [2025-09-20T09:21:57.945883 #12] ERROR -- omniauth: (google_oauth2) Authentication failure! invalid_grant: Bad Request
+{
+  "error": "invalid_grant",
+  "error_description": "Bad Request"
+}: OAuth2::Error, invalid_grant: Bad Request
+{
+  "error": "invalid_grant",
+  "error_description": "Bad Request"
+}
+D, [2025-09-20T09:22:01.584898 #12] DEBUG -- omniauth: (google_oauth2) Request phase initiated.
+D, [2025-09-20T09:22:04.195164 #12] DEBUG -- omniauth: (google_oauth2) Callback phase initiated.
+D, [2025-09-20T09:24:03.335224 #12] DEBUG -- omniauth: (google_oauth2) Callback phase initiated.
+E, [2025-09-20T09:24:03.526972 #12] ERROR -- omniauth: (google_oauth2) Authentication failure! invalid_credentials: OAuth2::Error, invalid_grant: Bad Request
+{
+  "error": "invalid_grant",
+  "error_description": "Bad Request"
+}
+E, [2025-09-20T09:24:03.528394 #12] ERROR -- omniauth: (google_oauth2) Authentication failure! invalid_grant: Bad Request
+{
+  "error": "invalid_grant",
+  "error_description": "Bad Request"
+}: OAuth2::Error, invalid_grant: Bad Request
+{
+  "error": "invalid_grant",
+  "error_description": "Bad Request"
+}
+D, [2025-09-20T09:24:08.663376 #12] DEBUG -- omniauth: (google_oauth2) Callback phase initiated.
+D, [2025-09-20T09:24:35.465515 #12] DEBUG -- omniauth: (google_oauth2) Callback phase initiated.
+E, [2025-09-20T09:24:35.727228 #12] ERROR -- omniauth: (google_oauth2) Authentication failure! invalid_credentials: OAuth2::Error, invalid_grant: Bad Request
+{
+  "error": "invalid_grant",
+  "error_description": "Bad Request"
+}
+E, [2025-09-20T09:24:35.729359 #12] ERROR -- omniauth: (google_oauth2) Authentication failure! invalid_grant: Bad Request
+{
+  "error": "invalid_grant",
+  "error_description": "Bad Request"
+}: OAuth2::Error, invalid_grant: Bad Request
+{
+  "error": "invalid_grant",
+  "error_description": "Bad Request"
+}
+D, [2025-09-20T09:24:39.649655 #12] DEBUG -- omniauth: (google_oauth2) Callback phase initiated.
+D, [2025-09-20T09:24:53.117759 #12] DEBUG -- omniauth: (google_oauth2) Callback phase initiated.
+E, [2025-09-20T09:24:53.354998 #12] ERROR -- omniauth: (google_oauth2) Authentication failure! invalid_credentials: OAuth2::Error, invalid_grant: Bad Request
+{
+  "error": "invalid_grant",
+  "error_description": "Bad Request"
+}
+E, [2025-09-20T09:24:53.357186 #12] ERROR -- omniauth: (google_oauth2) Authentication failure! invalid_grant: Bad Request
+{
+  "error": "invalid_grant",
+  "error_description": "Bad Request"
+}: OAuth2::Error, invalid_grant: Bad Request
+{
+  "error": "invalid_grant",
+  "error_description": "Bad Request"
+}
+D, [2025-09-20T09:24:57.881644 #12] DEBUG -- omniauth: (google_oauth2) Callback phase initiated.
+D, [2025-09-20T09:25:01.189319 #12] DEBUG -- omniauth: (google_oauth2) Request phase initiated.
+D, [2025-09-20T09:25:03.865977 #12] DEBUG -- omniauth: (google_oauth2) Callback phase initiated.
+D, [2025-09-20T09:25:58.139204 #12] DEBUG -- omniauth: (google_oauth2) Request phase initiated.
+D, [2025-09-20T09:26:00.809366 #12] DEBUG -- omniauth: (google_oauth2) Callback phase initiated.
+D, [2025-09-20T09:26:32.965003 #12] DEBUG -- omniauth: (google_oauth2) Request phase initiated.
+D, [2025-09-20T09:26:35.533239 #12] DEBUG -- omniauth: (google_oauth2) Callback phase initiated.
+D, [2025-09-20T09:27:02.627229 #12] DEBUG -- omniauth: (google_oauth2) Request phase initiated.
+D, [2025-09-20T09:27:05.068090 #12] DEBUG -- omniauth: (google_oauth2) Callback phase initiated.
+D, [2025-09-20T09:28:04.189856 #12] DEBUG -- omniauth: (google_oauth2) Callback phase initiated.
+E, [2025-09-20T09:28:04.377560 #12] ERROR -- omniauth: (google_oauth2) Authentication failure! invalid_credentials: OAuth2::Error, invalid_grant: Bad Request
+{
+  "error": "invalid_grant",
+  "error_description": "Bad Request"
+}
+E, [2025-09-20T09:28:04.379254 #12] ERROR -- omniauth: (google_oauth2) Authentication failure! invalid_grant: Bad Request
+{
+  "error": "invalid_grant",
+  "error_description": "Bad Request"
+}: OAuth2::Error, invalid_grant: Bad Request
+{
+  "error": "invalid_grant",
+  "error_description": "Bad Request"
+}
+D, [2025-09-20T09:28:09.503577 #12] DEBUG -- omniauth: (google_oauth2) Request phase initiated.
+D, [2025-09-20T09:28:12.341016 #12] DEBUG -- omniauth: (google_oauth2) Callback phase initiated.
+D, [2025-09-20T09:28:41.163354 #12] DEBUG -- omniauth: (google_oauth2) Request phase initiated.
+D, [2025-09-20T09:28:44.119113 #12] DEBUG -- omniauth: (google_oauth2) Callback phase initiated.
+D, [2025-09-20T09:30:12.426911 #12] DEBUG -- omniauth: (google_oauth2) Request phase initiated.
+D, [2025-09-20T09:30:15.192103 #12] DEBUG -- omniauth: (google_oauth2) Callback phase initiated.
+D, [2025-09-20T09:31:07.870970 #12] DEBUG -- omniauth: (google_oauth2) Callback phase initiated.
+E, [2025-09-20T09:31:07.873026 #12] ERROR -- omniauth: (google_oauth2) Authentication failure! csrf_detected: OmniAuth::Strategies::OAuth2::CallbackError, csrf_detected | CSRF detected
+E, [2025-09-20T09:31:07.874058 #12] ERROR -- omniauth: (google_oauth2) Authentication failure! invalid_credentials: OmniAuth::Strategies::OAuth2::CallbackError, csrf_detected | CSRF detected
+E, [2025-09-20T09:31:07.875114 #12] ERROR -- omniauth: (google_oauth2) Authentication failure! csrf_detected | CSRF detected: OmniAuth::Strategies::OAuth2::CallbackError, csrf_detected | CSRF detected
+D, [2025-09-20T09:31:21.930686 #12] DEBUG -- omniauth: (google_oauth2) Request phase initiated.
+D, [2025-09-20T09:31:24.676201 #12] DEBUG -- omniauth: (google_oauth2) Callback phase initiated.
+D, [2025-09-20T09:31:38.095182 #12] DEBUG -- omniauth: (google_oauth2) Request phase initiated.
+D, [2025-09-20T09:31:40.826277 #12] DEBUG -- omniauth: (google_oauth2) Callback phase initiated.
+D, [2025-09-20T09:31:54.018620 #12] DEBUG -- omniauth: (google_oauth2) Callback phase initiated.
+E, [2025-09-20T09:31:54.229046 #12] ERROR -- omniauth: (google_oauth2) Authentication failure! invalid_credentials: OAuth2::Error, invalid_grant: Bad Request
+{
+  "error": "invalid_grant",
+  "error_description": "Bad Request"
+}
+E, [2025-09-20T09:31:54.231627 #12] ERROR -- omniauth: (google_oauth2) Authentication failure! invalid_grant: Bad Request
+{
+  "error": "invalid_grant",
+  "error_description": "Bad Request"
+}: OAuth2::Error, invalid_grant: Bad Request
+{
+  "error": "invalid_grant",
+  "error_description": "Bad Request"
+}
+D, [2025-09-20T09:31:57.630710 #12] DEBUG -- omniauth: (google_oauth2) Request phase initiated.
+D, [2025-09-20T09:32:00.276495 #12] DEBUG -- omniauth: (google_oauth2) Callback phase initiated.
+D, [2025-09-20T09:32:22.066486 #12] DEBUG -- omniauth: (google_oauth2) Callback phase initiated.
+E, [2025-09-20T09:32:22.354438 #12] ERROR -- omniauth: (google_oauth2) Authentication failure! invalid_credentials: OAuth2::Error, invalid_grant: Bad Request
+{
+  "error": "invalid_grant",
+  "error_description": "Bad Request"
+}
+E, [2025-09-20T09:32:22.356628 #12] ERROR -- omniauth: (google_oauth2) Authentication failure! invalid_grant: Bad Request
+{
+  "error": "invalid_grant",
+  "error_description": "Bad Request"
+}: OAuth2::Error, invalid_grant: Bad Request
+{
+  "error": "invalid_grant",
+  "error_description": "Bad Request"
+}
+D, [2025-09-20T09:32:27.556616 #12] DEBUG -- omniauth: (google_oauth2) Request phase initiated.
+D, [2025-09-20T09:32:29.963503 #12] DEBUG -- omniauth: (google_oauth2) Callback phase initiated.
